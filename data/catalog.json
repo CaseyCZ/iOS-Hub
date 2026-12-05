@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:49:56Z",
+  "generatedAt": "2026-12-05T20:31:44Z",
   "sources": [
     {
       "id": "utm",
@@ -649,7 +649,7 @@
           "name": "eSound",
           "bundleIdentifier": "com.appstore.esound",
           "developerName": "Spicy Sparks",
-          "version": "5.3.4",
+          "version": "5.3.6",
           "iconURL": "https://esound.app/images/altstore/esound/esound-icon.png?v=4",
           "subtitle": "Music player powered by YouTube"
         }
@@ -829,7 +829,7 @@
           "name": "Fortnite",
           "bundleIdentifier": "com.epicgames.FortniteGame",
           "developerName": "Epic Games Sweden AB",
-          "version": "43.11",
+          "version": "44.00",
           "iconURL": "https://cdn1.epicgames.com/item/fn/FN_Logo_512x512_1024x1024-0a19a924e7f61249ab0c76569abfdc31",
           "subtitle": ""
         },
@@ -2420,11 +2420,19 @@
     {
       "id": "owo-source",
       "name": "OwO Source",
-      "appCount": 178,
+      "appCount": 179,
       "catalogLimited": true,
       "iconURL": "https://raw.githubusercontent.com/OwO-Network/Repo/main/icons/owo.repo.icon.png",
       "sourceURL": "https://repo.owo.network/",
       "apps": [
+        {
+          "name": "Mori",
+          "bundleIdentifier": "com.mori.downloader",
+          "developerName": "",
+          "version": "5.5.0-custom.1",
+          "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.mori.downloader.png",
+          "subtitle": ""
+        },
         {
           "name": "JavDB",
           "bundleIdentifier": "com.javdb.com",
@@ -3695,14 +3703,6 @@
           "developerName": "",
           "version": "8.0.44",
           "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Twitter",
-          "bundleIdentifier": "com.atebits.Tweetie2",
-          "developerName": "",
-          "version": "10.19",
-          "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
           "subtitle": ""
         }
       ]
@@ -5160,11 +5160,59 @@
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10646,
+      "appCount": 10652,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "Overdrop",
+          "bundleIdentifier": "com.weather.overdrop",
+          "developerName": "",
+          "version": "2.4.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Action",
+          "bundleIdentifier": "com.future.kapi",
+          "developerName": "",
+          "version": "4.49.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Bazaart",
+          "bundleIdentifier": "co.bazaart.app",
+          "developerName": "",
+          "version": "27.1.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Unknown app",
+          "bundleIdentifier": "com.madarsoft.fitness",
+          "developerName": "",
+          "version": "23.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.madarsoft.fitness.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CuteWeather",
+          "bundleIdentifier": "at.stefanstangl.CuteWeather",
+          "developerName": "",
+          "version": "6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Documents",
+          "bundleIdentifier": "com.readdle.ReaddleDocsIPad",
+          "developerName": "",
+          "version": "8.23.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.ReaddleDocsIPad.png",
+          "subtitle": ""
+        },
         {
           "name": "Fitia",
           "bundleIdentifier": "com.ulisesolave.Fitia",
@@ -6715,54 +6763,6 @@
           "developerName": "",
           "version": "30.34.2",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Foodie",
-          "bundleIdentifier": "com.linecorp.Foodie",
-          "developerName": "",
-          "version": "8.5.10",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.Foodie.png",
-          "subtitle": ""
-        },
-        {
-          "name": "VSCO",
-          "bundleIdentifier": "co.visualsupply.cam",
-          "developerName": "",
-          "version": "463.0.3",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
-          "subtitle": ""
-        },
-        {
-          "name": "GrowMe",
-          "bundleIdentifier": "com.book.summaries.reading",
-          "developerName": "",
-          "version": "1.4.8",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Dehancer",
-          "bundleIdentifier": "com.dehancer.film.ios-app",
-          "developerName": "",
-          "version": "7.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dehancer.film.ios-app.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Captions",
-          "bundleIdentifier": "boomer.Smart-Video",
-          "developerName": "",
-          "version": "13.45.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
-          "subtitle": ""
-        },
-        {
-          "name": "SHRED",
-          "bundleIdentifier": "com.shred.shredlabs",
-          "developerName": "",
-          "version": "6.0.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shred.shredlabs.png",
           "subtitle": ""
         }
       ]
@@ -8735,7 +8735,7 @@
           "name": "ARMSX2",
           "bundleIdentifier": "com.armsx2.ios",
           "developerName": "ARMSX2",
-          "version": "2.6.1-nightly.20261202.0547",
+          "version": "2.6.1-nightly.20261205.1714",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
           "subtitle": "PlayStation 2 emulator for ARM64"
         },
@@ -8831,7 +8831,7 @@
           "name": "Coda",
           "bundleIdentifier": "wow.caicai.coda",
           "developerName": "Wow-CaiCai",
-          "version": "0.1.4",
+          "version": "0.1.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
           "subtitle": "多平台原生音乐客户端"
         },
@@ -8887,7 +8887,7 @@
           "name": "DouDuo",
           "bundleIdentifier": "me.rrmm.douduo",
           "developerName": "81199000",
-          "version": "2.0.8",
+          "version": "2.0.9",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
           "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad"
         },
@@ -8991,7 +8991,7 @@
           "name": "GuoDuo",
           "bundleIdentifier": "me.rrmm.hongguo",
           "developerName": "81199000",
-          "version": "1.1.6",
+          "version": "1.1.7",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
           "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad"
         },
@@ -9079,7 +9079,7 @@
           "name": "Kazumi-Swift",
           "bundleIdentifier": "com.linkpass.kazumi",
           "developerName": "LinkPass888",
-          "version": "3.1.5",
+          "version": "3.1.6",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
           "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。"
         },
@@ -9111,7 +9111,7 @@
           "name": "LiLite",
           "bundleIdentifier": "com.liuliuya.PiliNative",
           "developerName": "liuliuya2333",
-          "version": "1.0.61",
+          "version": "1.0.63",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
           "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端"
         },
@@ -9175,7 +9175,7 @@
           "name": "MeloX",
           "bundleIdentifier": "moye.MeloX",
           "developerName": "youshen2",
-          "version": "1.5.0",
+          "version": "1.6.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp",
           "subtitle": "使用 SwiftUI 开发的网易云音乐第三方客户端"
         },
@@ -9199,7 +9199,7 @@
           "name": "Mornye",
           "bundleIdentifier": "com.zarz.mornye",
           "developerName": "zarzet",
-          "version": "5.5.0",
+          "version": "5.5.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
           "subtitle": "Hi-res music player with downloads"
         },
