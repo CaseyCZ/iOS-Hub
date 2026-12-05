@@ -2807,6 +2807,39 @@
         "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries."
       },
       "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png"
+    },
+{
+      "id": "kevin-sideload",
+      "name": "Kevin's GitHub Sideload Source",
+      "url": "https://kb01111.github.io/Sideload-Sources/source.json",
+      "website": "https://kb01111.github.io/Sideload-Sources/",
+      "mode": "classic",
+      "official": false,
+      "trusted": false,
+      "recommended": false,
+      "description": {
+        "cs": "Komunitní zdroj s 48 aplikacemi pro SideStore a AltStore; každé IPA odkazuje přímo na GitHub Release vývojáře.",
+        "en": "Community source with 48 apps for SideStore and AltStore; every IPA links directly to the developer's own GitHub Release."
+      },
+      "tags": [
+        "community",
+        "emulator",
+        "utilities",
+        "developer",
+        "entertainment",
+        "music",
+        "social",
+        "books"
+      ],
+      "developer": "KB01111",
+      "compliance": {
+        "reviewStatus": "public-metadata",
+        "binaryRehost": false,
+        "evidenceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
+        "reviewedAt": "2026-12-05",
+        "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries."
+      },
+      "iconURL": "https://kb01111.github.io/Sideload-Sources/assets/apple-touch-icon.png"
     }
   ]
 }
