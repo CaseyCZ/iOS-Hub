@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:49:52Z",
+  "generatedAt": "2026-12-07T08:17:33Z",
   "sources": [
     {
       "id": "utm",
@@ -3710,19 +3710,11 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 210,
+      "appCount": 209,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
-        {
-          "name": "Stremio-2.0.7",
-          "bundleIdentifier": "com.stremio.pal",
-          "developerName": "Stremio-2.0.7 x CyPwn",
-          "version": "2.0.7",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
-          "subtitle": ""
-        },
         {
           "name": "Stremio-2.0.6",
           "bundleIdentifier": "com.stremio.pal",
@@ -5154,17 +5146,33 @@
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
           "subtitle": ""
+        },
+        {
+          "name": "RefacePro_3.12.0",
+          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
+          "developerName": "RefacePro_3.12.0 x CyPwn",
+          "version": "3.12.0",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
+          "subtitle": ""
         }
       ]
     },
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10668,
+      "appCount": 10669,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "Stndrd",
+          "bundleIdentifier": "uni.cbum",
+          "developerName": "",
+          "version": "4.1.68",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+          "subtitle": ""
+        },
         {
           "name": "ProFit",
           "bundleIdentifier": "com.maxty.gofitness",
@@ -6755,14 +6763,6 @@
           "developerName": "",
           "version": "3.20.2",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sugarmo.ScrollClip.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Wallpapers",
-          "bundleIdentifier": "com.apalonapps.wallpaperspys",
-          "developerName": "",
-          "version": "2.8.4",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
           "subtitle": ""
         }
       ]
@@ -8646,7 +8646,7 @@
     {
       "id": "altgallery",
       "name": "AltGallery",
-      "appCount": 118,
+      "appCount": 120,
       "catalogLimited": false,
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/assets/icon.png",
       "sourceURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
@@ -8836,18 +8836,10 @@
           "subtitle": "网盘分享与短视频高速解析下载"
         },
         {
-          "name": "Coda",
-          "bundleIdentifier": "wow.caicai.coda",
-          "developerName": "Wow-CaiCai",
-          "version": "0.1.5",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
-          "subtitle": "多平台原生音乐客户端"
-        },
-        {
           "name": "CoolapkDesktop",
           "bundleIdentifier": "com.coolapk.desktop",
           "developerName": "coolapk-desktop",
-          "version": "1.50.0",
+          "version": "1.51.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
           "subtitle": "非官方酷安第三方客户端"
         },
@@ -9012,6 +9004,14 @@
           "subtitle": "Enable Hermès Watch Faces on any Apple Watch"
         },
         {
+          "name": "HGhubX",
+          "bundleIdentifier": "com.hghubx.app",
+          "developerName": "zxsos",
+          "version": "3.6.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+          "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端"
+        },
+        {
           "name": "Husk",
           "bundleIdentifier": "com.husk.app",
           "developerName": "Leviidev",
@@ -9071,7 +9071,7 @@
           "name": "i短剧",
           "bundleIdentifier": "com.local.STV",
           "developerName": "my-name-is-alan",
-          "version": "1.0.15-release",
+          "version": "1.0.17-release",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
           "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器"
         },
@@ -9316,6 +9316,14 @@
           "subtitle": "使用Flutter开发的BiliBili第三方客户端"
         },
         {
+          "name": "PixAP",
+          "bundleIdentifier": "com.duke486.pixez.ipad",
+          "developerName": "Duke486",
+          "version": "2.3.4",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+          "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端"
+        },
+        {
           "name": "Pixiv-SwiftUI",
           "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
           "developerName": "Eslzzyl",
@@ -9506,6 +9514,14 @@
           "version": "3.3.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
           "subtitle": "Use your iPhone and your computers as one desk"
+        },
+        {
+          "name": "Unbound",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "Unbound Team",
+          "version": "355.0_1.13.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
+          "subtitle": "A client modification for Discord on mobile."
         },
         {
           "name": "UTM",
