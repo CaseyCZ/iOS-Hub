@@ -14,7 +14,7 @@ Preserve product names, IPA/DEB, URLs, file extensions, error codes, version req
 
 | Locale | Translated text | Missing text | Unchanged technical URL fields |
 | --- | ---: | ---: | ---: |
-| zh-CN | 177 | 698 | 5 |
-| ru | 177 | 698 | 5 |
-| ja | 177 | 698 | 5 |
-| ar | 177 | 698 | 5 |
+| zh-CN | 244 | 631 | 5 |
+| ru | 244 | 631 | 5 |
+| ja | 244 | 631 | 5 |
+| ar | 244 | 631 | 5 |
