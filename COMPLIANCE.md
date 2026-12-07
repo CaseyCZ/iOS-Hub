@@ -17,10 +17,10 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 
 ## Current status
 
-- Total Sources: **88**
+- Total Sources: **89**
 - Licensed: **8**
 - Permission: **0**
-- Public endpoint: **80**
+- Public endpoint: **81**
 - Restricted: **0**
 - Unreviewed: **0**
 - Binary rehosting enabled: **0**
@@ -119,6 +119,7 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 | RyukSign Repository | `ryuksign` | public-metadata | — | [evidence](https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/app-repo.json) |
 
 | PixAP Official Source | `pixap` | public-metadata | — | [evidence](https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json) |
+| Kevin's GitHub Sideload Source | `kevin-sideload` | public-metadata | — | [evidence](https://kb01111.github.io/Sideload-Sources/source.json) |
 
 ## Notes
 
