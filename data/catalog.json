@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:48:19Z",
+  "generatedAt": "2026-12-07T07:49:52Z",
   "sources": [
     {
       "id": "utm",
@@ -3710,11 +3710,19 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 209,
+      "appCount": 210,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
+        {
+          "name": "Stremio-2.0.7",
+          "bundleIdentifier": "com.stremio.pal",
+          "developerName": "Stremio-2.0.7 x CyPwn",
+          "version": "2.0.7",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+          "subtitle": ""
+        },
         {
           "name": "Stremio-2.0.6",
           "bundleIdentifier": "com.stremio.pal",
@@ -5145,14 +5153,6 @@
           "developerName": "Star_Map_2.6_Satella x CyPwn",
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
-          "subtitle": ""
-        },
-        {
-          "name": "RefacePro_3.12.0",
-          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
-          "developerName": "RefacePro_3.12.0 x CyPwn",
-          "version": "3.12.0",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
           "subtitle": ""
         }
       ]
@@ -11554,6 +11554,400 @@
           "version": "2.3.4",
           "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
           "subtitle": "Native Swift Pixiv client for iPhone and iPad."
+        }
+      ]
+    },
+    {
+      "id": "kevin-sideload",
+      "name": "Kevin's GitHub Sideload Source",
+      "appCount": 48,
+      "catalogLimited": false,
+      "iconURL": "https://github.com/KB01111.png",
+      "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
+      "apps": [
+        {
+          "name": "Delta",
+          "bundleIdentifier": "com.rileytestut.Delta",
+          "developerName": "Riley Testut",
+          "version": "1.6",
+          "iconURL": "https://github.com/RileyTestut.png",
+          "subtitle": "All-in-one retro emulator (NES/SNES/N64/GBA/DS)"
+        },
+        {
+          "name": "Provenance",
+          "bundleIdentifier": "org.provenance-emu.provenance",
+          "developerName": "Provenance Emu",
+          "version": "3.3.0",
+          "iconURL": "https://github.com/Provenance-Emu.png",
+          "subtitle": "Multi-system emulator frontend for iOS/tvOS"
+        },
+        {
+          "name": "Provenance Alpha",
+          "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "developerName": "Provenance Emu",
+          "version": "3.4.0",
+          "iconURL": "https://github.com/Provenance-Emu.png",
+          "subtitle": "Preview build of the multi-system emulator frontend"
+        },
+        {
+          "name": "UTM",
+          "bundleIdentifier": "com.utmapp.UTM",
+          "developerName": "UTM Team (osy)",
+          "version": "5.0.9",
+          "iconURL": "https://github.com/utmapp.png",
+          "subtitle": "Virtual machines for iOS & macOS (QEMU)"
+        },
+        {
+          "name": "UTM SE",
+          "bundleIdentifier": "com.utmapp.UTM-SE",
+          "developerName": "UTM Team (osy)",
+          "version": "5.0.9",
+          "iconURL": "https://github.com/utmapp.png",
+          "subtitle": "UTM Slow Edition — no JIT required, App Store compliant"
+        },
+        {
+          "name": "PPSSPP",
+          "bundleIdentifier": "org.ppsspp.ppsspp",
+          "developerName": "Henrik Rydgard",
+          "version": "1.20.4",
+          "iconURL": "https://github.com/hrydgard.png",
+          "subtitle": "PSP emulator (iOS, Android, Desktop)"
+        },
+        {
+          "name": "Pocket8",
+          "bundleIdentifier": "com.jevon.pocket8",
+          "developerName": "Jevon Lipsey",
+          "version": "1.6.2",
+          "iconURL": "https://github.com/jevonlipsey.png",
+          "subtitle": "Open-source PICO-8 cartridge player for iOS"
+        },
+        {
+          "name": "iTorrent",
+          "bundleIdentifier": "com.xitrix.iTorrent2",
+          "developerName": "XITRIX",
+          "version": "2.3.0",
+          "iconURL": "https://github.com/XITRIX.png",
+          "subtitle": "Torrent client for iOS 16+"
+        },
+        {
+          "name": "Feather",
+          "bundleIdentifier": "thewonderofyou.Feather",
+          "developerName": "Samara (khcrysalis)",
+          "version": "2.9.0",
+          "iconURL": "https://github.com/khcrysalis.png",
+          "subtitle": "On-device IPA signer & installer"
+        },
+        {
+          "name": "LiveContainer",
+          "bundleIdentifier": "com.kdt.livecontainer",
+          "developerName": "LiveContainer Team",
+          "version": "3.8.15",
+          "iconURL": "https://github.com/LiveContainer.png",
+          "subtitle": "Run iOS apps without installing them"
+        },
+        {
+          "name": "SideStore",
+          "bundleIdentifier": "com.SideStore.SideStore",
+          "developerName": "SideStore Team",
+          "version": "0.7.0-20260911.328+6032424a",
+          "iconURL": "https://github.com/SideStore.png",
+          "subtitle": "AltStore fork - no AltServer required"
+        },
+        {
+          "name": "iSH",
+          "bundleIdentifier": "app.ish.iSH",
+          "developerName": "ish-app (TBL)",
+          "version": "1.3.3",
+          "iconURL": "https://github.com/ish-app.png",
+          "subtitle": "Linux shell on iOS - Alpine via usermode x86 emulation"
+        },
+        {
+          "name": "StikDebug",
+          "bundleIdentifier": "com.stik.stikdebug",
+          "developerName": "StiKDebug (StikDebug)",
+          "version": "3.2.2",
+          "iconURL": "https://github.com/StiKDebug.png",
+          "subtitle": "On-device debugger & JIT enabler for iOS 17.4+"
+        },
+        {
+          "name": "Roam Control",
+          "bundleIdentifier": "com.roamcontrol",
+          "developerName": "Sean Howarth",
+          "version": "0.9.9",
+          "iconURL": "https://github.com/seanhowarthdev.png",
+          "subtitle": "Location testing and route simulation for developers"
+        },
+        {
+          "name": "Spotube 5 (Legacy)",
+          "bundleIdentifier": "oss.krtirtho.spotube.stable",
+          "developerName": "KRTirtho (Spotube)",
+          "version": "5.1.2",
+          "iconURL": "https://github.com/KRTirtho.png",
+          "subtitle": "Open-source music client — legacy 5.x, iOS 14+"
+        },
+        {
+          "name": "Spotube 6",
+          "bundleIdentifier": "org.spotube.spotube.Spotube",
+          "developerName": "Spotube Team",
+          "version": "6.1.0",
+          "iconURL": "https://github.com/team-spotube.png",
+          "subtitle": "Open-source music client — current 6.x, iOS 18.2+"
+        },
+        {
+          "name": "Twitter/X Mods (BHTwitter + NeoFreeBird)",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "BandarHL and NeoFreeBird contributors",
+          "version": "7.4.0",
+          "iconURL": "https://github.com/BandarHL.png",
+          "subtitle": "Modified X/Twitter builds with ad blocking and downloads"
+        },
+        {
+          "name": "PojavLauncher",
+          "bundleIdentifier": "net.kdt.pojavlauncher",
+          "developerName": "PojavLauncherTeam",
+          "version": "2.2",
+          "iconURL": "https://github.com/PojavLauncherTeam.png",
+          "subtitle": "Minecraft: Java Edition on iOS (Swift/ObjC + Java)"
+        },
+        {
+          "name": "LBox",
+          "bundleIdentifier": "Lolendor.LBox",
+          "developerName": "Lolendor",
+          "version": "1.2",
+          "iconURL": "https://github.com/Lolendor.png",
+          "subtitle": "SwiftUI repo manager for LiveContainer (NEW 2025)"
+        },
+        {
+          "name": "Apollo (Patched)",
+          "bundleIdentifier": "com.christianselig.Apollo",
+          "developerName": "ichitaso (ApolloPatcher)",
+          "version": "1.15.11-0.1.3",
+          "iconURL": "https://github.com/ichitaso.png",
+          "subtitle": "Reddit's Apollo — revived with custom API key (tweaked)"
+        },
+        {
+          "name": "Cowabunga",
+          "bundleIdentifier": "com.leemin.Cowabunga",
+          "developerName": "leminlimez",
+          "version": "10.3.2",
+          "iconURL": "https://github.com/leminlimez.png",
+          "subtitle": "iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak"
+        },
+        {
+          "name": "Misaka",
+          "bundleIdentifier": "com.straight-tamago.misakaRS",
+          "developerName": "straight-tamago",
+          "version": "8.2.4 Beta",
+          "iconURL": "https://github.com/straight-tamago.png",
+          "subtitle": "iOS & tvOS customisation for KFD & MDC — successor to Cowabunga"
+        },
+        {
+          "name": "Yattee",
+          "bundleIdentifier": "stream.yattee.app",
+          "developerName": "yattee",
+          "version": "2.0.0-beta.278",
+          "iconURL": "https://github.com/yattee.png",
+          "subtitle": "Privacy YouTube frontend for iOS/tvOS/macOS (AGPL)"
+        },
+        {
+          "name": "YouProEXTRA / YTKACE",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "YouProEXTRA and YTKACE maintainers",
+          "version": "20.21.6",
+          "iconURL": "https://github.com/mrdrvt99.png",
+          "subtitle": "Modified YouTube builds; choose a compatible version"
+        },
+        {
+          "name": "Paperback",
+          "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+          "developerName": "Paperback-iOS",
+          "version": "0.8.11",
+          "iconURL": "https://github.com/Paperback-iOS.png",
+          "subtitle": "Manga reader — extensions, tracking & downloads"
+        },
+        {
+          "name": "DebToIPA",
+          "bundleIdentifier": "net.sourceloc.DebToIPA",
+          "developerName": "sourcelocation",
+          "version": "1.0.2",
+          "iconURL": "https://github.com/sourcelocation.png",
+          "subtitle": "Convert .deb tweaks to .ipa on-device (SwiftUI)"
+        },
+        {
+          "name": "ModMyIPA",
+          "bundleIdentifier": "com.powen.ModMyIPA",
+          "developerName": "powenn",
+          "version": "1.0",
+          "iconURL": "https://github.com/powenn.png",
+          "subtitle": "Duplicate any IPA — install multiple copies side-by-side"
+        },
+        {
+          "name": "Azula",
+          "bundleIdentifier": "Lilliana.AzulaApp",
+          "developerName": "Paisseon",
+          "version": "1.0",
+          "iconURL": "https://github.com/Paisseon.png",
+          "subtitle": "Inject dylibs into IPAs on-device (SwiftUI + ElleKit)"
+        },
+        {
+          "name": "AppDB",
+          "bundleIdentifier": "it.ned.appdb-ios",
+          "developerName": "n3d1117",
+          "version": "1.1.6",
+          "iconURL": "https://github.com/n3d1117.png",
+          "subtitle": "Full client for appdb.to — sideloaded apps database"
+        },
+        {
+          "name": "Mirarr",
+          "bundleIdentifier": "com.example.Mirarr",
+          "developerName": "Mirarr App",
+          "version": "3.3.5",
+          "iconURL": "https://github.com/mirarr-app.png",
+          "subtitle": "FOSS movie & TV app — watch movies and TV shows"
+        },
+        {
+          "name": "AerioTV",
+          "bundleIdentifier": "app.molinete.aerio",
+          "developerName": "jonzey231",
+          "version": "1.8.45",
+          "iconURL": "https://github.com/jonzey231.png",
+          "subtitle": "IPTV player for user-configured servers and playlists"
+        },
+        {
+          "name": "TwitchMods",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "gunnerkidBT and TwitchAdBlock contributors",
+          "version": "32.3",
+          "iconURL": "https://github.com/gunnerkidBT.png",
+          "subtitle": "Unofficial Twitch client modification"
+        },
+        {
+          "name": "Discord Mods (Unbound / KettuTweak)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "Unbound and KettuTweak contributors",
+          "version": "355.0_1.13.1",
+          "iconURL": "https://github.com/marioparaschiv.png",
+          "subtitle": "Choose a community-modified Discord build"
+        },
+        {
+          "name": "MusicDL",
+          "bundleIdentifier": "com.guohuiyuan.musicdl",
+          "developerName": "guohuiyuan",
+          "version": "1.0.0",
+          "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+          "subtitle": "Multi-source music search and download app"
+        },
+        {
+          "name": "TwinDesk",
+          "bundleIdentifier": "com.twindesk.ios",
+          "developerName": "InukaAsith",
+          "version": "3.3.3",
+          "iconURL": "https://github.com/InukaAsith.png",
+          "subtitle": "All your computers and your phone/iPhone, working as one desk."
+        },
+        {
+          "name": "Aidoku",
+          "bundleIdentifier": "app.aidoku.Aidoku",
+          "developerName": "Aidoku",
+          "version": "0.9.1",
+          "iconURL": "https://github.com/Aidoku.png",
+          "subtitle": "Manga reading app for iOS, iPadOS, and macOS"
+        },
+        {
+          "name": "Husk",
+          "bundleIdentifier": "com.husk.app",
+          "developerName": "Leviidev",
+          "version": "3.4",
+          "iconURL": "https://github.com/Leviidev.png",
+          "subtitle": "Run Android on iOS"
+        },
+        {
+          "name": "Madeira",
+          "bundleIdentifier": "com.willfaust.madeora",
+          "developerName": "willfaust",
+          "version": "0.2.0",
+          "iconURL": "https://github.com/willfaust.png",
+          "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT"
+        },
+        {
+          "name": "GuoApp",
+          "bundleIdentifier": "com.yingshib.xg",
+          "developerName": "Xanerix",
+          "version": "2.0.6",
+          "iconURL": "https://github.com/Xanerix.png",
+          "subtitle": "Community-maintained iOS app"
+        },
+        {
+          "name": "AltStore Classic",
+          "bundleIdentifier": "com.rileytestut.AltStore",
+          "developerName": "Riley Testut / AltStore",
+          "version": "2.3.1",
+          "iconURL": "https://github.com/altstoreio.png",
+          "subtitle": "Official AltStore Classic — sideload apps from your iPhone"
+        },
+        {
+          "name": "SideInstaller",
+          "bundleIdentifier": "com.frizzlem.sideinstaller",
+          "developerName": "FrizzleM",
+          "version": "2.4.1",
+          "iconURL": "https://github.com/FrizzleM.png",
+          "subtitle": "Install SideStore on iOS 27, fully on-device"
+        },
+        {
+          "name": "Henge",
+          "bundleIdentifier": "com.henge.app",
+          "developerName": "Leviidev",
+          "version": "0.3.0",
+          "iconURL": "https://github.com/Leviidev.png",
+          "subtitle": "Run macOS on iOS and iPadOS"
+        },
+        {
+          "name": "Breeze",
+          "bundleIdentifier": "com.zephyr.breeze",
+          "developerName": "Breeze Project",
+          "version": "3.1.3",
+          "iconURL": "https://github.com/breeze-project-org.png",
+          "subtitle": "Flutter manga and comic reader with plugin sources"
+        },
+        {
+          "name": "Reynard Browser",
+          "bundleIdentifier": "com.minh-ton.Reynard",
+          "developerName": "minh-ton",
+          "version": "0.24.3",
+          "iconURL": "https://github.com/minh-ton.png",
+          "subtitle": "Gecko-based browser for iOS 13+"
+        },
+        {
+          "name": "Code App",
+          "bundleIdentifier": "thebaselab.VS-Code",
+          "developerName": "thebaselab",
+          "version": "1.12.4",
+          "iconURL": "https://github.com/thebaselab.png",
+          "subtitle": "VS Code-style editor, terminal and runtimes for iPad/iPhone"
+        },
+        {
+          "name": "Dolphin (Beta)",
+          "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+          "developerName": "OatmealDome",
+          "version": "5.0.0b6",
+          "iconURL": "https://github.com/OatmealDome.png",
+          "subtitle": "GameCube and Wii emulator — non-jailbroken Patreon beta"
+        },
+        {
+          "name": "BHInstagram",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "BandarHL",
+          "version": "1.2",
+          "iconURL": "https://github.com/BandarHL.png",
+          "subtitle": "Modified Instagram with ad blocking and media downloads (tweaked)"
+        },
+        {
+          "name": "FullGram",
+          "bundleIdentifier": "com.shermanko.FullGram",
+          "developerName": "shermanko (FullGram)",
+          "version": "13.3-3861",
+          "iconURL": "https://github.com/shermanko.png",
+          "subtitle": "Unofficial Telegram client — use a secondary account"
         }
       ]
     }
