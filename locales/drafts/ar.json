@@ -10,23 +10,23 @@
     "beginnerStartDesc": null,
     "beginnerPalQuestion": null,
     "beginnerPalAnswer": null,
-    "beginnerChoosePal": null,
+    "beginnerChoosePal": "AltStore PAL ↗",
     "beginnerSideQuestion": null,
     "beginnerSideAnswer": null,
-    "beginnerChooseSide": null,
-    "beginnerChooseRemote": null,
+    "beginnerChooseSide": "SideStore ↗",
+    "beginnerChooseRemote": "AltStore + Remote AltServer ↗",
     "beginnerClassicQuestion": null,
     "beginnerClassicAnswer": null,
-    "beginnerChooseClassic": null,
-    "beginnerChooseSideloadly": null,
+    "beginnerChooseClassic": "AltStore Classic ↗",
+    "beginnerChooseSideloadly": "Sideloadly ↗",
     "beginnerLcQuestion": null,
     "beginnerLcAnswer": null,
-    "beginnerChooseLc": null,
+    "beginnerChooseLc": "LiveContainer + SideStore ↗",
     "beginnerChooseLcDocs": null,
     "beginnerTvQuestion": null,
     "beginnerTvAnswer": null,
     "beginnerChooseTv": null,
-    "beginnerChooseAtv": null,
+    "beginnerChooseAtv": "atvloadly ↗",
     "beginnerStillUnsureTitle": null,
     "beginnerStillUnsureText": null,
     "beginnerGlossaryTitle": null,
@@ -49,7 +49,7 @@
     "guidePathDesktopDesc": null,
     "guidePathTrollTitle": null,
     "guidePathTrollDesc": null,
-    "guidePathTvTitle": null,
+    "guidePathTvTitle": "Apple TV",
     "guidePathTvDesc": null,
     "guideOpenDocs": "فتح الدليل الرسمي ↗",
     "guideSourceInstallersTitle": null,
@@ -67,7 +67,7 @@
     "guideRefresh": "التجديد / انتهاء الصلاحية",
     "guideAccount": "حساب Apple مجاني",
     "guideAltBest": null,
-    "guideAltDevice": null,
+    "guideAltDevice": "iPhone / iPad",
     "guideAltComputer": null,
     "guideAltRefresh": null,
     "guideRemoteBest": null,
@@ -75,15 +75,15 @@
     "guideRemoteRefresh": null,
     "guideYes": "نعم",
     "guideSideBest": null,
-    "guideSideDevice": null,
+    "guideSideDevice": "iOS / iPadOS 15+",
     "guideSideComputer": null,
     "guideSideRefresh": null,
     "guideLcBest": null,
-    "guideLcDevice": null,
+    "guideLcDevice": "iOS / iPadOS 15+",
     "guideLcComputer": null,
     "guideLcRefresh": null,
     "guideSideloadlyBest": null,
-    "guideSideloadlyDevice": null,
+    "guideSideloadlyDevice": "iPhone / iPad / Apple TV",
     "guideSideloadlyComputer": null,
     "guideSideloadlyRefresh": null,
     "guideTrollBest": null,
@@ -92,7 +92,7 @@
     "guideTrollRefresh": null,
     "guideNotNeeded": "غير مطلوب للتوقيع",
     "guideAtvBest": null,
-    "guideAtvDevice": null,
+    "guideAtvDevice": "Apple TV",
     "guideAtvComputer": null,
     "guideAtvRefresh": null,
     "guideLimitsTitle": null,
@@ -143,7 +143,7 @@
     "resourceMedia": "الوسائط",
     "resourceMonitoring": "المراقبة",
     "resourceSideloading": "التثبيت الجانبي",
-    "resourceAppleTV": null,
+    "resourceAppleTV": "Apple TV",
     "resourceCobaltDesc": null,
     "resourceChangeDetectionDesc": null,
     "resourceAltStoreDesc": null,
@@ -171,9 +171,9 @@
     "resourceDisk": "القرص",
     "resourceArchive": "الأرشيفات",
     "resourceBoot": "USB قابل للتمهيد",
-    "resourceRaspberryPi": null,
+    "resourceRaspberryPi": "Raspberry Pi",
     "resourceAutomation": "الأتمتة",
-    "resourceApple": null,
+    "resourceApple": "Apple",
     "resourceDevelopment": "التطوير",
     "resourceRecording": "التسجيل",
     "resourceCommunication": "التواصل",
@@ -310,12 +310,12 @@
     "guidePalRefresh": null,
     "guidePalAccount": null,
     "guideFlareBest": null,
-    "guideFlareDevice": null,
+    "guideFlareDevice": "iPhone / iPad",
     "guideFlareComputer": null,
     "guideFlareRefresh": null,
     "guideFlareAccount": null,
     "guideFeatherBest": null,
-    "guideFeatherDevice": null,
+    "guideFeatherDevice": "iPhone / iPad",
     "guideFeatherComputer": null,
     "guideFeatherRefresh": null,
     "guideFeatherAccount": null
@@ -459,9 +459,9 @@
     "troubleChipPairing": null,
     "troubleChipCertificate": null,
     "troubleChipLimits": null,
-    "troubleChipLiveContainer": null,
-    "troubleChipAltServer": null,
-    "troubleChipAll": null,
+    "troubleChipLiveContainer": "LiveContainer",
+    "troubleChipAltServer": "AltServer",
+    "troubleChipAll": "الكل",
     "troubleLoginQ": null,
     "troubleLoginA": null,
     "troubleAutoRefreshQ": null,
@@ -502,11 +502,11 @@
   },
   "guide/GUIDE_EXTRA_COPY": {
     "troubleChipNetwork": null,
-    "troubleChipSources": null,
+    "troubleChipSources": "المصادر",
     "troubleChipInstall": null,
-    "troubleChipJit": null,
+    "troubleChipJit": "JIT",
     "troubleChipLaunch": null,
-    "troubleChipAppleTv": null,
+    "troubleChipAppleTv": "Apple TV",
     "guidePalRouteTitle": null,
     "guidePalRouteDesc": null,
     "guideIloaderTitle": null,
@@ -576,8 +576,8 @@
     "fixPairing": null,
     "fixCertificate": null,
     "fixLimits": null,
-    "fixLiveContainer": null,
-    "fixAltServer": null,
+    "fixLiveContainer": "LiveContainer",
+    "fixAltServer": "AltServer",
     "fixReady": null,
     "fixPrivacy": null,
     "fixShow": null,
@@ -585,8 +585,8 @@
     "setupTitle": null,
     "setupDesc": null,
     "setupDevice": null,
-    "deviceIphone": null,
-    "deviceTv": null,
+    "deviceIphone": "iPhone / iPad",
+    "deviceTv": "Apple TV",
     "setupVersion": null,
     "versionOlder": null,
     "versionUnknown": null,
@@ -626,10 +626,10 @@
     "officialSources": null,
     "jumpLabel": null,
     "jumpBasics": null,
-    "jumpMethods": null,
+    "jumpMethods": "طرق التثبيت",
     "jumpSources": null,
     "jumpCompatibility": null,
-    "jumpTroubleshooting": null
+    "jumpTroubleshooting": "استكشاف الأخطاء وإصلاحها"
   },
   "guide/SETUP_RESULTS": {
     "tv": {
@@ -641,7 +641,7 @@
         null
       ],
       "primary": null,
-      "secondary": null
+      "secondary": "atvloadly ↗"
     },
     "marketplace": {
       "title": null,
@@ -652,7 +652,7 @@
         null
       ],
       "primary": null,
-      "secondary": null
+      "secondary": "AltStore Classic ↗"
     },
     "marketplaceCheck": {
       "title": null,
@@ -663,7 +663,7 @@
         null
       ],
       "primary": null,
-      "secondary": null
+      "secondary": "AltStore Classic ↗"
     },
     "marketplaceUnsupported": {
       "title": null,
@@ -709,7 +709,7 @@
       "secondary": null
     },
     "livecontainer": {
-      "title": null,
+      "title": "LiveContainer + SideStore",
       "text": null,
       "steps": [
         null,
@@ -721,7 +721,7 @@
       "secondaryUrl": "#troubleshooting"
     },
     "sideloadly": {
-      "title": null,
+      "title": "Sideloadly",
       "text": null,
       "steps": [
         null,
@@ -789,7 +789,7 @@
       "url": "#troubleshooting"
     },
     "many": {
-      "title": null,
+      "title": "LiveContainer + SideStore",
       "text": null,
       "steps": [
         null,
@@ -801,7 +801,7 @@
       "secondaryUrl": "#troubleshooting"
     },
     "desktop": {
-      "title": null,
+      "title": "Sideloadly",
       "text": null,
       "steps": [
         null,
@@ -819,7 +819,7 @@
         null
       ],
       "primary": null,
-      "secondary": null
+      "secondary": "atvloadly ↗"
     },
     "permanent": {
       "title": null,
