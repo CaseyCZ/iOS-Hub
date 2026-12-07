@@ -17,10 +17,10 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 
 ## Current status
 
-- Total Sources: **87**
+- Total Sources: **88**
 - Licensed: **8**
 - Permission: **0**
-- Public endpoint: **79**
+- Public endpoint: **80**
 - Restricted: **0**
 - Unreviewed: **0**
 - Binary rehosting enabled: **0**
@@ -117,6 +117,8 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 | WSF Source | `wsf-source` | public-metadata | — | [evidence](https://raw.githubusercontent.com/WSF-Team/WSF/main/repo/app-repo.json) |
 | Nuvio Official | `nuvio` | public-metadata | — | [evidence](https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/cmp-rewrite/store.json) |
 | RyukSign Repository | `ryuksign` | public-metadata | — | [evidence](https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/app-repo.json) |
+
+| PixAP Official Source | `pixap` | public-metadata | — | [evidence](https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json) |
 
 ## Notes
 
