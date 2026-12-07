@@ -2839,6 +2839,44 @@
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/posters/pixap-logo.png",
       "community": false,
       "modified": false
+    },
+    {
+      "id": "kevin-sideload",
+      "name": "Kevin's GitHub Sideload Source",
+      "url": "https://kb01111.github.io/Sideload-Sources/source.json",
+      "website": "https://kb01111.github.io/Sideload-Sources/",
+      "mode": "classic",
+      "official": false,
+      "trusted": false,
+      "recommended": false,
+      "description": {
+        "cs": "Komunitní katalog pro SideStore a AltStore s odkazy na GitHub Releases; obsahuje také upravené aplikace.",
+        "en": "Community catalog for SideStore and AltStore linking to GitHub Releases, including modified apps."
+      },
+      "tags": [
+        "community",
+        "emulator",
+        "utility",
+        "developer",
+        "entertainment",
+        "music",
+        "social",
+        "books",
+        "modified",
+        "tweaks",
+        "catalog"
+      ],
+      "developer": "KB01111",
+      "compliance": {
+        "reviewStatus": "public-metadata",
+        "binaryRehost": false,
+        "evidenceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
+        "reviewedAt": "2026-12-07",
+        "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries."
+      },
+      "iconURL": "https://kb01111.github.io/Sideload-Sources/assets/apple-touch-icon.png",
+      "community": true,
+      "modified": true
     }
   ]
 }
