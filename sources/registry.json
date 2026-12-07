@@ -2807,6 +2807,38 @@
         "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries."
       },
       "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png"
+    },
+    {
+      "id": "pixap",
+      "name": "PixAP Official Source",
+      "url": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json",
+      "website": "https://github.com/Duke486/PixAP",
+      "mode": "classic",
+      "official": true,
+      "trusted": false,
+      "recommended": false,
+      "description": {
+        "cs": "Oficiální zdroj pro PixAP, open-source nativní Swift klient pro Pixiv (iOS/iPadOS 26+).",
+        "en": "Official source for PixAP, an open-source native Swift Pixiv client for iOS and iPadOS 26+."
+      },
+      "tags": [
+        "official",
+        "open-source",
+        "entertainment",
+        "reader",
+        "pixiv"
+      ],
+      "developer": "Duke486",
+      "compliance": {
+        "reviewStatus": "public-metadata",
+        "binaryRehost": false,
+        "evidenceURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json",
+        "reviewedAt": "2026-12-07",
+        "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries."
+      },
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/posters/pixap-logo.png",
+      "community": false,
+      "modified": false
     }
   ]
 }
