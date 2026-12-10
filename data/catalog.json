@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:27:17Z",
+  "generatedAt": "2026-12-10T03:05:03Z",
   "sources": [
     {
       "id": "utm",
@@ -311,7 +311,7 @@
           "name": "StikDebug",
           "bundleIdentifier": "com.stik.stikdebug",
           "developerName": "StikDebug Team",
-          "version": "3.2.2",
+          "version": "3.3.0",
           "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
           "subtitle": "On-device JIT enabler and device toolbox."
         }
@@ -829,7 +829,7 @@
           "name": "Fortnite",
           "bundleIdentifier": "com.epicgames.FortniteGame",
           "developerName": "Epic Games Sweden AB",
-          "version": "44.00",
+          "version": "44.00.1",
           "iconURL": "https://cdn1.epicgames.com/item/fn/FN_Logo_512x512_1024x1024-0a19a924e7f61249ab0c76569abfdc31",
           "subtitle": ""
         },
@@ -2420,11 +2420,19 @@
     {
       "id": "owo-source",
       "name": "OwO Source",
-      "appCount": 180,
+      "appCount": 181,
       "catalogLimited": true,
       "iconURL": "https://raw.githubusercontent.com/OwO-Network/Repo/main/icons/owo.repo.icon.png",
       "sourceURL": "https://repo.owo.network/",
       "apps": [
+        {
+          "name": "Feather",
+          "bundleIdentifier": "kh.crysalis.feather",
+          "developerName": "",
+          "version": "2.10.1",
+          "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/kh.crysalis.feather.png",
+          "subtitle": ""
+        },
         {
           "name": "Mori",
           "bundleIdentifier": "com.mori.downloader",
@@ -3695,14 +3703,6 @@
           "developerName": "",
           "version": "8.0.44",
           "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Twitter",
-          "bundleIdentifier": "com.atebits.Tweetie2",
-          "developerName": "",
-          "version": "10.19",
-          "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
           "subtitle": ""
         }
       ]
@@ -8735,7 +8735,7 @@
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
           "developerName": "pxx917144686",
-          "version": "3.1.0",
+          "version": "3.1.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "iOS 应用下载与签名工具"
         },
@@ -8831,7 +8831,7 @@
           "name": "CarWithin",
           "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
           "developerName": "xmz28",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
           "subtitle": "在 iPhone 上运行并操作 CarPlay"
         },
@@ -8999,7 +8999,7 @@
           "name": "Ghost Remote",
           "bundleIdentifier": "wiki.qaq.GhostRemote",
           "developerName": "OwnGoal Studio",
-          "version": "1.6.43",
+          "version": "1.6.44",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
           "subtitle": "Open terminals on your other iGhostVT devices"
         },
@@ -9031,7 +9031,7 @@
           "name": "HGhubX",
           "bundleIdentifier": "com.hghubx.app",
           "developerName": "zxsos",
-          "version": "3.7.0",
+          "version": "3.7.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
           "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端"
         },
@@ -9047,7 +9047,7 @@
           "name": "iBuilder",
           "bundleIdentifier": "dev.ibuilder.app",
           "developerName": "Absenti",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
           "subtitle": "Switch games, built on your iPhone"
         },
@@ -9143,7 +9143,7 @@
           "name": "LiLite",
           "bundleIdentifier": "com.liuliuya.PiliNative",
           "developerName": "liuliuya2333",
-          "version": "1.0.69",
+          "version": "1.0.70",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
           "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端"
         },
@@ -11499,8 +11499,8 @@
           "name": "CBNote",
           "bundleIdentifier": "net.cizzuk.cbnote",
           "developerName": "Cizzuk",
-          "version": "3.0",
-          "iconURL": "https://i.cizzuk.net/altstore/cbnote/v3.0/icon.png",
+          "version": "3.1",
+          "iconURL": "https://i.cizzuk.net/altstore/cbnote/v3.1/icon.png",
           "subtitle": "Replace Camera Control with Note app"
         },
         {
@@ -11673,7 +11673,7 @@
           "name": "PPSSPP",
           "bundleIdentifier": "org.ppsspp.ppsspp",
           "developerName": "Henrik Rydgard",
-          "version": "1.20.4",
+          "version": "20000.0.0",
           "iconURL": "https://github.com/hrydgard.png",
           "subtitle": "PSP emulator (iOS, Android, Desktop)"
         },
@@ -11865,7 +11865,7 @@
           "name": "Mirarr",
           "bundleIdentifier": "com.example.Mirarr",
           "developerName": "Mirarr App",
-          "version": "3.3.5",
+          "version": "3.3.6",
           "iconURL": "https://github.com/mirarr-app.png",
           "subtitle": "FOSS movie & TV app — watch movies and TV shows"
         },
