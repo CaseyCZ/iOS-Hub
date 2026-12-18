@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:07:23Z",
+  "generatedAt": "2026-12-18T05:27:03Z",
   "sources": [
     {
       "id": "utm",
@@ -55,7 +55,7 @@
           "name": "iFly",
           "bundleIdentifier": "com.provenance.ifly",
           "developerName": "Provenance Emu",
-          "version": "1.0.0+1796967011",
+          "version": "1.0.0+1797495084",
           "iconURL": "https://ifly-emu.com/icon-1024.png",
           "subtitle": "Dreamcast Emulator for iOS & tvOS"
         },
@@ -3726,11 +3726,19 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 209,
+      "appCount": 210,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
+        {
+          "name": "Stremio-2.0.7",
+          "bundleIdentifier": "com.stremio.pal",
+          "developerName": "Stremio-2.0.7 x CyPwn",
+          "version": "2.0.7",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+          "subtitle": ""
+        },
         {
           "name": "Stremio-2.0.6",
           "bundleIdentifier": "com.stremio.pal",
@@ -5162,25 +5170,73 @@
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
           "subtitle": ""
-        },
-        {
-          "name": "RefacePro_3.12.0",
-          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
-          "developerName": "RefacePro_3.12.0 x CyPwn",
-          "version": "3.12.0",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
-          "subtitle": ""
         }
       ]
     },
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10948,
+      "appCount": 10955,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "UnifiedDictionary",
+          "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
+          "developerName": "",
+          "version": "36.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
+          "subtitle": ""
+        },
+        {
+          "name": "MDClock",
+          "bundleIdentifier": "tech.miidii.MDClock",
+          "developerName": "",
+          "version": "2.79.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+          "subtitle": ""
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "",
+          "version": "2026.10",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Unknown app",
+          "bundleIdentifier": "tech.miidii.MDBlank",
+          "developerName": "",
+          "version": "4.4.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Action",
+          "bundleIdentifier": "com.future.kapi",
+          "developerName": "",
+          "version": "4.51.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SnapEdit",
+          "bundleIdentifier": "com.sfun.snapedit",
+          "developerName": "",
+          "version": "6.34",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AdobeFresco",
+          "bundleIdentifier": "com.adobe.fresco.ios",
+          "developerName": "",
+          "version": "8.3.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
+          "subtitle": ""
+        },
         {
           "name": "VDIT",
           "bundleIdentifier": "me.imgbase.videoday",
@@ -6199,10 +6255,10 @@
         },
         {
           "name": "Unknown app",
-          "bundleIdentifier": "com.intsig.CamScannerLite",
+          "bundleIdentifier": "tech.miidii.MDBlank",
           "developerName": "",
           "version": "7.31.5",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png",
           "subtitle": ""
         },
         {
@@ -6723,62 +6779,6 @@
           "developerName": "",
           "version": "1.19.5",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.roehl.habitkit.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Vibes",
-          "bundleIdentifier": "com.andyworks.vibes",
-          "developerName": "",
-          "version": "1.31",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.vibes.png",
-          "subtitle": ""
-        },
-        {
-          "name": "VDIT",
-          "bundleIdentifier": "me.imgbase.videoday",
-          "developerName": "",
-          "version": "5.1.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
-          "subtitle": ""
-        },
-        {
-          "name": "ScannerPro",
-          "bundleIdentifier": "com.readdle.Scanner",
-          "developerName": "",
-          "version": "9.1.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
-          "subtitle": ""
-        },
-        {
-          "name": "OrangePhone",
-          "bundleIdentifier": "com.orange.telephone",
-          "developerName": "",
-          "version": "7.3.6",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.orange.telephone.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Lyfta",
-          "bundleIdentifier": "com.lyftaios",
-          "developerName": "",
-          "version": "1.173",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-          "subtitle": ""
-        },
-        {
-          "name": "LEMOFM",
-          "bundleIdentifier": "com.LEMO.LemoFM",
-          "developerName": "",
-          "version": "2.7.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Duolingo",
-          "bundleIdentifier": "com.duolingo.DuolingoMobile",
-          "developerName": "",
-          "version": "7.151.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
           "subtitle": ""
         }
       ]
@@ -8735,7 +8735,7 @@
           "name": "AnimeFlow",
           "bundleIdentifier": "com.ligg.animeflow",
           "developerName": "openAnimeFlow",
-          "version": "2.8.0",
+          "version": "2.8.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
           "subtitle": "跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕"
         },
@@ -8759,7 +8759,7 @@
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
           "developerName": "pxx917144686",
-          "version": "3.2.1",
+          "version": "3.2.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "iOS 应用下载与签名工具"
         },
@@ -8831,7 +8831,7 @@
           "name": "BitChord",
           "bundleIdentifier": "com.music.bitchord",
           "developerName": "Hero154",
-          "version": "1.0.2",
+          "version": "1.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
           "subtitle": "Open-source YouTube Music client for iPhone and iPad"
         },
@@ -8959,7 +8959,7 @@
           "name": "Dusklight",
           "bundleIdentifier": "dev.twilitrealm.dusk",
           "developerName": "Twilit Realm",
-          "version": "2.0.3",
+          "version": "2.0.4",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
           "subtitle": "A native port of a classic adventure"
         },
@@ -9175,7 +9175,7 @@
           "name": "Jellume",
           "bundleIdentifier": "app.altriayu.jellume",
           "developerName": "Altria",
-          "version": "1.25.2",
+          "version": "1.26.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
           "subtitle": "Jellyfin 和 Emby 媒体库客户端"
         },
@@ -9767,7 +9767,7 @@
           "name": "小浣熊阅读",
           "bundleIdentifier": "com.epiboly.legado",
           "developerName": "Aminark",
-          "version": "0.1.25",
+          "version": "0.1.26",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
           "subtitle": "搜书快一点，读书舒服一点"
         },
@@ -10258,7 +10258,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 19646,
+      "appCount": 19741,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10288,76 +10288,236 @@
           "subtitle": "Best pick. Taurus 0.60.6"
         },
         {
-          "name": "Voxel",
-          "bundleIdentifier": "dev.voxel.game",
-          "developerName": "@ipa_dark",
-          "version": "0.16.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1914.png",
-          "subtitle": "@ipa_dark | 🔄 Voxel (Minecraft Java Edition) 🇷🇺 Нативный клиент Minecraft Java Edition для iOS без JIT и джейлбрейка. Работает на движке Rust и…"
+          "name": "Astral Slim 0.28.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.28.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
         },
         {
-          "name": "One4Wall",
-          "bundleIdentifier": "one4studio.wallpaper.one4wall",
-          "developerName": "@Sa1y0miii",
-          "version": "5.2.1",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17669.png",
-          "subtitle": "Close the subscription page"
+          "name": "Astral 0.28.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.28.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
         },
         {
-          "name": "Flipo",
-          "bundleIdentifier": "rest.gotcha.flipo",
-          "developerName": "@Sa1y0miii",
-          "version": "2.6.7",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17663.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "Labbet",
-          "bundleIdentifier": "app.labbet.labbet",
-          "developerName": "@Sa1y0miii",
-          "version": "2.71",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17654.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "Bookvo",
-          "bundleIdentifier": "com.mmt.bookvo",
-          "developerName": "@Sa1y0miii",
-          "version": "8.1.0",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17651.png",
-          "subtitle": "Click “maybe later” on purchase page if subscription is not unlocked"
-        },
-        {
-          "name": "Century",
-          "bundleIdentifier": "com.waldostudiobv.century",
-          "developerName": "@Sa1y0miii",
-          "version": "1.56.2",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17648.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "Notewise",
-          "bundleIdentifier": "com.ziikr.ios.notewise",
-          "developerName": "@Sa1y0miii",
-          "version": "4.2.12",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17645.png",
-          "subtitle": "Pro subscription unlocked"
-        },
-        {
-          "name": "Cat Weather",
-          "bundleIdentifier": "com.dro1d.droid-weather",
-          "developerName": "@Sa1y0miii",
-          "version": "5.5.4",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17642.png",
-          "subtitle": "Close the subscription page"
-        },
-        {
-          "name": "BitChord (1.4.0) Not Patched - Karthik",
+          "name": "BitChord (1.3.0 Build 10) Patched - IPAVault",
           "bundleIdentifier": "com.music.bitchord",
           "developerName": "TubeVault",
-          "version": "1.4.0",
+          "version": "1.3",
           "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
           "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
+        },
+        {
+          "name": "BitChord (1.3.0 Build 10) Not Patched - Maanya145",
+          "bundleIdentifier": "com.music.bitchord",
+          "developerName": "TubeVault",
+          "version": "1.3",
+          "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+          "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
+        },
+        {
+          "name": "BitChord (1.5.0) Not Patched - Karthik",
+          "bundleIdentifier": "com.music.bitchord",
+          "developerName": "TubeVault",
+          "version": "1.5.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+          "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
+        },
+        {
+          "name": "UnifiedDictionary",
+          "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
+          "developerName": "AppTesters IPA Repo",
+          "version": "36.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "MDClock",
+          "bundleIdentifier": "tech.miidii.MDClock",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2.79.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+          "subtitle": "Pro unlocked"
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2026.10",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "MD_Widgets_Live_Wallpaper_v4_4_5_Pro_Unlocked_blatant_Patched",
+          "bundleIdentifier": "tech.miidii.MDBlank",
+          "developerName": "@blatants",
+          "version": "4.4.5",
+          "iconURL": "https://fastsign.dev/tg-icon/blatants/14277.png",
+          "subtitle": "Tweaks: MDWidgets"
+        },
+        {
+          "name": "BitChord",
+          "bundleIdentifier": "com.music.bitchord",
+          "developerName": "@ipavault",
+          "version": "1.3",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1970.png",
+          "subtitle": "@ipavault | 🎧 BitChord 1.3.0-10 BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced…"
+        },
+        {
+          "name": "Action",
+          "bundleIdentifier": "com.future.kapi",
+          "developerName": "AppTesters IPA Repo",
+          "version": "4.51.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+          "subtitle": "Subscription unlocked. AI features may not work as expected. DO NOT report any issues related to these features"
+        },
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
+        },
+        {
+          "name": "Retrine (v1.0.3 Beta 1 - Not Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.6",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Retrine (v1.0.3 Beta 1 - Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.6",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "iOS ONLY!! TwitchUnblock (v1.7.5) - IPAVault (Patched)",
+          "bundleIdentifier": "com.mxfia19.twitchunblock",
+          "developerName": "TubeVault",
+          "version": "1.7.5",
+          "iconURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-Icon.png",
+          "subtitle": "@ipavault | 👀 Builds of TwitchUnblock Builds: 👀 TwitchUnblock 1.7.5 (iOS) 👀 TwitchUnblockTV 0.1.80 (tvOS) TwitchUnblock is an open-source Twitch…"
+        },
+        {
+          "name": "iOS ONLY!! TwitchUnblock (v1.7.5)",
+          "bundleIdentifier": "com.mxfia19.twitchunblock",
+          "developerName": "TubeVault",
+          "version": "1.7.5",
+          "iconURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-Icon.png",
+          "subtitle": "TwitchUnblock is an open-source Twitch client that lets you watch VODs and live streams without a subscription, at full quality. See more about this…"
+        },
+        {
+          "name": "Overdrop",
+          "bundleIdentifier": "com.weather.overdrop",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+          "subtitle": "Pro unlocked"
+        },
+        {
+          "name": "JSCodePad",
+          "bundleIdentifier": "com.markodevcic.js-code-pad",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.11.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+          "subtitle": "Subscription unlocked. >Click restore purchases and restart the app"
+        },
+        {
+          "name": "CoinID",
+          "bundleIdentifier": "com.aiby.wtcoin",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.31",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "Drafts",
+          "bundleIdentifier": "com.agiletortoise.Drafts5",
+          "developerName": "AppTesters IPA Repo",
+          "version": "56.0.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+          "subtitle": "Subscription unlocked. >Click restore purchase and restart the app"
+        },
+        {
+          "name": "Koloro",
+          "bundleIdentifier": "org.skydomain.foodcamera",
+          "developerName": "AppTesters IPA Repo",
+          "version": "4.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+          "subtitle": "Subscription unlocked. Ignore purchase pages all features should work"
+        },
+        {
+          "name": "ProCCD",
+          "bundleIdentifier": "com.yengshine.proccd",
+          "developerName": "AppTesters IPA Repo",
+          "version": "7.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "SODA",
+          "bundleIdentifier": "com.snowcorp.soda",
+          "developerName": "AppTesters IPA Repo",
+          "version": "10.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png",
+          "subtitle": "Subscription unlocked. Ignore purchase popup's and restart the app if subscription isn't active"
+        },
+        {
+          "name": "Lyfta",
+          "bundleIdentifier": "com.lyftaios",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.176",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "VDIT",
+          "bundleIdentifier": "me.imgbase.videoday",
+          "developerName": "AppTesters IPA Repo",
+          "version": "5.1.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "AdobeFresco",
+          "bundleIdentifier": "com.adobe.fresco.ios",
+          "developerName": "AppTesters IPA Repo",
+          "version": "8.3.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
+          "subtitle": "Subscription unlocked. Log in with a random account (switch to the U.S. region if Adobe is blocked). Select the highest plan and click Buy then Cance…"
+        },
+        {
+          "name": "SnapEdit",
+          "bundleIdentifier": "com.sfun.snapedit",
+          "developerName": "AppTesters IPA Repo",
+          "version": "6.34",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+          "subtitle": "Pro unlocked"
+        },
+        {
+          "name": "Twitch (TwitchAdBlock 0.1.35)",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "@ipavault",
+          "version": "32.5",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1936.png",
+          "subtitle": "Tweaks: PathRedirect, TwitchAdBlock"
+        },
+        {
+          "name": "Twitch (TwitchAdBlock 0.1.35 Glass)",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "@ipavault",
+          "version": "32.5",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1937.png",
+          "subtitle": "Tweaks: PathRedirect, TwitchAdBlock"
         },
         {
           "name": "TwitchAdBlock (v0.1.35 - gunnerkidBT) - Patched",
@@ -10384,284 +10544,124 @@
           "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
         },
         {
-          "name": "Nuvio Enhanced",
-          "bundleIdentifier": "com.nuvio.media",
-          "developerName": "scholars lounge",
-          "version": "1.1.0-beta.9",
-          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92144.png",
-          "subtitle": "@ipavault | 📹 Builds of Nuvio 1.1.0 Beta 9 Builds: 📹 Nuvio Full Release 📹 Nuvio Enhanced Release A free, open-source media player for your phone…"
-        },
-        {
-          "name": "Nuvio",
-          "bundleIdentifier": "com.nuvio.media",
-          "developerName": "scholars lounge",
-          "version": "1.1.0-beta.9",
-          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92143.png",
-          "subtitle": "@ipavault | 📹 Builds of Nuvio 1.1.0 Beta 9 Builds: 📹 Nuvio Full Release 📹 Nuvio Enhanced Release A free, open-source media player for your phone…"
-        },
-        {
-          "name": "Spotify (Retrine 1.0.2)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1942.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Spotify (Retrine 1.0.2 · no plugins)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1943.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Discord (astral 0.19.0)",
+          "name": "Discord",
           "bundleIdentifier": "com.hammerandchisel.discord",
           "developerName": "@ipavault",
-          "version": "360.0_0.19.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1938.png",
+          "version": "360.0_0.28.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1968.png",
           "subtitle": "Tweaks: astral"
         },
         {
-          "name": "Discord (astral 0.19.0 slim)",
+          "name": "Discord (astral 0.27.1)",
           "bundleIdentifier": "com.hammerandchisel.discord",
           "developerName": "@ipavault",
-          "version": "360.0_0.19.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1939.png",
+          "version": "360.0_0.27.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1966.png",
           "subtitle": "Tweaks: astral"
         },
         {
-          "name": "Captions",
-          "bundleIdentifier": "boomer.Smart-Video",
-          "developerName": "AppTesters IPA Repo",
-          "version": "13.48.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
-          "subtitle": "Scale Subscription unlocked. Restart the app if subscription isn't active"
-        },
-        {
-          "name": "Lightroom",
-          "bundleIdentifier": "com.adobe.lrmobilephone",
-          "developerName": "AppTesters IPA Repo",
-          "version": "12.1.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.lrmobilephone.png",
-          "subtitle": "Subscription unlocked. For iPhone 🚧"
-        },
-        {
-          "name": "Lightroom",
-          "bundleIdentifier": "com.adobe.lrmobile",
-          "developerName": "@blatants",
-          "version": "12.1.2",
-          "iconURL": "https://fastsign.dev/tg-icon/blatants/14238.png",
-          "subtitle": "Subscription unlocked. For iPad 🚧"
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
-        },
-        {
-          "name": "Retrine (v1.0.2 Beta 5 - Not Patched) IPAVault",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "TubeVault",
-          "version": "9.2.6",
-          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "YTPlusYTweaks (6.0.2 - iOS SDK 16.5)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.50.4",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite, DontEatMyContent, YouTubeDislikesReturn +7"
-        },
-        {
-          "name": "YTKACE (1.2.2) - Bonus Tweaks (Drifty)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.50.4",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTKACE, Alderis, DontEatMyContent +5"
-        },
-        {
-          "name": "YTPlus/YTLite Cracked (6.0.2 - iOS 14+ Support)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "19.20.2",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite"
-        },
-        {
-          "name": "YTPlus/YTLite Cracked (6.0.2 - iOS 15+ Support)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "20.21.6",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite"
-        },
-        {
-          "name": "YTPlus/YTLite Cracked (6.0.2 - iOS 16+ Support)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.33.6",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite"
-        },
-        {
-          "name": "YTPlus/YTLite Cracked (6.0.2)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.50.4",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite"
-        },
-        {
-          "name": "YTPlus/YTLite Cracked (6.0.2) - v21.50.4 (itzzace0)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.50.4",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5"
-        },
-        {
-          "name": "PeakVisor",
-          "bundleIdentifier": "ru.routes.peakvisor",
-          "developerName": "AppTesters IPA Repo",
-          "version": "5.132",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "Duolingo",
-          "bundleIdentifier": "com.duolingo.DuolingoMobile",
-          "developerName": "AppTesters IPA Repo",
-          "version": "7.152.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
-          "subtitle": "Duolingo MAX unlocked. Sign-in with google/apple"
-        },
-        {
-          "name": "RiseSleep",
-          "bundleIdentifier": "com.risesci.nyx",
-          "developerName": "AppTesters IPA Repo",
-          "version": "0.1.662",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-          "subtitle": "Subscription unlocked. >Certificate with healthkit entitlement is required"
-        },
-        {
-          "name": "CMProCalc",
-          "bundleIdentifier": "com.calculated.laurene",
-          "developerName": "AppTesters IPA Repo",
-          "version": "346",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.calculated.laurene.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "SHRED",
-          "bundleIdentifier": "com.shred.shredlabs",
-          "developerName": "AppTesters IPA Repo",
-          "version": "6.0.3",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shred.shredlabs.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "SnoreLab",
-          "bundleIdentifier": "com.revivasoftworks.Snore-Lab",
-          "developerName": "AppTesters IPA Repo",
-          "version": "6.6.4",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.revivasoftworks.Snore-Lab.png",
-          "subtitle": "Subscription unlocked. Click restore or restart the app if not unlocked"
-        },
-        {
-          "name": "Luminar",
-          "bundleIdentifier": "com.skylum.luminaripad",
-          "developerName": "AppTesters IPA Repo",
-          "version": "5.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "B612",
-          "bundleIdentifier": "com.linecorp.b612",
-          "developerName": "AppTesters IPA Repo",
-          "version": "15.6.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Tripsy",
-          "bundleIdentifier": "app.tripsy.ios",
-          "developerName": "AppTesters IPA Repo",
-          "version": "3.10.15",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.tripsy.ios.png",
-          "subtitle": "Injected with Premium"
-        },
-        {
-          "name": "SNOW",
-          "bundleIdentifier": "com.campmobile.snow",
-          "developerName": "AppTesters IPA Repo",
-          "version": "15.6.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Duolingo",
-          "bundleIdentifier": "com.duolingo.DuolingoMobile",
-          "developerName": "AppTesters IPA Repo",
-          "version": "7.152.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
-          "subtitle": "Injected with Premium"
-        },
-        {
-          "name": "Labbet",
-          "bundleIdentifier": "app.labbet.labbet",
-          "developerName": "AppTesters IPA Repo",
-          "version": "2.71",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "YouTube (YTPlus 6.0.2 base)",
-          "bundleIdentifier": "com.google.ios.youtube",
+          "name": "Discord (astral 0.27.1 slim)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
           "developerName": "@ipavault",
-          "version": "19.20.2",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1919.png",
-          "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4"
+          "version": "360.0_0.27.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1967.png",
+          "subtitle": "Tweaks: astral"
         },
         {
-          "name": "YouTube (YTPlus 6.0.2 base)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "@ipavault",
-          "version": "20.21.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1920.png",
-          "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4"
+          "name": "BitChord (1.5.0) Patched - IPAVault",
+          "bundleIdentifier": "com.music.bitchord",
+          "developerName": "TubeVault",
+          "version": "1.5.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+          "subtitle": "@ipavault | 🎧 BitChord 1.5.0 BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced Lyrics…"
         },
         {
-          "name": "YouTube (YTPlus 6.0.2 base)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "@ipavault",
-          "version": "21.50.4",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1922.png",
-          "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4"
+          "name": "Twitter",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "actuallyaridan, orionblur, nyaathea",
+          "version": "12.53",
+          "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/icon_rounded.png",
+          "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit"
         },
         {
-          "name": "YouTube (YTPlus 6.0.2)",
-          "bundleIdentifier": "com.google.ios.youtube",
+          "name": "Instagram (Sparkle 1.7.0)",
+          "bundleIdentifier": "com.burbn.instagram",
           "developerName": "@ipavault",
-          "version": "19.20.2",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1923.png",
-          "subtitle": "Tweaks: YTLite, DontEatMyContent, MaxTubeSections +16"
+          "version": "459.1.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1961.png",
+          "subtitle": "Tweaks: Sparkle"
         },
         {
-          "name": "YouTube (YTPlus 6.0.2)",
-          "bundleIdentifier": "com.google.ios.youtube",
+          "name": "Instagram (Sparkle 1.7.0 · no plugins)",
+          "bundleIdentifier": "com.burbn.instagram",
           "developerName": "@ipavault",
-          "version": "20.21.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1924.png",
-          "subtitle": "Tweaks: YTLite, DontEatMyContent, MaxTubeSections +16"
+          "version": "459.1.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1962.png",
+          "subtitle": "Tweaks: Sparkle"
+        },
+        {
+          "name": "Discord (astral 0.27.0)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "@ipavault",
+          "version": "360.0_0.27.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1959.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Discord (astral 0.27.0 slim)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "@ipavault",
+          "version": "360.0_0.27.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1960.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "X (NFB 7.5.0)",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "@ipavault",
+          "version": "12.53",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1955.png",
+          "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit"
+        },
+        {
+          "name": "X (NFB+TWI 7.5.0)",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "@ipavault",
+          "version": "12.53",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1956.png",
+          "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit +2"
+        },
+        {
+          "name": "Twitter",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "@ipavault",
+          "version": "12.53",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1958.png",
+          "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit +2"
+        },
+        {
+          "name": "Instagram (RyukGram 2.0.0)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "@ipavault",
+          "version": "459.1.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1953.png",
+          "subtitle": "Tweaks: RyukGram"
+        },
+        {
+          "name": "Instagram (RyukGram 2.0.0 · no plugins)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "@ipavault",
+          "version": "459.1.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1954.png",
+          "subtitle": "Tweaks: RyukGram"
+        },
+        {
+          "name": "Messenger",
+          "bundleIdentifier": "com.facebook.Messenger",
+          "developerName": "@ipavault",
+          "version": "591.0.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1952.png",
+          "subtitle": "@ipavault | 📘 Messenger 591.0.0 (Messenger Plus 1.0.2) Steps to access Messenger Plus settings: Press and hold 📘 messenger on the top More Info…"
         }
       ]
     },
@@ -11611,8 +11611,8 @@
           "name": "Side Search",
           "bundleIdentifier": "net.cizzuk.sidesearch",
           "developerName": "Cizzuk",
-          "version": "4.3",
-          "iconURL": "https://i.cizzuk.net/altstore/sidesearch/v4.3/icon.png",
+          "version": "4.4",
+          "iconURL": "https://i.cizzuk.net/altstore/sidesearch/v4.4/icon.png",
           "subtitle": "Use your Favorite Voice Assistant"
         },
         {
@@ -11752,7 +11752,7 @@
     {
       "id": "kevin-sideload",
       "name": "Kevin's GitHub Sideload Source",
-      "appCount": 53,
+      "appCount": 54,
       "catalogLimited": false,
       "iconURL": "https://github.com/KB01111.png",
       "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -11889,7 +11889,7 @@
           "name": "Twitter/X Mods (BHTwitter + NeoFreeBird)",
           "bundleIdentifier": "com.atebits.Tweetie2",
           "developerName": "BandarHL and NeoFreeBird contributors",
-          "version": "7.4.2",
+          "version": "6.12.0",
           "iconURL": "https://github.com/BandarHL.png",
           "subtitle": "Modified X/Twitter builds with ad blocking and downloads"
         },
@@ -12179,6 +12179,14 @@
           "developerName": "margbug01",
           "version": "0.4.2",
           "iconURL": "https://github.com/margbug01.png",
+          "subtitle": "Community-maintained iOS app"
+        },
+        {
+          "name": "DSH Go",
+          "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+          "developerName": "ccch1mneyyy",
+          "version": "2.1.0",
+          "iconURL": "https://github.com/ccch1mneyyy.png",
           "subtitle": "Community-maintained iOS app"
         }
       ]
