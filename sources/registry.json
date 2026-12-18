@@ -2877,6 +2877,39 @@
       "iconURL": "https://kb01111.github.io/Sideload-Sources/assets/apple-touch-icon.png",
       "community": true,
       "modified": true
+    },
+    {
+      "id": "recon-bolt-revived",
+      "name": "Recon Bolt Revived Official Source",
+      "url": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json",
+      "website": "https://github.com/TMaume/Recon-Bolt-Revived",
+      "mode": "classic",
+      "official": true,
+      "trusted": false,
+      "recommended": false,
+      "description": {
+        "cs": "Oficiální open-source zdroj aplikace Recon Bolt Revived pro Valorant na iOS 16+; statistiky zápasů, obchod a volitelných 12 widgetů.",
+        "en": "Official open-source AltStore and SideStore source for Recon Bolt Revived, a Valorant iOS 16+ companion with match stats, daily store and optional 12 widgets."
+      },
+      "tags": [
+        "official",
+        "open-source",
+        "games",
+        "utility",
+        "valorant",
+        "widgets"
+      ],
+      "developer": "TMaume",
+      "compliance": {
+        "reviewStatus": "public-metadata",
+        "binaryRehost": false,
+        "evidenceURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json",
+        "reviewedAt": "2026-12-18",
+        "note": "Original public Source URL is listed for discovery and direct install only. iOS Hub does not copy, merge, cache, or rehost the Source feed or IPA binaries. Listing does not imply a security audit or endorsement."
+      },
+      "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+      "community": false,
+      "modified": false
     }
   ]
 }
