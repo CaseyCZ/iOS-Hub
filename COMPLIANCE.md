@@ -17,10 +17,10 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 
 ## Current status
 
-- Total Sources: **89**
+- Total Sources: **90**
 - Licensed: **8**
 - Permission: **0**
-- Public endpoint: **81**
+- Public endpoint: **82**
 - Restricted: **0**
 - Unreviewed: **0**
 - Binary rehosting enabled: **0**
@@ -120,6 +120,7 @@ This file documents how iOS Hub treats third-party Source endpoints. It is an en
 
 | PixAP Official Source | `pixap` | public-metadata | — | [evidence](https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json) |
 | Kevin's GitHub Sideload Source | `kevin-sideload` | public-metadata | — | [evidence](https://kb01111.github.io/Sideload-Sources/source.json) |
+| Recon Bolt Revived Official Source | `recon-bolt-revived` | public-metadata | — | [evidence](https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json) |
 
 ## Notes
 
