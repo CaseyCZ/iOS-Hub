@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:43:58Z",
+  "generatedAt": "2026-12-18T22:00:57Z",
   "sources": [
     {
       "id": "utm",
@@ -3726,25 +3726,41 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 207,
+      "appCount": 209,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
         {
-          "name": "Power Warriors 18.0",
-          "bundleIdentifier": "com.ZombiAriel.Power-Warriors",
-          "developerName": "Power Warriors 18.0 x CyPwn",
-          "version": "18",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Power Warriors 18.0.png",
+          "name": "Stremio-2.0.6",
+          "bundleIdentifier": "com.stremio.pal",
+          "developerName": "Stremio-2.0.6 x CyPwn",
+          "version": "2.0.6",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
           "subtitle": ""
         },
         {
-          "name": "CloverPit-1.4.3",
+          "name": "PowerWarriors_18.0",
+          "bundleIdentifier": "com.ZombiAriel.Power-Warriors",
+          "developerName": "PowerWarriors_18.0 x CyPwn",
+          "version": "18",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/PowerWarriors_18.0.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Stremio-2.0.0",
+          "bundleIdentifier": "com.stremio.pal",
+          "developerName": "Stremio-2.0.0 x CyPwn",
+          "version": "2.0.0",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.0.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CloverPit-1.4.8",
           "bundleIdentifier": "com.PanikArcade.CloverPit",
-          "developerName": "CloverPit-1.4.3 x CyPwn",
-          "version": "1.4.3",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/CloverPit-1.4.3.png",
+          "developerName": "CloverPit-1.4.8 x CyPwn",
+          "version": "1.4.8",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/CloverPit-1.4.8.png",
           "subtitle": ""
         },
         {
@@ -5154,33 +5170,49 @@
           "version": "3.12.0",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
           "subtitle": ""
-        },
-        {
-          "name": "AppCake+",
-          "bundleIdentifier": "cypwn.AppCake+.7.2.2",
-          "developerName": "AppCake+ x CyPwn",
-          "version": "7.2.2",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppCake+.png",
-          "subtitle": ""
-        },
-        {
-          "name": "NewOS",
-          "bundleIdentifier": "cypwn.NewOS.1.0",
-          "developerName": "NewOS x CyPwn",
-          "version": "1.0",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/NewOS.png",
-          "subtitle": ""
         }
       ]
     },
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10965,
+      "appCount": 10969,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "PeakVisor",
+          "bundleIdentifier": "ru.routes.peakvisor",
+          "developerName": "",
+          "version": "5.133",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+          "subtitle": ""
+        },
+        {
+          "name": "GrowMe",
+          "bundleIdentifier": "com.book.summaries.reading",
+          "developerName": "",
+          "version": "1.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Timer",
+          "bundleIdentifier": "com.andyworks.timer",
+          "developerName": "",
+          "version": "3.25",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AdobeExpress",
+          "bundleIdentifier": "com.adobe.post",
+          "developerName": "",
+          "version": "31.3.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png",
+          "subtitle": ""
+        },
         {
           "name": "KineMaster",
           "bundleIdentifier": "com.kinemaster.kios",
@@ -6747,38 +6779,6 @@
           "developerName": "",
           "version": "15.5.10",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Dazz",
-          "bundleIdentifier": "dazz.camera.vintagecamera",
-          "developerName": "",
-          "version": "2.18.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Homeworkouts",
-          "bundleIdentifier": "com.abishkking.maleworkout",
-          "developerName": "",
-          "version": "1.56.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.abishkking.maleworkout.png",
-          "subtitle": ""
-        },
-        {
-          "name": "VSCO",
-          "bundleIdentifier": "co.visualsupply.cam",
-          "developerName": "",
-          "version": "464.0.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
-          "subtitle": ""
-        },
-        {
-          "name": "ShutEye",
-          "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-          "developerName": "",
-          "version": "3.6.6",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
           "subtitle": ""
         }
       ]
@@ -8759,7 +8759,7 @@
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
           "developerName": "pxx917144686",
-          "version": "3.2.2",
+          "version": "3.2.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "iOS 应用下载与签名工具"
         },
@@ -8943,7 +8943,7 @@
           "name": "DSMgr",
           "bundleIdentifier": "com.iky.dsmgr",
           "developerName": "kuroyukihime0",
-          "version": "1.8.3",
+          "version": "1.8.4",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
           "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4"
         },
@@ -9175,7 +9175,7 @@
           "name": "Jellume",
           "bundleIdentifier": "app.altriayu.jellume",
           "developerName": "Altria",
-          "version": "1.27.2",
+          "version": "1.29.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
           "subtitle": "Jellyfin 和 Emby 媒体库客户端"
         },
@@ -9239,7 +9239,7 @@
           "name": "LiveContainer+SideStore",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.15",
+          "version": "3.8.16",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
           "subtitle": "Run iOS apps without actually installing them!"
         },
@@ -9327,7 +9327,7 @@
           "name": "Mornye",
           "bundleIdentifier": "com.zarz.mornye",
           "developerName": "zarzet",
-          "version": "5.5.1",
+          "version": "5.5.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
           "subtitle": "Hi-res music player with downloads"
         },
@@ -9711,7 +9711,7 @@
           "name": "WQ Files",
           "bundleIdentifier": "cz.kolbi.wqfiles",
           "developerName": "kolbicz",
-          "version": "0.9.74",
+          "version": "0.9.75",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
           "subtitle": "File manager for iOS 26 and 27 (worse_query)"
         },
