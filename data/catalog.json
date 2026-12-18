@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:49:57Z",
+  "generatedAt": "2026-12-18T18:43:58Z",
   "sources": [
     {
       "id": "utm",
@@ -347,7 +347,7 @@
           "name": "LiveContainer (nightly)",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.15",
+          "version": "3.8.16",
           "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
           "subtitle": "Run iOS apps without actually installing them!"
         }
@@ -3726,49 +3726,25 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 210,
+      "appCount": 207,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
         {
-          "name": "Stremio-2.0.7",
-          "bundleIdentifier": "com.stremio.pal",
-          "developerName": "Stremio-2.0.7 x CyPwn",
-          "version": "2.0.7",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Stremio-2.0.6",
-          "bundleIdentifier": "com.stremio.pal",
-          "developerName": "Stremio-2.0.6 x CyPwn",
-          "version": "2.0.6",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
-          "subtitle": ""
-        },
-        {
-          "name": "PowerWarriors_18.0",
+          "name": "Power Warriors 18.0",
           "bundleIdentifier": "com.ZombiAriel.Power-Warriors",
-          "developerName": "PowerWarriors_18.0 x CyPwn",
+          "developerName": "Power Warriors 18.0 x CyPwn",
           "version": "18",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/PowerWarriors_18.0.png",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Power Warriors 18.0.png",
           "subtitle": ""
         },
         {
-          "name": "Stremio-2.0.0",
-          "bundleIdentifier": "com.stremio.pal",
-          "developerName": "Stremio-2.0.0 x CyPwn",
-          "version": "2.0.0",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.0.png",
-          "subtitle": ""
-        },
-        {
-          "name": "CloverPit-1.4.8",
+          "name": "CloverPit-1.4.3",
           "bundleIdentifier": "com.PanikArcade.CloverPit",
-          "developerName": "CloverPit-1.4.8 x CyPwn",
-          "version": "1.4.8",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/CloverPit-1.4.8.png",
+          "developerName": "CloverPit-1.4.3 x CyPwn",
+          "version": "1.4.3",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/CloverPit-1.4.3.png",
           "subtitle": ""
         },
         {
@@ -5170,17 +5146,81 @@
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
           "subtitle": ""
+        },
+        {
+          "name": "RefacePro_3.12.0",
+          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
+          "developerName": "RefacePro_3.12.0 x CyPwn",
+          "version": "3.12.0",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AppCake+",
+          "bundleIdentifier": "cypwn.AppCake+.7.2.2",
+          "developerName": "AppCake+ x CyPwn",
+          "version": "7.2.2",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppCake+.png",
+          "subtitle": ""
+        },
+        {
+          "name": "NewOS",
+          "bundleIdentifier": "cypwn.NewOS.1.0",
+          "developerName": "NewOS x CyPwn",
+          "version": "1.0",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/NewOS.png",
+          "subtitle": ""
         }
       ]
     },
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10960,
+      "appCount": 10965,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "KineMaster",
+          "bundleIdentifier": "com.kinemaster.kios",
+          "developerName": "",
+          "version": "8.3.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kinemaster.kios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SkyGuide",
+          "bundleIdentifier": "com.fifthstarlabs.skyguide",
+          "developerName": "",
+          "version": "13.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fifthstarlabs.skyguide.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Locket",
+          "bundleIdentifier": "com.locket.Locket",
+          "developerName": "",
+          "version": "2.78.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AlightMotion",
+          "bundleIdentifier": "com.alightcreative.motion",
+          "developerName": "",
+          "version": "6.2.63",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alightcreative.motion.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
         {
           "name": "Shapeyard",
           "bundleIdentifier": "app.chudo",
@@ -6739,46 +6779,6 @@
           "developerName": "",
           "version": "3.6.6",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Habits",
-          "bundleIdentifier": "com.dreamer.Habits",
-          "developerName": "",
-          "version": "3.39",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-          "subtitle": ""
-        },
-        {
-          "name": "RiseSleep",
-          "bundleIdentifier": "com.risesci.nyx",
-          "developerName": "",
-          "version": "0.1.660",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Rest",
-          "bundleIdentifier": "com.evolve.helm",
-          "developerName": "",
-          "version": "3.214.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
-          "subtitle": ""
-        },
-        {
-          "name": "QrCode",
-          "bundleIdentifier": "com.internet-rocks.codescanner",
-          "developerName": "",
-          "version": "2026.11.14",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
-          "subtitle": ""
-        },
-        {
-          "name": "swipewipe",
-          "bundleIdentifier": "com.aoklab.fewerphotos",
-          "developerName": "",
-          "version": "3.5.8",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aoklab.fewerphotos.png",
           "subtitle": ""
         }
       ]
@@ -8871,7 +8871,7 @@
           "name": "cilicili",
           "bundleIdentifier": "com.rayc.cilicili",
           "developerName": "Rone89",
-          "version": "2.2.2",
+          "version": "2.2.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
           "subtitle": "使用 SwiftUI 开发的BiliBili第三方客户端"
         },
@@ -9175,7 +9175,7 @@
           "name": "Jellume",
           "bundleIdentifier": "app.altriayu.jellume",
           "developerName": "Altria",
-          "version": "1.26.4",
+          "version": "1.27.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
           "subtitle": "Jellyfin 和 Emby 媒体库客户端"
         },
@@ -9765,7 +9765,7 @@
         },
         {
           "name": "ZhihuMinusMinus",
-          "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+          "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
           "developerName": "huamurui",
           "version": "0.10.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
@@ -11841,7 +11841,7 @@
           "name": "LiveContainer",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.15",
+          "version": "3.8.16",
           "iconURL": "https://github.com/LiveContainer.png",
           "subtitle": "Run iOS apps without installing them"
         },
@@ -12017,7 +12017,7 @@
           "name": "TwitchMods",
           "bundleIdentifier": "tv.twitch",
           "developerName": "gunnerkidBT and TwitchAdBlock contributors",
-          "version": "32.4",
+          "version": "32.5",
           "iconURL": "https://github.com/gunnerkidBT.png",
           "subtitle": "Unofficial Twitch client modification"
         },
@@ -12193,9 +12193,35 @@
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
           "developerName": "ccch1mneyyy",
-          "version": "2.1.0",
+          "version": "2.1.1",
           "iconURL": "https://github.com/ccch1mneyyy.png",
           "subtitle": "Community-maintained iOS app"
+        }
+      ]
+    },
+    {
+      "id": "recon-bolt-revived",
+      "name": "Recon Bolt Revived",
+      "appCount": 2,
+      "catalogLimited": false,
+      "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+      "sourceURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json",
+      "apps": [
+        {
+          "name": "Recon Bolt Revived (No Widgets)",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt",
+          "developerName": "TMaume",
+          "version": "2.6",
+          "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+          "subtitle": "1 App ID - Recommended for saving App IDs on free Apple IDs"
+        },
+        {
+          "name": "Recon Bolt Revived (With Widgets)",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt.widgets",
+          "developerName": "TMaume",
+          "version": "2.6",
+          "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+          "subtitle": "2 App IDs - Includes 12 Home & Lock Screen Widgets"
         }
       ]
     }
