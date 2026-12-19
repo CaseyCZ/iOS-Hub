@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:12:48Z",
+  "generatedAt": "2026-12-19T17:08:12Z",
   "sources": [
     {
       "id": "utm",
@@ -55,7 +55,7 @@
           "name": "iFly",
           "bundleIdentifier": "com.provenance.ifly",
           "developerName": "Provenance Emu",
-          "version": "1.0.0+1797634388",
+          "version": "1.0.0+1797662592",
           "iconURL": "https://ifly-emu.com/icon-1024.png",
           "subtitle": "Dreamcast Emulator for iOS & tvOS"
         },
@@ -5176,11 +5176,19 @@
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10978,
+      "appCount": 10979,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
         {
           "name": "Hevy",
           "bundleIdentifier": "com.hevyapp.hevy",
@@ -6771,14 +6779,6 @@
           "developerName": "",
           "version": "3.5.0",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-          "subtitle": ""
-        },
-        {
-          "name": "FreeYourMusic",
-          "bundleIdentifier": "io.stampapp.Stamp",
-          "developerName": "",
-          "version": "11.5.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
           "subtitle": ""
         }
       ]
@@ -8727,7 +8727,7 @@
           "name": "AniCh",
           "bundleIdentifier": "app.anich",
           "developerName": "Sle2p",
-          "version": "1.5.31",
+          "version": "1.5.32",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
           "subtitle": "支持超分辨率的在线动漫弹幕播放器"
         },
@@ -8799,7 +8799,7 @@
           "name": "BCD",
           "bundleIdentifier": "com.thebcd69.bcd",
           "developerName": "thebcd69",
-          "version": "0.1.1014",
+          "version": "0.1.1023",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
           "subtitle": "Windows games on iPhone and iPad"
         },
@@ -9055,7 +9055,7 @@
           "name": "Getipa",
           "bundleIdentifier": "com.sngx.getipa",
           "developerName": "公众号少年歌行pro",
-          "version": "1.5.1",
+          "version": "1.5.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
           "subtitle": "轻量版 iOS IPA 商店客户端"
         },
@@ -9183,7 +9183,7 @@
           "name": "Jellume",
           "bundleIdentifier": "app.altriayu.jellume",
           "developerName": "Altria",
-          "version": "1.29.3",
+          "version": "1.30.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
           "subtitle": "Jellyfin 和 Emby 媒体库客户端"
         },
@@ -9447,7 +9447,7 @@
           "name": "Pikapika",
           "bundleIdentifier": "opensource.pikapika",
           "developerName": "ComicSparks",
-          "version": "1.8.31",
+          "version": "1.8.32",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
           "subtitle": "Ad-free Bika manga client for iOS and other platforms"
         },
@@ -10290,7 +10290,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 18624,
+      "appCount": 18940,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10318,6 +10318,14 @@
           "version": "9.1.90",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Taurus 0.60.6"
+        },
+        {
+          "name": "Minecraft",
+          "bundleIdentifier": "com.mojang.minecraftpe",
+          "developerName": "@kamohacks",
+          "version": "1.26.71",
+          "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17159.png",
+          "subtitle": "@kamohacks | Minecraft 🌎 🆕⬆️⬆️ 🔤🔤🔤🔤 👀👀📛📛📛📛 👀👀📛🟪🟪📛 👀🌱📛🟪🟪📛 👀🌱📛🟪🟪📛🌰 ⛏🌱📛📛📛📛🔥 🌍🌍🌍🌍🌍🌍🌍 😀😀😀😀⚪️⚪️⚪️ 📛😀😀😀😀🥇🥇 ♦️⚪️📛📛📛📛📛 🥇📛📛📛🔥🔥🔥 🔩Features🔩 ✅Paid On Appstore…"
         },
         {
           "name": "NC v19.32.21",
@@ -10368,20 +10376,20 @@
           "subtitle": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig +1"
         },
         {
-          "name": "Spotify (Vitrine 1.0.0)",
+          "name": "Vitrine (v1.0.0 Beta 22 - Not Patched) IPAVault",
           "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
+          "developerName": "TubeVault",
           "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1985.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
         },
         {
-          "name": "Spotify (Vitrine 1.0.0 · no plugins)",
+          "name": "Vitrine (v1.0.0 Beta 22 - Patched) IPAVault",
           "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
+          "developerName": "TubeVault",
           "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1986.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
         },
         {
           "name": "Spotify (Retrine 1.0.3 b3)",
@@ -10406,6 +10414,62 @@
           "version": "2026.50.0",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/1982.png",
           "subtitle": "Tweaks: MoesReddit"
+        },
+        {
+          "name": "Pikapika",
+          "bundleIdentifier": "opensource.pikapika",
+          "developerName": "ComicSparks",
+          "version": "1.8.32",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+          "subtitle": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and…"
+        },
+        {
+          "name": "Jellume",
+          "bundleIdentifier": "app.altriayu.jellume",
+          "developerName": "Altria",
+          "version": "1.30.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+          "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
+        },
+        {
+          "name": "Getipa",
+          "bundleIdentifier": "com.sngx.getipa",
+          "developerName": "公众号少年歌行pro",
+          "version": "1.5.5",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+          "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
+        },
+        {
+          "name": "BCD",
+          "bundleIdentifier": "com.thebcd69.bcd",
+          "developerName": "thebcd69",
+          "version": "0.1.1023",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
+          "subtitle": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT."
+        },
+        {
+          "name": "AniCh",
+          "bundleIdentifier": "app.anich",
+          "developerName": "Sle2p",
+          "version": "1.5.32",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
+          "subtitle": "支持超分辨率、多平台、多番剧源与多弹幕的在线动漫播放应用，高清无广告。提供番剧索引与搜索、倍速播放、观看记录、追番管理、弹幕过滤与举报、分集评论和离线缓存。"
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.7.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": "Injected with Pro"
+        },
+        {
+          "name": "iFly",
+          "bundleIdentifier": "com.provenance.ifly",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://ifly-emu.com/icon-1024.png",
+          "subtitle": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV. Features: • Full Dreamcast emulation • Controller support (MFi…"
         },
         {
           "name": "iCube",
@@ -10438,22 +10502,6 @@
           "version": "3.6.0",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
           "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Getipa",
-          "bundleIdentifier": "com.sngx.getipa",
-          "developerName": "公众号少年歌行pro",
-          "version": "1.5.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-          "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
-        },
-        {
-          "name": "Jellume",
-          "bundleIdentifier": "app.altriayu.jellume",
-          "developerName": "Altria",
-          "version": "1.29.3",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-          "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
         },
         {
           "name": "Slopes",
@@ -10534,22 +10582,6 @@
           "version": "2.11.10",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.castpeer.audioroom.ios.png",
           "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Retrine (v1.0.3 Beta 2 - Not Patched) IPAVault",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "TubeVault",
-          "version": "9.2.6",
-          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Retrine (v1.0.3 Beta 2 - Patched) IPAVault",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "TubeVault",
-          "version": "9.2.6",
-          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
         },
         {
           "name": "TwitchAdBlock (v0.1.37 - IPAVault) - Patched - Liquid Glass",
@@ -10662,38 +10694,6 @@
           "version": "1.5.0",
           "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
           "subtitle": "@ipavault | 🎧 BitChord 1.5.0 BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced Lyrics…"
-        },
-        {
-          "name": "BitChord (1.5.0) Not Patched - Karthik",
-          "bundleIdentifier": "com.music.bitchord",
-          "developerName": "TubeVault",
-          "version": "1.5.0",
-          "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-          "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
-        },
-        {
-          "name": "Spotify (Retrine beta1 Clover)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@spyg_vault",
-          "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/spyg-vault/281.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
-        },
-        {
-          "name": "Spotify (Vitrine beta22 Clover)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@spyg_vault",
-          "version": "9.2.6",
-          "iconURL": "https://fastsign.dev/tg-icon/spyg-vault/282.png",
-          "subtitle": "Tweaks: spotifyglass, Shaders"
-        },
-        {
-          "name": "Provenance Alpha",
-          "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-          "developerName": "Provenance-EMU",
-          "version": "3.4.0",
-          "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
-          "subtitle": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the…"
         }
       ]
     },
@@ -12057,7 +12057,7 @@
           "name": "MusicDL",
           "bundleIdentifier": "com.guohuiyuan.musicdl",
           "developerName": "guohuiyuan",
-          "version": "1.1.10",
+          "version": "1.1.11",
           "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
           "subtitle": "Multi-source music search and download app"
         },
@@ -12209,7 +12209,7 @@
           "name": "MyDouyin",
           "bundleIdentifier": "dev.margbug.mydouyin.ios",
           "developerName": "margbug01",
-          "version": "0.4.4",
+          "version": "0.4.5",
           "iconURL": "https://github.com/margbug01.png",
           "subtitle": "Community-maintained iOS app"
         },
