@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:15:46Z",
+  "generatedAt": "2026-12-19T12:12:48Z",
   "sources": [
     {
       "id": "utm",
@@ -55,7 +55,7 @@
           "name": "iFly",
           "bundleIdentifier": "com.provenance.ifly",
           "developerName": "Provenance Emu",
-          "version": "1.0.0+1797624023",
+          "version": "1.0.0+1797634388",
           "iconURL": "https://ifly-emu.com/icon-1024.png",
           "subtitle": "Dreamcast Emulator for iOS & tvOS"
         },
@@ -871,7 +871,7 @@
           "name": "YouTube Plus",
           "bundleIdentifier": "com.google.ios.youtube",
           "developerName": "Dayanch96",
-          "version": "21.49.5",
+          "version": "21.50.4",
           "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YouTubePlus/icon.png",
           "subtitle": "YouTube Premium Tweak."
         },
@@ -879,7 +879,7 @@
           "name": "YouTube Music Ultimate",
           "bundleIdentifier": "com.google.ios.youtubemusic",
           "developerName": "Dayanch96",
-          "version": "9.49.2",
+          "version": "9.50.2",
           "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/icon.png",
           "subtitle": "YouTube Music Premium Tweak."
         },
@@ -1211,7 +1211,7 @@
           "name": "BuildBox",
           "bundleIdentifier": "com.mikevillarroel.buildbox",
           "developerName": "MikeBuilds",
-          "version": "2.1.9",
+          "version": "2.2.0",
           "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
           "subtitle": "Compile, sign and install iOS apps from your iPhone"
         },
@@ -3726,19 +3726,11 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 210,
+      "appCount": 209,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
-        {
-          "name": "Stremio-2.0.7",
-          "bundleIdentifier": "com.stremio.pal",
-          "developerName": "Stremio-2.0.7 x CyPwn",
-          "version": "2.0.7",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
-          "subtitle": ""
-        },
         {
           "name": "Stremio-2.0.6",
           "bundleIdentifier": "com.stremio.pal",
@@ -5170,17 +5162,41 @@
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
           "subtitle": ""
+        },
+        {
+          "name": "RefacePro_3.12.0",
+          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
+          "developerName": "RefacePro_3.12.0 x CyPwn",
+          "version": "3.12.0",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
+          "subtitle": ""
         }
       ]
     },
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10976,
+      "appCount": 10978,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "Hevy",
+          "bundleIdentifier": "com.hevyapp.hevy",
+          "developerName": "",
+          "version": "3.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Slopes",
+          "bundleIdentifier": "com.consumedbycode.slopes",
+          "developerName": "",
+          "version": "2026.24",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+          "subtitle": ""
+        },
         {
           "name": "Wallpapers",
           "bundleIdentifier": "com.apalonapps.wallpaperspys",
@@ -6763,22 +6779,6 @@
           "developerName": "",
           "version": "11.5.0",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Unfold",
-          "bundleIdentifier": "com.moonlab.unfoldstories",
-          "developerName": "",
-          "version": "8.170.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
-          "subtitle": ""
-        },
-        {
-          "name": "PhotoSync",
-          "bundleIdentifier": "com.touchbyte.PhotoSync",
-          "developerName": "",
-          "version": "4.11",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
           "subtitle": ""
         }
       ]
@@ -8662,7 +8662,7 @@
     {
       "id": "altgallery",
       "name": "AltGallery",
-      "appCount": 140,
+      "appCount": 143,
       "catalogLimited": false,
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/assets/icon.webp",
       "sourceURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
@@ -8746,6 +8746,14 @@
           "version": "6.4.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
           "subtitle": "一站式弹幕追番平台"
+        },
+        {
+          "name": "Antunes",
+          "bundleIdentifier": "com.antunes.app",
+          "developerName": "Anyu1014",
+          "version": "4.4",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+          "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端"
         },
         {
           "name": "Apollo for Reddit",
@@ -8975,7 +8983,7 @@
           "name": "EhPanda",
           "bundleIdentifier": "app.ehpanda",
           "developerName": "EhPanda-Team",
-          "version": "2.8.1",
+          "version": "3.1.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
           "subtitle": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA"
         },
@@ -9047,7 +9055,7 @@
           "name": "Getipa",
           "bundleIdentifier": "com.sngx.getipa",
           "developerName": "公众号少年歌行pro",
-          "version": "1.4.4",
+          "version": "1.5.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
           "subtitle": "轻量版 iOS IPA 商店客户端"
         },
@@ -9175,7 +9183,7 @@
           "name": "Jellume",
           "bundleIdentifier": "app.altriayu.jellume",
           "developerName": "Altria",
-          "version": "1.29.0",
+          "version": "1.29.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
           "subtitle": "Jellyfin 和 Emby 媒体库客户端"
         },
@@ -9356,6 +9364,14 @@
           "subtitle": "Free Navidrome client & Subsonic music player"
         },
         {
+          "name": "MyDouyin",
+          "bundleIdentifier": "dev.margbug.mydouyin.ios",
+          "developerName": "margbug01",
+          "version": "0.4.5",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+          "subtitle": "开源原生十合一视频、直播、小说与有声书客户端"
+        },
+        {
           "name": "NeoFreeBird",
           "bundleIdentifier": "com.atebits.Tweetie2",
           "developerName": "NeoFreeBird",
@@ -9434,6 +9450,14 @@
           "version": "1.8.31",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
           "subtitle": "Ad-free Bika manga client for iOS and other platforms"
+        },
+        {
+          "name": "PiliNara",
+          "bundleIdentifier": "com.example.pilinara",
+          "developerName": "Starfallan",
+          "version": "2.2.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+          "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动"
         },
         {
           "name": "PiliPlus",
@@ -10266,7 +10290,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 18623,
+      "appCount": 18624,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10294,6 +10318,30 @@
           "version": "9.1.90",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Taurus 0.60.6"
+        },
+        {
+          "name": "NC v19.32.21",
+          "bundleIdentifier": "nt.nc.ios",
+          "developerName": "@kamohacks",
+          "version": "19.32.21",
+          "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
+          "subtitle": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…"
+        },
+        {
+          "name": "YouTube (DontEatMyContent, MaxTubeSections)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "@ipavault",
+          "version": "20.21.6",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1991.png",
+          "subtitle": "Tweaks: YTLite, DontEatMyContent, MaxTubeSections +15"
+        },
+        {
+          "name": "YouTube (YTPlus 6.0.2 base)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "@ipavault",
+          "version": "20.21.6",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1990.png",
+          "subtitle": "Tweaks: YouTubeDislikesReturn, YouPiP, YouQuality +4"
         },
         {
           "name": "YouTube Music (YT YTMACE 0.1.4)",
@@ -10360,12 +10408,60 @@
           "subtitle": "Tweaks: MoesReddit"
         },
         {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
+        },
+        {
+          "name": "Antunes",
+          "bundleIdentifier": "com.antunes.app",
+          "developerName": "Anyu1014",
+          "version": "4.4",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+          "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
+        },
+        {
+          "name": "MyDouyin",
+          "bundleIdentifier": "dev.margbug.mydouyin.ios",
+          "developerName": "margbug01",
+          "version": "0.4.5",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+          "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
+        },
+        {
+          "name": "Hevy",
+          "bundleIdentifier": "com.hevyapp.hevy",
+          "developerName": "AppTesters IPA Repo",
+          "version": "3.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+          "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
           "name": "Getipa",
           "bundleIdentifier": "com.sngx.getipa",
           "developerName": "公众号少年歌行pro",
-          "version": "1.4.4",
+          "version": "1.5.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
           "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
+        },
+        {
+          "name": "Jellume",
+          "bundleIdentifier": "app.altriayu.jellume",
+          "developerName": "Altria",
+          "version": "1.29.3",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+          "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
+        },
+        {
+          "name": "Slopes",
+          "bundleIdentifier": "com.consumedbycode.slopes",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2026.24",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+          "subtitle": "Injected with Subscription Unlocked"
         },
         {
           "name": "EmuPC",
@@ -10390,14 +10486,6 @@
           "version": "3.2.4",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
         },
         {
           "name": "Wallpapers",
@@ -10606,70 +10694,6 @@
           "version": "3.4.0",
           "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
           "subtitle": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the…"
-        },
-        {
-          "name": "Swiftgram (iQTele 1.6)",
-          "bundleIdentifier": "app.swiftgram.ios",
-          "developerName": "@ipavault",
-          "version": "13.5.1",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1979.png",
-          "subtitle": "Tweaks: iQTele, iqKeepDeleted"
-        },
-        {
-          "name": "Swiftgram (Lead 2.0.4)",
-          "bundleIdentifier": "app.swiftgram.ios",
-          "developerName": "@ipavault",
-          "version": "13.5.1",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1980.png",
-          "subtitle": "Tweaks: Lead"
-        },
-        {
-          "name": "Game Maps IRL",
-          "bundleIdentifier": "com.retryapps.game.maps.irl",
-          "developerName": "@Sa1y0miii",
-          "version": "3.0",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17756.png",
-          "subtitle": "Subscription unlocked. (*no extra credits)"
-        },
-        {
-          "name": "Locationscout",
-          "bundleIdentifier": "app.derwebdesigner.locationscout.net",
-          "developerName": "@Sa1y0miii",
-          "version": "4.1.0",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17753.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "Century",
-          "bundleIdentifier": "com.waldostudiobv.century",
-          "developerName": "@Sa1y0miii",
-          "version": "1.56.3",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17750.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "AnyTracker",
-          "bundleIdentifier": "com.shervinkoushan.anytracker",
-          "developerName": "@Sa1y0miii",
-          "version": "5.2.12",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17747.png",
-          "subtitle": "Platinum subscription unlocked"
-        },
-        {
-          "name": "Softly Sleep",
-          "bundleIdentifier": "com.lucentix.WhiteNoise",
-          "developerName": "@Sa1y0miii",
-          "version": "1.8.1",
-          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17744.png",
-          "subtitle": "Subscription unlocked"
-        },
-        {
-          "name": "GoldenNugget",
-          "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-          "developerName": "@ipavault",
-          "version": "10.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1978.png",
-          "subtitle": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…"
         }
       ]
     },
@@ -11215,7 +11239,7 @@
           "name": "BuildBox",
           "bundleIdentifier": "com.mikevillarroel.buildbox",
           "developerName": "MikeBuilds",
-          "version": "2.1.9",
+          "version": "2.2.0",
           "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
           "subtitle": "Compile, sign and install iOS apps from your iPhone"
         },
@@ -12193,7 +12217,7 @@
           "name": "DSH Go",
           "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
           "developerName": "ccch1mneyyy",
-          "version": "2.1.1",
+          "version": "2.1.2",
           "iconURL": "https://github.com/ccch1mneyyy.png",
           "subtitle": "Community-maintained iOS app"
         }
