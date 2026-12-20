@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:21:07Z",
+  "generatedAt": "2026-12-20T05:04:25Z",
   "sources": [
     {
       "id": "utm",
@@ -30,7 +30,7 @@
     {
       "id": "provenance",
       "name": "Provenance Emulator",
-      "appCount": 4,
+      "appCount": 2,
       "catalogLimited": false,
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
       "sourceURL": "https://provenance-emu.com/apps.json",
@@ -50,22 +50,6 @@
           "version": "3.4.0",
           "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
           "subtitle": "Latest dev builds - test new features early"
-        },
-        {
-          "name": "iFly",
-          "bundleIdentifier": "com.provenance.ifly",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0+1797662592",
-          "iconURL": "https://ifly-emu.com/icon-1024.png",
-          "subtitle": "Dreamcast Emulator for iOS & tvOS"
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "GameCube & Wii Emulator for iOS & tvOS"
         }
       ]
     },
@@ -2419,7 +2403,7 @@
           "name": "YTMusicUltimate",
           "bundleIdentifier": "com.google.ios.youtubemusic",
           "developerName": "dayanch96",
-          "version": "9.50.2",
+          "version": "9.51.1",
           "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
           "subtitle": ""
         },
@@ -2427,7 +2411,7 @@
           "name": "YTMACE",
           "bundleIdentifier": "com.google.ios.youtubemusic",
           "developerName": "itzzace0",
-          "version": "9.50.2",
+          "version": "9.51.1",
           "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
           "subtitle": ""
         }
@@ -8767,7 +8751,7 @@
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
           "developerName": "pxx917144686",
-          "version": "3.2.4",
+          "version": "3.2.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "iOS 应用下载与签名工具"
         },
@@ -10290,7 +10274,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 15516,
+      "appCount": 15928,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10318,6 +10302,94 @@
           "version": "9.1.90",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Taurus 0.60.6"
+        },
+        {
+          "name": "Provenance Alpha",
+          "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "developerName": "Provenance-EMU",
+          "version": "3.4.0",
+          "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
+          "subtitle": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the…"
+        },
+        {
+          "name": "YTMACE (0.2.0) - Not Patched (IPAVault)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "9.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YTMACE (0.2.0) - Patched (IPAVault)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "9.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YTMACE (0.2.0)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "9.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: YTMACE"
+        },
+        {
+          "name": "Astral Slim 0.29.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.29.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Astral 0.29.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.29.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Retrine (v1.0.3 - Not Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.6",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Retrine (v1.0.3 - Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.6",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "BitChord (1.6.0) Not Patched - Karthik",
+          "bundleIdentifier": "com.music.bitchord",
+          "developerName": "TubeVault",
+          "version": "1.6.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+          "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music"
+        },
+        {
+          "name": "Vitrine (v1.0.0 Beta 23 - Not Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.8",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
+        },
+        {
+          "name": "Vitrine (v1.0.0 Beta 23 - Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.8",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
         },
         {
           "name": "BitChord",
@@ -10528,20 +10600,20 @@
           "subtitle": "Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig +1"
         },
         {
-          "name": "Vitrine (v1.0.0 Beta 22 - Not Patched) IPAVault",
+          "name": "Spotify (Vitrine 1.0.0)",
           "bundleIdentifier": "com.spotify.client",
-          "developerName": "TubeVault",
+          "developerName": "@ipavault",
           "version": "9.2.6",
-          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1985.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
         },
         {
-          "name": "Vitrine (v1.0.0 Beta 22 - Patched) IPAVault",
+          "name": "Spotify (Vitrine 1.0.0 · no plugins)",
           "bundleIdentifier": "com.spotify.client",
-          "developerName": "TubeVault",
+          "developerName": "@ipavault",
           "version": "9.2.6",
-          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/1986.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
         },
         {
           "name": "Spotify (Retrine 1.0.3 b3)",
@@ -10566,6 +10638,14 @@
           "version": "2026.50.0",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/1982.png",
           "subtitle": "Tweaks: MoesReddit"
+        },
+        {
+          "name": "APP",
+          "bundleIdentifier": "com.pxx917144686.App",
+          "developerName": "pxx917144686",
+          "version": "3.2.5",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+          "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
         },
         {
           "name": "PixAP",
@@ -10598,102 +10678,6 @@
           "version": "1.8.32",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
           "subtitle": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and…"
-        },
-        {
-          "name": "Jellume",
-          "bundleIdentifier": "app.altriayu.jellume",
-          "developerName": "Altria",
-          "version": "1.30.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-          "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。"
-        },
-        {
-          "name": "BCD",
-          "bundleIdentifier": "com.thebcd69.bcd",
-          "developerName": "thebcd69",
-          "version": "0.1.1023",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
-          "subtitle": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT."
-        },
-        {
-          "name": "AniCh",
-          "bundleIdentifier": "app.anich",
-          "developerName": "Sle2p",
-          "version": "1.5.32",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
-          "subtitle": "支持超分辨率、多平台、多番剧源与多弹幕的在线动漫播放应用，高清无广告。提供番剧索引与搜索、倍速播放、观看记录、追番管理、弹幕过滤与举报、分集评论和离线缓存。"
-        },
-        {
-          "name": "Crsel",
-          "bundleIdentifier": "com.frameoneapps.Crsel",
-          "developerName": "AppTesters IPA Repo",
-          "version": "1.7.4",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-          "subtitle": "Injected with Pro"
-        },
-        {
-          "name": "iFly",
-          "bundleIdentifier": "com.provenance.ifly",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://ifly-emu.com/icon-1024.png",
-          "subtitle": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV. Features: • Full Dreamcast emulation • Controller support (MFi…"
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
-        },
-        {
-          "name": "Antunes",
-          "bundleIdentifier": "com.antunes.app",
-          "developerName": "Anyu1014",
-          "version": "4.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-          "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
-        },
-        {
-          "name": "Hevy",
-          "bundleIdentifier": "com.hevyapp.hevy",
-          "developerName": "AppTesters IPA Repo",
-          "version": "3.6.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Slopes",
-          "bundleIdentifier": "com.consumedbycode.slopes",
-          "developerName": "AppTesters IPA Repo",
-          "version": "2026.24",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "EmuPC",
-          "bundleIdentifier": "io.github.emupc.EmuPC",
-          "developerName": "EmuPC",
-          "version": "2.1.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
-          "subtitle": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller…"
-        },
-        {
-          "name": "DouDuo",
-          "bundleIdentifier": "me.rrmm.douduo",
-          "developerName": "81199000",
-          "version": "3.0.6",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-          "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。"
-        },
-        {
-          "name": "APP",
-          "bundleIdentifier": "com.pxx917144686.App",
-          "developerName": "pxx917144686",
-          "version": "3.2.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-          "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
         }
       ]
     },
