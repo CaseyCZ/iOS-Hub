@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:38:32Z",
+  "generatedAt": "2026-12-21T05:43:43Z",
   "sources": [
     {
       "id": "utm",
@@ -30,7 +30,7 @@
     {
       "id": "provenance",
       "name": "Provenance Emulator",
-      "appCount": 2,
+      "appCount": 3,
       "catalogLimited": false,
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
       "sourceURL": "https://provenance-emu.com/apps.json",
@@ -50,6 +50,14 @@
           "version": "3.4.0",
           "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
           "subtitle": "Latest dev builds - test new features early"
+        },
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "GameCube & Wii Emulator for iOS & tvOS"
         }
       ]
     },
@@ -5160,11 +5168,75 @@
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 10989,
+      "appCount": 10997,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "NightSky",
+          "bundleIdentifier": "com.icandiapps.nightsky",
+          "developerName": "",
+          "version": "27.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Unknown app",
+          "bundleIdentifier": "com.intsig.CamScannerLite",
+          "developerName": "",
+          "version": "7.32.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
+          "subtitle": ""
+        },
+        {
+          "name": "wpsoffice",
+          "bundleIdentifier": "com.kingsoft.office.g.wpsoffice",
+          "developerName": "",
+          "version": "26.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ThePiano",
+          "bundleIdentifier": "com.impalastudios.pianofree",
+          "developerName": "",
+          "version": "2.27.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+          "subtitle": ""
+        },
+        {
+          "name": "fGet",
+          "bundleIdentifier": "com.penguinbit.fastdownload",
+          "developerName": "",
+          "version": "1.8.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+          "subtitle": ""
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "",
+          "version": "2026.10.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": ""
+        },
+        {
+          "name": "NutriCoach",
+          "bundleIdentifier": "nutrition.coach",
+          "developerName": "",
+          "version": "2.10.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "",
+          "version": "1.32.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": ""
+        },
         {
           "name": "RiseSleep",
           "bundleIdentifier": "com.risesci.nyx",
@@ -5463,10 +5535,10 @@
         },
         {
           "name": "Unknown app",
-          "bundleIdentifier": "tech.miidii.MDBlank",
+          "bundleIdentifier": "com.intsig.CamScannerLite",
           "developerName": "",
           "version": "4.4.5",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
           "subtitle": ""
         },
         {
@@ -6511,10 +6583,10 @@
         },
         {
           "name": "Unknown app",
-          "bundleIdentifier": "tech.miidii.MDBlank",
+          "bundleIdentifier": "com.intsig.CamScannerLite",
           "developerName": "",
           "version": "7.31.5",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
           "subtitle": ""
         },
         {
@@ -6699,70 +6771,6 @@
           "developerName": "",
           "version": "2026.23",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-          "subtitle": ""
-        },
-        {
-          "name": "CuteWeather",
-          "bundleIdentifier": "at.stefanstangl.CuteWeather",
-          "developerName": "",
-          "version": "6.0.6",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-          "subtitle": ""
-        },
-        {
-          "name": "RunGo",
-          "bundleIdentifier": "com.leapingcoyote.rungo",
-          "developerName": "",
-          "version": "7.5.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Action",
-          "bundleIdentifier": "com.future.kapi",
-          "developerName": "",
-          "version": "4.50.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Uplens",
-          "bundleIdentifier": "app.uplens",
-          "developerName": "",
-          "version": "4.5.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
-          "subtitle": ""
-        },
-        {
-          "name": "ProFit",
-          "bundleIdentifier": "com.maxty.gofitness",
-          "developerName": "",
-          "version": "8.11.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.maxty.gofitness.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Endel",
-          "bundleIdentifier": "com.endel.endel",
-          "developerName": "",
-          "version": "4.49.366",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-          "subtitle": ""
-        },
-        {
-          "name": "MDClock",
-          "bundleIdentifier": "tech.miidii.MDClock",
-          "developerName": "",
-          "version": "2.79",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
-          "subtitle": ""
-        },
-        {
-          "name": "VideoLite",
-          "bundleIdentifier": "com.videobrowser.ios",
-          "developerName": "",
-          "version": "630000",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.videobrowser.ios.png",
           "subtitle": ""
         }
       ]
@@ -8751,7 +8759,7 @@
           "name": "APP",
           "bundleIdentifier": "com.pxx917144686.App",
           "developerName": "pxx917144686",
-          "version": "3.2.6",
+          "version": "3.2.7",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
           "subtitle": "iOS 应用下载与签名工具"
         },
@@ -8847,7 +8855,7 @@
           "name": "CarWithin",
           "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
           "developerName": "xmz28",
-          "version": "1.2.0",
+          "version": "1.2.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
           "subtitle": "在 iPhone 上运行并操作 CarPlay"
         },
@@ -9463,7 +9471,7 @@
           "name": "Pixiv-SwiftUI",
           "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
           "developerName": "Eslzzyl",
-          "version": "0.17.0",
+          "version": "0.17.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
           "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
         },
@@ -10274,7 +10282,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 16067,
+      "appCount": 16084,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10283,7 +10291,7 @@
           "name": "FastSign",
           "bundleIdentifier": "dev.fastsign.app",
           "developerName": "FastSign",
-          "version": "1.0.6",
+          "version": "1.1",
           "iconURL": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
           "subtitle": "The smoothest sideloading experience yet."
         },
@@ -10304,12 +10312,252 @@
           "subtitle": "Best pick. Taurus 0.60.6"
         },
         {
+          "name": "Renovate AI",
+          "bundleIdentifier": "app.renovateai",
+          "developerName": "@ipavault",
+          "version": "5.9.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2028.png",
+          "subtitle": "@ipavault | 🗝 Renovate AI 5.9.0 ✅ Pro Unlocked Build by @ipavault Need a certificate? 📲 Support me on Ko-Fi 😘"
+        },
+        {
+          "name": "wpsoffice",
+          "bundleIdentifier": "com.kingsoft.office.g.wpsoffice",
+          "developerName": "AppTesters IPA Repo",
+          "version": "26.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
+          "subtitle": "PRO+AI unlocked. Ignore any purchase banners"
+        },
+        {
+          "name": "Astral Slim 0.34.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.34.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Astral 0.34.0 (Discord 360.0 TF) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "360.0_0.34.0",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Pixiv-SwiftUI",
+          "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+          "developerName": "Eslzzyl",
+          "version": "0.17.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
+          "subtitle": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。"
+        },
+        {
+          "name": "CarWithin",
+          "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+          "developerName": "xmz28",
+          "version": "1.2.2",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+          "subtitle": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。"
+        },
+        {
+          "name": "APP",
+          "bundleIdentifier": "com.pxx917144686.App",
+          "developerName": "pxx917144686",
+          "version": "3.2.7",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+          "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
+        },
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "Experience classic Nintendo GameCube and Wii games on your iOS devices and Apple TV. Built on the proven Dolphin emulator foundation. Features: •…"
+        },
+        {
+          "name": "NightSky",
+          "bundleIdentifier": "com.icandiapps.nightsky",
+          "developerName": "AppTesters IPA Repo",
+          "version": "27.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png",
+          "subtitle": "Injected with Plus"
+        },
+        {
+          "name": "YouTube Plus (iOS14+)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "dvntm",
+          "version": "19.20.2",
+          "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
+          "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5"
+        },
+        {
+          "name": "YouTube Plus (iOS15+)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "dvntm",
+          "version": "20.21.6",
+          "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
+          "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5"
+        },
+        {
+          "name": "YouTube Plus (iOS16+)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "dvntm",
+          "version": "21.33.6",
+          "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
+          "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5"
+        },
+        {
+          "name": "YouTube Plus (iOS17+)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "dvntm",
+          "version": "21.50.4",
+          "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
+          "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5"
+        },
+        {
+          "name": "ThePiano",
+          "bundleIdentifier": "com.impalastudios.pianofree",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2.27.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+          "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
+          "name": "fGet",
+          "bundleIdentifier": "com.penguinbit.fastdownload",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.8.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+          "subtitle": "Injected with Pro"
+        },
+        {
+          "name": "Retrine (v1.0.4 Beta 1 - Not Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.10",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Retrine (v1.0.4 Beta 1 - Patched) IPAVault",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "TubeVault",
+          "version": "9.2.10",
+          "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2026.10.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
+          "name": "NutriCoach",
+          "bundleIdentifier": "nutrition.coach",
+          "developerName": "AppTesters IPA Repo",
+          "version": "2.10.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+          "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "AppTesters IPA Repo",
+          "version": "1.32.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
           "name": "RiseSleep",
           "bundleIdentifier": "com.risesci.nyx",
           "developerName": "AppTesters IPA Repo",
           "version": "0.1.663",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
           "subtitle": "Injected with Subscription Unlocked"
+        },
+        {
+          "name": "uYouEnhanced (3.0.6)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "21.49.5",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+          "subtitle": "Tweaks: uYouEnhanced, uYou, DontEatMyContent +17"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0 · no plugins)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.8",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2018.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.8",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2017.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
+        },
+        {
+          "name": "Provenance Alpha",
+          "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "developerName": "Provenance-EMU",
+          "version": "3.4.0",
+          "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
+          "subtitle": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the…"
+        },
+        {
+          "name": "iStoria",
+          "bundleIdentifier": "sa.com.istoria",
+          "developerName": "@Sa1y0miii",
+          "version": "5.7.2",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17846.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "Century",
+          "bundleIdentifier": "com.waldostudiobv.century",
+          "developerName": "@Sa1y0miii",
+          "version": "1.56.4",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17843.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "PixelMe",
+          "bundleIdentifier": "sato.tokyo.pixel-me",
+          "developerName": "@Sa1y0miii",
+          "version": "4.28.65",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17840.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "FocusFour",
+          "bundleIdentifier": "com.canoe.FocusFour",
+          "developerName": "@Sa1y0miii",
+          "version": "1.2.9",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17834.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "Retrx",
+          "bundleIdentifier": "com.bikinstudio.screenx",
+          "developerName": "@Sa1y0miii",
+          "version": "0.0.60",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17831.png",
+          "subtitle": "Subscription unlocked"
+        },
+        {
+          "name": "Boomit Party",
+          "bundleIdentifier": "com.storm-heezen.BoomIt",
+          "developerName": "@Sa1y0miii",
+          "version": "2.9.1",
+          "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17828.png",
+          "subtitle": "Premium unlocked"
         },
         {
           "name": "Retro",
@@ -10352,36 +10600,12 @@
           "subtitle": "Click “restore” or close the purchase page"
         },
         {
-          "name": "uYouEnhanced (3.0.6)",
-          "bundleIdentifier": "com.google.ios.youtube",
-          "developerName": "TubeVault",
-          "version": "21.49.5",
-          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-          "subtitle": "Tweaks: uYouEnhanced, uYou, DontEatMyContent +17"
-        },
-        {
           "name": "GoldenNugget",
           "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
           "developerName": "@ipavault",
           "version": "10.1",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/2019.png",
           "subtitle": "@ipavault | 🥩 GoldenNugget (Mobile) Unlock your device's full potential, with iOS 27 support! Customize your device with animated wallpapers…"
-        },
-        {
-          "name": "Spotify (Vitrine 1.0.0 · no plugins)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.8",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2018.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
-        },
-        {
-          "name": "Spotify (Vitrine 1.0.0)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.8",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2017.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe, Shaders"
         },
         {
           "name": "Beegram",
@@ -10462,222 +10686,6 @@
           "version": "13.5",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/2010.png",
           "subtitle": "Tweaks: Lead"
-        },
-        {
-          "name": "PixAP",
-          "bundleIdentifier": "com.duke486.pixez.ipad",
-          "developerName": "Duke486",
-          "version": "2.4.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-          "subtitle": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。"
-        },
-        {
-          "name": "i短剧",
-          "bundleIdentifier": "com.local.STV",
-          "developerName": "my-name-is-alan",
-          "version": "1.0.37",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-          "subtitle": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。"
-        },
-        {
-          "name": "Facet",
-          "bundleIdentifier": "com.huami.facet",
-          "developerName": "huamidev",
-          "version": "0.2.6",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
-          "subtitle": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system…"
-        },
-        {
-          "name": "EmuPC",
-          "bundleIdentifier": "io.github.emupc.EmuPC",
-          "developerName": "EmuPC",
-          "version": "2.1.2",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
-          "subtitle": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller…"
-        },
-        {
-          "name": "Halide",
-          "bundleIdentifier": "com.chromanoir.Zeit",
-          "developerName": "AppTesters IPA Repo",
-          "version": "3.5.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Watusi Business · Duplicate",
-          "bundleIdentifier": "com.fouadraheb.watusiSMB",
-          "developerName": "Fouad Raheb",
-          "version": "26.49.75",
-          "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
-          "subtitle": "This is a duplicated app, it can be installed alongside original WhatsApp Business. (Bundle ID com.fouadraheb.watusiSMB) Watusi is your all-in-one…"
-        },
-        {
-          "name": "Watusi Business",
-          "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
-          "developerName": "Fouad Raheb",
-          "version": "26.49.75",
-          "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
-          "subtitle": "Tweaks: Watusi"
-        },
-        {
-          "name": "Watusi · Duplicate",
-          "bundleIdentifier": "com.fouadraheb.watusi",
-          "developerName": "Fouad Raheb",
-          "version": "26.49.75",
-          "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
-          "subtitle": "Watusi is your all-in-one tweak for WhatsApp Messenger. This is a duplicated app, it can be installed alongside original WhatsApp (Bundle ID…"
-        },
-        {
-          "name": "Watusi",
-          "bundleIdentifier": "net.whatsapp.WhatsApp",
-          "developerName": "Fouad Raheb",
-          "version": "26.49.75",
-          "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
-          "subtitle": "Tweaks: Watusi"
-        },
-        {
-          "name": "WQ Files",
-          "bundleIdentifier": "cz.kolbi.wqfiles",
-          "developerName": "kolbicz",
-          "version": "0.9.80",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
-          "subtitle": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit…"
-        },
-        {
-          "name": "MyDouyin",
-          "bundleIdentifier": "dev.margbug.mydouyin.ios",
-          "developerName": "margbug01",
-          "version": "0.4.7",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-          "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。"
-        },
-        {
-          "name": "Getipa",
-          "bundleIdentifier": "com.sngx.getipa",
-          "developerName": "公众号少年歌行pro",
-          "version": "1.5.7",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-          "subtitle": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。"
-        },
-        {
-          "name": "APP",
-          "bundleIdentifier": "com.pxx917144686.App",
-          "developerName": "pxx917144686",
-          "version": "3.2.6",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-          "subtitle": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。"
-        },
-        {
-          "name": "Antunes",
-          "bundleIdentifier": "com.antunes.app",
-          "developerName": "Anyu1014",
-          "version": "4.5",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-          "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。"
-        },
-        {
-          "name": "iScreen",
-          "bundleIdentifier": "com.zerone.hidesktop",
-          "developerName": "AppTesters IPA Repo",
-          "version": "5.1.49",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "SimplyDraw",
-          "bundleIdentifier": "com.joytunes.Draw",
-          "developerName": "AppTesters IPA Repo",
-          "version": "1.31.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "ServerBox",
-          "bundleIdentifier": "com.lollipopkit.toolbox",
-          "developerName": "lollipopkit",
-          "version": "1.0.2155",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
-          "subtitle": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management…"
-        },
-        {
-          "name": "Pixiv-SwiftUI",
-          "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-          "developerName": "Eslzzyl",
-          "version": "0.17.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
-          "subtitle": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。"
-        },
-        {
-          "name": "DouDuo",
-          "bundleIdentifier": "me.rrmm.douduo",
-          "developerName": "81199000",
-          "version": "3.1.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-          "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。"
-        },
-        {
-          "name": "BiliSail",
-          "bundleIdentifier": "dev.bilisail.bilisail",
-          "developerName": "CKopoer",
-          "version": "1.3.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
-          "subtitle": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。"
-        },
-        {
-          "name": "BiliFast",
-          "bundleIdentifier": "com.kaichuan.bilifast",
-          "developerName": "KaiC",
-          "version": "1.6.2",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
-          "subtitle": "从零写的 BiliBili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与BiliBili无关。"
-        },
-        {
-          "name": "ARMSX2",
-          "bundleIdentifier": "com.armsx2.ios",
-          "developerName": "ARMSX2",
-          "version": "2.7.0-nightly.20261220.1041",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
-          "subtitle": "A free and open-source PlayStation 2 (PS2) emulator based on PCSX2, with native ARM64 JIT recompilers. Play PS2 games on your phone, PC, or gaming…"
-        },
-        {
-          "name": "Facetune",
-          "bundleIdentifier": "com.lightricks.Facetune2",
-          "developerName": "AppTesters IPA Repo",
-          "version": "26.43",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Facetune2.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Mockup",
-          "bundleIdentifier": "com.hasankassem.mockup",
-          "developerName": "AppTesters IPA Repo",
-          "version": "4.7",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hasankassem.mockup.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "SleepCycle",
-          "bundleIdentifier": "com.lexwarelabs.goodmorning",
-          "developerName": "AppTesters IPA Repo",
-          "version": "6.26.500",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lexwarelabs.goodmorning.png",
-          "subtitle": "Injected with Premium"
-        },
-        {
-          "name": "superagent",
-          "bundleIdentifier": "com.agent.super.extension.safari",
-          "developerName": "AppTesters IPA Repo",
-          "version": "4.7.12",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
-          "subtitle": "Injected with Subscription Unlocked"
-        },
-        {
-          "name": "Bazaart",
-          "bundleIdentifier": "co.bazaart.app",
-          "developerName": "AppTesters IPA Repo",
-          "version": "27.1.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
-          "subtitle": "Injected with Premium"
         }
       ]
     },
@@ -12097,7 +12105,7 @@
           "name": "SideInstaller",
           "bundleIdentifier": "com.frizzlem.sideinstaller",
           "developerName": "FrizzleM",
-          "version": "2.5.0",
+          "version": "2.6.0",
           "iconURL": "https://github.com/FrizzleM.png",
           "subtitle": "Install SideStore on iOS 27, fully on-device"
         },
