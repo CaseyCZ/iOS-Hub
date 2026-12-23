@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:51:56Z",
+  "generatedAt": "2026-12-23T22:58:41Z",
   "sources": [
     {
       "id": "utm",
@@ -5120,11 +5120,19 @@
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 11057,
+      "appCount": 11058,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "RiseSleep",
+          "bundleIdentifier": "com.risesci.nyx",
+          "developerName": "",
+          "version": "0.1.665",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+          "subtitle": ""
+        },
         {
           "name": "PUSH",
           "bundleIdentifier": "com.ADPTVLTD.push",
@@ -6715,14 +6723,6 @@
           "developerName": "",
           "version": "5.22.19",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-          "subtitle": ""
-        },
-        {
-          "name": "SnapCalc",
-          "bundleIdentifier": "com.apalonapps.cameracalculator",
-          "developerName": "",
-          "version": "1.47.14",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.cameracalculator.png",
           "subtitle": ""
         }
       ]
@@ -8943,7 +8943,7 @@
           "name": "Erosion-CN",
           "bundleIdentifier": "com.jbdotparty.Erosion",
           "developerName": "Kianuni",
-          "version": "1.0.12",
+          "version": "1.0.13",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
           "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱"
         },
@@ -9063,7 +9063,7 @@
           "name": "iBuilder",
           "bundleIdentifier": "dev.ibuilder.app",
           "developerName": "Absenti",
-          "version": "0.2.6",
+          "version": "0.2.7",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
           "subtitle": "Switch games, built on your iPhone"
         },
@@ -9535,7 +9535,7 @@
           "name": "ServerBox",
           "bundleIdentifier": "com.lollipopkit.toolbox",
           "developerName": "lollipopkit",
-          "version": "1.0.2155",
+          "version": "1.0.2205",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
           "subtitle": "Monitor and manage Linux, Unix, and Windows servers"
         },
@@ -9639,7 +9639,7 @@
           "name": "TwinDesk",
           "bundleIdentifier": "com.twindesk.ios",
           "developerName": "Inuka Asith",
-          "version": "3.3.5",
+          "version": "3.4.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
           "subtitle": "Use your iPhone and your computers as one desk"
         },
@@ -9687,7 +9687,7 @@
           "name": "WQ Files",
           "bundleIdentifier": "cz.kolbi.wqfiles",
           "developerName": "kolbicz",
-          "version": "0.9.90",
+          "version": "0.9.91",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
           "subtitle": "File manager for iOS 26 and 27 (worse_query)"
         },
@@ -9695,7 +9695,7 @@
           "name": "WQGuard",
           "bundleIdentifier": "com.wqguard.app",
           "developerName": "Kianuni",
-          "version": "1.4.1",
+          "version": "1.4.2",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
           "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
         },
@@ -10242,7 +10242,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 16452,
+      "appCount": 16473,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10251,7 +10251,7 @@
           "name": "FastSign",
           "bundleIdentifier": "dev.fastsign.app",
           "developerName": "FastSign",
-          "version": "1.2.1",
+          "version": "1.3",
           "iconURL": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
           "subtitle": "The smoothest sideloading experience yet."
         },
@@ -10270,6 +10270,190 @@
           "version": "9.2.10",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Vitrine 1.0.0 Beta 24"
+        },
+        {
+          "name": "Spotify (Spotifix 1.5.0)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2120.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Spotify (Spotifix 1.5.0 · no plugins)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2121.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Reddit (RedditFilter)",
+          "bundleIdentifier": "com.reddit.Reddit",
+          "developerName": "@ipavault",
+          "version": "2026.50.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2119.png",
+          "subtitle": "Tweaks: MoesReddit"
+        },
+        {
+          "name": "Twitch (TwitchAdBlock 0.1.39)",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "@ipavault",
+          "version": "32.5",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2116.png",
+          "subtitle": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off."
+        },
+        {
+          "name": "Twitch (TwitchAdBlock 0.1.39 Glass)",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "@ipavault",
+          "version": "32.5",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2117.png",
+          "subtitle": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off."
+        },
+        {
+          "name": "Instagram (Sparkle 1.7.0)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "@ipavault",
+          "version": "460.0.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2114.png",
+          "subtitle": "Tweaks: Sparkle"
+        },
+        {
+          "name": "Instagram (Sparkle 1.7.0 · no plugins)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "@ipavault",
+          "version": "460.0.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2115.png",
+          "subtitle": "Tweaks: Sparkle"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1 · no plugins)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "8.21.3",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2111.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1 · no plugins)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "9.39.2",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2112.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1 · no plugins)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "9.51.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2113.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "9.51.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "8.21.3",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2108.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "YouTube Music (YTMACE 0.2.1)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "@ipavault",
+          "version": "9.39.2",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2109.png",
+          "subtitle": "Tweaks: PathRedirect, YTMACE"
+        },
+        {
+          "name": "Spotify (Retrine 1.0.5)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2106.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Spotify (Retrine 1.0.5 · no plugins)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2107.png",
+          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0 b25)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2104.png",
+          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0 b25 · no plugins)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2105.png",
+          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "YTMACE (0.2.1 - iOS 15+ Support)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "TubeVault",
+          "version": "8.21.3",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: YTMACE"
+        },
+        {
+          "name": "YTMACE (0.2.1 - iOS 16+ Support)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "TubeVault",
+          "version": "9.39.2",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: YTMACE"
+        },
+        {
+          "name": "YTMACE (0.2.1)",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "TubeVault",
+          "version": "9.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
+          "subtitle": "Tweaks: YTMACE"
+        },
+        {
+          "name": "Vesper",
+          "bundleIdentifier": "app.vesper",
+          "developerName": "scholars lounge",
+          "version": "0.7",
+          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93075.png",
+          "subtitle": "Vesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…"
+        },
+        {
+          "name": "TikTok (NXTikTok 1.5)",
+          "bundleIdentifier": "com.zhiliaoapp.musically",
+          "developerName": "@ipavault",
+          "version": "48.3.0",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2100.png",
+          "subtitle": "Tweaks: NXTikTok-1"
+        },
+        {
+          "name": "WQ Files",
+          "bundleIdentifier": "cz.kolbi.wqfiles",
+          "developerName": "@ipavault",
+          "version": "0.9.91",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2099.png",
+          "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…"
         },
         {
           "name": "Tiny Decisions",
@@ -10462,190 +10646,6 @@
           "version": "2.7",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/2089.png",
           "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
-        },
-        {
-          "name": "Recon Bolt Revived (no plugins)",
-          "bundleIdentifier": "com.dtl21.Recon-Bolt",
-          "developerName": "@ipavault",
-          "version": "2.7",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2090.png",
-          "subtitle": "Recon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
-        },
-        {
-          "name": "Discord",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "@ipavault",
-          "version": "359.1_0.37.2",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2088.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "WQManager",
-          "bundleIdentifier": "mumu.pduola.WQManager",
-          "developerName": "hseons",
-          "version": "0.7.3",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-          "subtitle": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…"
-        },
-        {
-          "name": "WQGuard",
-          "bundleIdentifier": "com.wqguard.app",
-          "developerName": "Kianuni",
-          "version": "1.4.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
-          "subtitle": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…"
-        },
-        {
-          "name": "NusaNX",
-          "bundleIdentifier": "com.nusanx.studio",
-          "developerName": "optimalabsistem",
-          "version": "0.5",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
-          "subtitle": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…"
-        },
-        {
-          "name": "MyDouyin",
-          "bundleIdentifier": "dev.margbug.mydouyin.ios",
-          "developerName": "margbug01",
-          "version": "0.4.13",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-          "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
-        },
-        {
-          "name": "i短剧",
-          "bundleIdentifier": "com.local.STV",
-          "developerName": "my-name-is-alan",
-          "version": "1.0.38",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-          "subtitle": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…"
-        },
-        {
-          "name": "Breeze",
-          "bundleIdentifier": "com.zephyr.breeze",
-          "developerName": "deretame",
-          "version": "3.1.5",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
-          "subtitle": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…"
-        },
-        {
-          "name": "APL TV",
-          "bundleIdentifier": "com.knikt.apltv",
-          "developerName": "Knikt",
-          "version": "2.5.2",
-          "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-          "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
-        },
-        {
-          "name": "Discord (Astral 0.46.0)",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "astral-app",
-          "version": "360.0_0.46.0",
-          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "Discord (Astral 0.46.0 slim)",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "astral-app",
-          "version": "360.0_0.46.0",
-          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "osu!",
-          "bundleIdentifier": "sh.ppy.osulazer",
-          "developerName": "ppy",
-          "version": "1.0",
-          "iconURL": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
-          "subtitle": "osu! is a rhythm game where you tap, slide and hold to the beat of community-made beatmaps. This build is the standard lazer release with no tweaks…"
-        },
-        {
-          "name": "WaterAir",
-          "bundleIdentifier": "co.airapps.waterreminder",
-          "developerName": "AppTesters IPA Repo",
-          "version": "2026.12.3",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
-          "subtitle": "WaterAir is a water tracker that helps you build a daily hydration habit by logging your drinks and reminding you to stay on top of your intake…"
-        },
-        {
-          "name": "Fingrom",
-          "bundleIdentifier": "com.tercad.fingrom",
-          "developerName": "lyskouski",
-          "version": "8.8.1",
-          "iconURL": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-          "subtitle": "Fingrom is a personal finance tracker for accounts, budgets, income and spending, synced across your devices. No tweaks are documented for this build."
-        },
-        {
-          "name": "DictionaryAir",
-          "bundleIdentifier": "co.airapps.dictionary",
-          "developerName": "AppTesters IPA Repo",
-          "version": "2026.12.3",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
-          "subtitle": "DictionaryAir is an English dictionary app for looking up definitions, synonyms, meanings, and usage examples. This build unlocks the premium…"
-        },
-        {
-          "name": "Antunes",
-          "bundleIdentifier": "com.antunes.app",
-          "developerName": "Anyu1014",
-          "version": "4.9",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-          "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
-        },
-        {
-          "name": "Discord (Astral 0.44.1)",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "astral-app",
-          "version": "360.0_0.44.1",
-          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "Discord (Astral 0.44.1 slim)",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "astral-app",
-          "version": "360.0_0.44.1",
-          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "Bluebox",
-          "bundleIdentifier": "app.bluebox.Bluebox",
-          "developerName": "aloosely",
-          "version": "1.4.1",
-          "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
-          "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files."
-        },
-        {
-          "name": "OneXray",
-          "bundleIdentifier": "net.yuandev.onexray",
-          "developerName": "YuanDevTeam",
-          "version": "26.12.4",
-          "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
-          "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
-        },
-        {
-          "name": "BiliMusic",
-          "bundleIdentifier": "app.bilimusic.ios",
-          "developerName": "licpp",
-          "version": "0.6.4",
-          "iconURL": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
-          "subtitle": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
-        },
-        {
-          "name": "iFly",
-          "bundleIdentifier": "com.joemattiello.iFly",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://ifly-emu.com/icon-1024.png",
-          "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
-        },
-        {
-          "name": "Discord (Astral 0.44.0)",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "astral-app",
-          "version": "360.0_0.44.0",
-          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
-          "subtitle": "Tweaks: astral"
         }
       ]
     },
@@ -11411,7 +11411,7 @@
           "name": "Reynard Browser",
           "bundleIdentifier": "com.minh-ton.Reynard",
           "developerName": "Minh Ton",
-          "version": "0.26.0",
+          "version": "0.26.1",
           "iconURL": "https://github.com/user-attachments/assets/1c42dda2-b778-4342-9f94-8f852c3ad652",
           "subtitle": "A Gecko-based web browser for iOS 13+."
         }
@@ -12017,7 +12017,7 @@
           "name": "TwinDesk",
           "bundleIdentifier": "com.twindesk.ios",
           "developerName": "InukaAsith",
-          "version": "3.3.5",
+          "version": "3.4.0",
           "iconURL": "https://github.com/InukaAsith.png",
           "subtitle": "All your computers and your phone/iPhone, working as one desk."
         },
