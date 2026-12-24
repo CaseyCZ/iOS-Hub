@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:55:59Z",
+  "generatedAt": "2026-12-24T22:58:00Z",
   "sources": [
     {
       "id": "utm",
@@ -854,7 +854,7 @@
     {
       "id": "xn1ckuz-sidebox",
       "name": "xN1ckuz's SideBox",
-      "appCount": 4,
+      "appCount": 5,
       "catalogLimited": false,
       "iconURL": "https://avatars.githubusercontent.com/u/74825012?v=4",
       "sourceURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/main/repo.json",
@@ -863,7 +863,7 @@
           "name": "Spotify Premium",
           "bundleIdentifier": "com.spotify.client",
           "developerName": "Eevee",
-          "version": "9.2.2",
+          "version": "9.2.10",
           "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/EeveeSpotify/icon.png",
           "subtitle": "Spotify Premium Tweak."
         },
@@ -871,7 +871,7 @@
           "name": "YouTube Plus",
           "bundleIdentifier": "com.google.ios.youtube",
           "developerName": "Dayanch96",
-          "version": "21.50.4",
+          "version": "21.51.1",
           "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YouTubePlus/icon.png",
           "subtitle": "YouTube Premium Tweak."
         },
@@ -879,9 +879,17 @@
           "name": "YouTube Music Ultimate",
           "bundleIdentifier": "com.google.ios.youtubemusic",
           "developerName": "Dayanch96",
-          "version": "9.50.2",
+          "version": "9.51.1",
           "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/icon.png",
           "subtitle": "YouTube Music Premium Tweak."
+        },
+        {
+          "name": "Recon Bolt Revived",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt.widgets",
+          "developerName": "TMaume",
+          "version": "2.7",
+          "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+          "subtitle": "2 App IDs - Includes 12 Home & Lock Screen Widgets"
         },
         {
           "name": "Instagram Plus",
@@ -5120,11 +5128,27 @@
     {
       "id": "apptesters",
       "name": "AppTesters IPA Repo",
-      "appCount": 11070,
+      "appCount": 11072,
       "catalogLimited": true,
       "iconURL": "https://apptesters.org/apptesters-512x512.png",
       "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
       "apps": [
+        {
+          "name": "Fitia",
+          "bundleIdentifier": "com.ulisesolave.Fitia",
+          "developerName": "",
+          "version": "25.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Koloro",
+          "bundleIdentifier": "org.skydomain.foodcamera",
+          "developerName": "",
+          "version": "4.6.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+          "subtitle": ""
+        },
         {
           "name": "Slopes",
           "bundleIdentifier": "com.consumedbycode.slopes",
@@ -6708,22 +6732,6 @@
           "version": "26.50.0",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myfitnesspal.mfp.png",
           "subtitle": ""
-        },
-        {
-          "name": "Wikiloc",
-          "bundleIdentifier": "com.wikiloc.wikiloc",
-          "developerName": "",
-          "version": "3.31.4",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
-          "subtitle": ""
-        },
-        {
-          "name": "Sleepzy",
-          "bundleIdentifier": "com.apalonapps.smartalarmfree",
-          "developerName": "",
-          "version": "3.46.14",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.smartalarmfree.png",
-          "subtitle": ""
         }
       ]
     },
@@ -6757,7 +6765,7 @@
           "name": "Apollo for Reddit",
           "bundleIdentifier": "com.christianselig.Apollo",
           "developerName": "Christian Selig (& Apollo-Reborn contributors)",
-          "version": "4.2.1",
+          "version": "4.3.0",
           "iconURL": "https://raw.githubusercontent.com/Balackburn/Apollo/main/public/images/image_0.webp",
           "subtitle": "The award-winning Reddit app"
         }
@@ -8695,7 +8703,7 @@
           "name": "Antunes",
           "bundleIdentifier": "com.antunes.app",
           "developerName": "Anyu1014",
-          "version": "4.9",
+          "version": "5.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
           "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端"
         },
@@ -8703,7 +8711,7 @@
           "name": "Apollo for Reddit",
           "bundleIdentifier": "com.christianselig.Apollo",
           "developerName": "Christian Selig (& Apollo-Reborn contributors)",
-          "version": "4.2.1",
+          "version": "4.3.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
           "subtitle": "Apollo-Reborn build with Liquid Glass patch"
         },
@@ -8887,7 +8895,7 @@
           "name": "DouDuo",
           "bundleIdentifier": "me.rrmm.douduo",
           "developerName": "81199000",
-          "version": "3.1.2",
+          "version": "3.2.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
           "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad"
         },
@@ -8999,7 +9007,7 @@
           "name": "Getipa",
           "bundleIdentifier": "com.sngx.getipa",
           "developerName": "公众号少年歌行pro",
-          "version": "1.5.7",
+          "version": "1.5.9",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
           "subtitle": "轻量版 iOS IPA 商店客户端"
         },
@@ -9023,7 +9031,7 @@
           "name": "GuoDuo",
           "bundleIdentifier": "me.rrmm.hongguo",
           "developerName": "81199000",
-          "version": "2.0",
+          "version": "2.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
           "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad"
         },
@@ -9231,7 +9239,7 @@
           "name": "Madeira",
           "bundleIdentifier": "com.willfaust.madeora",
           "developerName": "Will Faust",
-          "version": "0.3.3",
+          "version": "0.3.4",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
           "subtitle": "Windows PC games on your iPhone"
         },
@@ -9327,7 +9335,7 @@
           "name": "MyDouyin",
           "bundleIdentifier": "dev.margbug.mydouyin.ios",
           "developerName": "margbug01",
-          "version": "0.4.14",
+          "version": "0.4.15",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
           "subtitle": "开源原生十合一视频、直播、小说与有声书客户端"
         },
@@ -9431,7 +9439,7 @@
           "name": "PixAP",
           "bundleIdentifier": "com.duke486.pixez.ipad",
           "developerName": "Duke486",
-          "version": "3.0.0",
+          "version": "3.0.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
           "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端"
         },
@@ -10250,7 +10258,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 16501,
+      "appCount": 16504,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10259,7 +10267,7 @@
           "name": "FastSign",
           "bundleIdentifier": "dev.fastsign.app",
           "developerName": "FastSign",
-          "version": "1.3.2",
+          "version": "1.3.3",
           "iconURL": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
           "subtitle": "The smoothest sideloading experience yet."
         },
@@ -10278,6 +10286,46 @@
           "version": "9.2.10",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Vitrine 1.0.0 Beta 26"
+        },
+        {
+          "name": "Apollo",
+          "bundleIdentifier": "com.christianselig.Apollo",
+          "developerName": "scholars lounge",
+          "version": "4.3.0",
+          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
+          "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+        },
+        {
+          "name": "Apollo (NOEXTENSIONS)",
+          "bundleIdentifier": "com.christianselig.Apollo",
+          "developerName": "scholars lounge",
+          "version": "4.3.0",
+          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93279.png",
+          "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+        },
+        {
+          "name": "YTPlusYTweaks (6.0.3 - iOS SDK 16.5)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "21.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+          "subtitle": "Tweaks: YTLite, DontEatMyContent, YouTubeDislikesReturn +7"
+        },
+        {
+          "name": "YouMod (2.1.0-BETA) + Bonus Tweaks (Drifty)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "version": "21.51.1",
+          "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
+          "subtitle": "Tweaks: Alderis, ffmpegkit, TweakLoader"
+        },
+        {
+          "name": "Astral 0.55.1 (Discord 359.1 App Store) - IPAVault - Patched",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "TubeVault",
+          "version": "359.1_0.55.1",
+          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
+          "subtitle": "Tweaks: astral"
         },
         {
           "name": "Slopes",
@@ -10328,20 +10376,220 @@
           "subtitle": "Tweaks: iGameGod"
         },
         {
-          "name": "Astral 0.49.1 (Discord 359.1 App Store) - IPAVault - Patched",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "TubeVault",
-          "version": "359.1_0.49.1",
-          "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-          "subtitle": "Tweaks: astral"
-        },
-        {
           "name": "Vitrine (v1.0.0 Beta 26 - Not Patched) IPAVault",
           "bundleIdentifier": "com.spotify.client",
           "developerName": "TubeVault",
           "version": "9.2.10",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "PixAP",
+          "bundleIdentifier": "com.duke486.pixez.ipad",
+          "developerName": "Duke486",
+          "version": "3.0.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+          "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
+        },
+        {
+          "name": "MyDouyin",
+          "bundleIdentifier": "dev.margbug.mydouyin.ios",
+          "developerName": "margbug01",
+          "version": "0.4.15",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+          "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+        },
+        {
+          "name": "Madeira",
+          "bundleIdentifier": "com.willfaust.madeora",
+          "developerName": "Will Faust",
+          "version": "0.3.4",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+          "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+        },
+        {
+          "name": "GuoDuo",
+          "bundleIdentifier": "me.rrmm.hongguo",
+          "developerName": "81199000",
+          "version": "2.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+          "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+        },
+        {
+          "name": "Getipa",
+          "bundleIdentifier": "com.sngx.getipa",
+          "developerName": "公众号少年歌行pro",
+          "version": "1.5.9",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+          "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
+        },
+        {
+          "name": "DouDuo",
+          "bundleIdentifier": "me.rrmm.douduo",
+          "developerName": "81199000",
+          "version": "3.2.0",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+          "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
+        },
+        {
+          "name": "RyukGram (No Plugins, iOS 15)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "CodeNomad",
+          "bundleIdentifier": "ai.neuralnomads.codenomad",
+          "developerName": "NeuralNomadsAI",
+          "version": "2.1.0",
+          "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
+          "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
+        },
+        {
+          "name": "RyukGram (iOS 15)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "RyukGram (Duplicate, iOS 16)",
+          "bundleIdentifier": "com.ryuk.ryukgram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: FLEXing"
+        },
+        {
+          "name": "M3U TV",
+          "bundleIdentifier": "dev.sparkison.tv",
+          "developerName": "m3ue",
+          "version": "1.5.0",
+          "iconURL": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+          "subtitle": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad."
+        },
+        {
+          "name": "RyukGram (No Plugins, iOS 16)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "RyukGram (iOS 16)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "RyukGram (Duplicate)",
+          "bundleIdentifier": "com.ryuk.ryukgram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: FLEXing"
+        },
+        {
+          "name": "RyukGram (No Plugins)",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "RyukGram",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: RyukGram, FLEXing"
+        },
+        {
+          "name": "Flectar Mail",
+          "bundleIdentifier": "com.flectar.mail",
+          "developerName": "flectar",
+          "version": "0.1.0",
+          "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+          "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place."
+        },
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+        },
+        {
+          "name": "VCMI",
+          "bundleIdentifier": "eu.vcmi.vcmiclient",
+          "developerName": "vcmi",
+          "version": "1.8",
+          "iconURL": "https://raw.githubusercontent.com/vcmi/vcmi/5f7a0bcededbbf955621cc11ca6fbaba3aeb191c/clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+          "subtitle": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…"
+        },
+        {
+          "name": "Antunes",
+          "bundleIdentifier": "com.antunes.app",
+          "developerName": "Anyu1014",
+          "version": "5.0",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+          "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
+        },
+        {
+          "name": "Fitia",
+          "bundleIdentifier": "com.ulisesolave.Fitia",
+          "developerName": "AppTesters IPA Repo",
+          "version": "25.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+          "subtitle": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…"
+        },
+        {
+          "name": "Resonus",
+          "bundleIdentifier": "com.juananzzz.resonus",
+          "developerName": "juananzzz",
+          "version": "0.8.14",
+          "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
+          "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
+        },
+        {
+          "name": "Flux",
+          "bundleIdentifier": "org.omarchy.flux.ios",
+          "developerName": "bjarneo",
+          "version": "0.22.0",
+          "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+          "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
+        },
+        {
+          "name": "Koloro",
+          "bundleIdentifier": "org.skydomain.foodcamera",
+          "developerName": "AppTesters IPA Repo",
+          "version": "4.6.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+          "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
+        },
+        {
+          "name": "Trop",
+          "bundleIdentifier": "com.686udjie.Trop",
+          "developerName": "SwiftyMedia",
+          "version": "0.0.8",
+          "iconURL": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+          "subtitle": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync."
+        },
+        {
+          "name": "GestaltEdit",
+          "bundleIdentifier": "me.ssus.gestaltedit1",
+          "developerName": "frs0n",
+          "version": "3.0.4",
+          "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
+          "subtitle": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
         },
         {
           "name": "WQ Files",
@@ -10366,14 +10614,6 @@
           "version": "5.6.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
           "subtitle": "Mornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…"
-        },
-        {
-          "name": "Madeira",
-          "bundleIdentifier": "com.willfaust.madeora",
-          "developerName": "Will Faust",
-          "version": "0.3.3",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-          "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         },
         {
           "name": "Ghost Remote",
@@ -10422,238 +10662,6 @@
           "version": "1.0.0",
           "iconURL": "https://ifly-emu.com/icon-1024.png",
           "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
-        },
-        {
-          "name": "Drafts",
-          "bundleIdentifier": "com.agiletortoise.Drafts5",
-          "developerName": "AppTesters IPA Repo",
-          "version": "56.0.3",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
-          "subtitle": "Drafts is a quick-capture notes app and writing automation tool that turns text into action and sends it to other apps. This build unlocks the…"
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
-        },
-        {
-          "name": "DiamondFinder",
-          "bundleIdentifier": "com.mcdiamondfinder.app",
-          "developerName": "AppTesters IPA Repo",
-          "version": "10.0.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mcdiamondfinder.app.png",
-          "subtitle": "DiamondFinder helps Minecraft players locate valuable ores, biomes and structures in their world, from diamonds and emeralds to gold, iron and coal…"
-        },
-        {
-          "name": "Omasend",
-          "bundleIdentifier": "com.huacnlee.omasend",
-          "developerName": "huacnlee",
-          "version": "0.6.2",
-          "iconURL": "https://raw.githubusercontent.com/huacnlee/omasend/4b574903856e30766d0cb9001968a7edd75bb6ca/website/public/icon.png",
-          "subtitle": "Omasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…"
-        },
-        {
-          "name": "APL TV",
-          "bundleIdentifier": "com.knikt.apltv",
-          "developerName": "Knikt",
-          "version": "2.5.8",
-          "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
-          "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
-        },
-        {
-          "name": "duet",
-          "bundleIdentifier": "com.kairos.duet",
-          "developerName": "AppTesters IPA Repo",
-          "version": "3.3.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kairos.duet.png",
-          "subtitle": "Duet turns your iPad or iPhone into an extra display for your Mac or PC. This build has the subscription unlocked, so the premium display features…"
-        },
-        {
-          "name": "Nightjar",
-          "bundleIdentifier": "io.github.ramazankara.nightjar.ios",
-          "developerName": "RamazanKara",
-          "version": "8.1.2",
-          "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
-          "subtitle": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
-        },
-        {
-          "name": "NextTodo",
-          "bundleIdentifier": "cn.juniexd.nexttodo",
-          "developerName": "JunieXD",
-          "version": "1.4.1304",
-          "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-          "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
-        },
-        {
-          "name": "Inpreview",
-          "bundleIdentifier": "instapreview",
-          "developerName": "AppTesters IPA Repo",
-          "version": "7.2.0",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/instapreview.png",
-          "subtitle": "Inpreview is a planning tool that lets you lay out and preview your Instagram feed before posting. This build unlocks the premium subscription…"
-        },
-        {
-          "name": "GentlerStreak",
-          "bundleIdentifier": "app.gentler.activity",
-          "developerName": "AppTesters IPA Repo",
-          "version": "6.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.gentler.activity.png",
-          "subtitle": "Gentler Streak is a fitness and wellbeing companion that turns your Apple Watch and Health data into clear daily guidance on when to move, push, or…"
-        },
-        {
-          "name": "pokerecomp",
-          "bundleIdentifier": "io.github.decryptu.pokerecomp",
-          "developerName": "Decryptu",
-          "version": "0.1.89",
-          "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
-          "subtitle": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
-        },
-        {
-          "name": "IPA Watch",
-          "bundleIdentifier": "org.ipawatch.app",
-          "developerName": "ahalotaibi",
-          "version": "1.3.8",
-          "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/56af28b2e30f6ac770d0f61e170738c2a57291a8/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-          "subtitle": "IPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand."
-        },
-        {
-          "name": "SCRL",
-          "bundleIdentifier": "com.dopedevelopment.Panels",
-          "developerName": "AppTesters IPA Repo",
-          "version": "9.70.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-          "subtitle": "SCRL is a photo collage maker for building aesthetic collages, Instagram carousels, and photo dumps from your camera roll. This build unlocks the…"
-        },
-        {
-          "name": "SpeedyNote",
-          "bundleIdentifier": "org.speedynote.speedynote",
-          "developerName": "alpha-liu-01",
-          "version": "2.0.0",
-          "iconURL": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/f2e287e5f3c4b020b4b68603950ca757cc4f6d1d/android/app-resources/res/mipmap-xxxhdpi/ic_launcher.png",
-          "subtitle": "SpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus."
-        },
-        {
-          "name": "AliceHub",
-          "bundleIdentifier": "io.github.alicehub",
-          "developerName": "TomorrowX6",
-          "version": "0.1.1684",
-          "iconURL": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-          "subtitle": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
-        },
-        {
-          "name": "Crsel",
-          "bundleIdentifier": "com.frameoneapps.Crsel",
-          "developerName": "AppTesters IPA Repo",
-          "version": "1.7.6",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-          "subtitle": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build comes with Pro unlocked, so the…"
-        },
-        {
-          "name": "RawLab",
-          "bundleIdentifier": "com.example.RawLab",
-          "developerName": "dancancer",
-          "version": "0.18.4",
-          "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/61f90ec7956230e4a0ba9971445f5c43ff8b98f1/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
-          "subtitle": "RawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
-        },
-        {
-          "name": "小浣熊阅读",
-          "bundleIdentifier": "com.epiboly.legado",
-          "developerName": "Aminark",
-          "version": "0.1.27",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
-          "subtitle": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
-        },
-        {
-          "name": "TwinDesk",
-          "bundleIdentifier": "com.twindesk.ios",
-          "developerName": "Inuka Asith",
-          "version": "3.4.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
-          "subtitle": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…"
-        },
-        {
-          "name": "Tsumiru",
-          "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
-          "developerName": "Suwayomi",
-          "version": "1.8.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
-          "subtitle": "Tsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog…"
-        },
-        {
-          "name": "PiliNara",
-          "bundleIdentifier": "com.example.pilinara",
-          "developerName": "Starfallan",
-          "version": "2.2.2",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
-          "subtitle": "PiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and…"
-        },
-        {
-          "name": "NusaNX",
-          "bundleIdentifier": "com.nusanx.studio",
-          "developerName": "optimalabsistem",
-          "version": "0.5.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
-          "subtitle": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…"
-        },
-        {
-          "name": "MyDouyin",
-          "bundleIdentifier": "dev.margbug.mydouyin.ios",
-          "developerName": "margbug01",
-          "version": "0.4.14",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-          "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
-        },
-        {
-          "name": "Mori",
-          "bundleIdentifier": "com.mori.downloader",
-          "developerName": "coflyn",
-          "version": "4.10.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
-          "subtitle": "Mori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device…"
-        },
-        {
-          "name": "Jellume",
-          "bundleIdentifier": "app.altriayu.jellume",
-          "developerName": "Altria",
-          "version": "1.30.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-          "subtitle": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…"
-        },
-        {
-          "name": "iScreen",
-          "bundleIdentifier": "com.zerone.hidesktop",
-          "developerName": "AppTesters IPA Repo",
-          "version": "5.1.50",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-          "subtitle": "iScreen is a home screen customization app offering widgets, themes, and wallpapers to personalize your phone. This build unlocks the premium…"
-        },
-        {
-          "name": "Instagram (RyukGram)",
-          "bundleIdentifier": "com.burbn.instagram",
-          "developerName": "Ryuk",
-          "version": "460.0.0",
-          "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
-          "subtitle": "Tweaks: RyukGram"
-        },
-        {
-          "name": "LEMOFM",
-          "bundleIdentifier": "com.LEMO.LemoFM",
-          "developerName": "AppTesters IPA Repo",
-          "version": "2.7.2",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
-          "subtitle": "LEMO FM is a minimalist white noise and music player styled like a classic physical radio, with tactile switches, a soft breathing glow, and HD…"
-        },
-        {
-          "name": "LANreader",
-          "bundleIdentifier": "com.jif.LANreader.3",
-          "developerName": "Doraemoe",
-          "version": "3.11.10",
-          "iconURL": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
-          "subtitle": "LANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…"
         }
       ]
     },
@@ -11717,7 +11725,7 @@
           "name": "RyukSign",
           "bundleIdentifier": "ryuk2.anoxclan.com",
           "developerName": "faroukbmiled",
-          "version": "4.5.0",
+          "version": "4.8.0",
           "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/refs/heads/main/repo-icon.png",
           "subtitle": "On-device iOS app signer and installer."
         }
@@ -11735,7 +11743,7 @@
           "name": "PixAP",
           "bundleIdentifier": "com.duke486.pixez.ipad",
           "developerName": "Duke486",
-          "version": "3.0.0",
+          "version": "3.0.1",
           "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
           "subtitle": "Native Swift Pixiv client for iPhone and iPad."
         }
@@ -12049,7 +12057,7 @@
           "name": "Madeira",
           "bundleIdentifier": "com.willfaust.madeora",
           "developerName": "willfaust",
-          "version": "0.3.3",
+          "version": "0.3.4",
           "iconURL": "https://github.com/willfaust.png",
           "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT"
         },
@@ -12169,7 +12177,7 @@
           "name": "MyDouyin",
           "bundleIdentifier": "dev.margbug.mydouyin.ios",
           "developerName": "margbug01",
-          "version": "0.4.14",
+          "version": "0.4.15",
           "iconURL": "https://github.com/margbug01.png",
           "subtitle": "Community-maintained iOS app"
         },
