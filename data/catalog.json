@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:58:00Z",
+  "generatedAt": "2026-12-25T06:03:23Z",
   "sources": [
     {
       "id": "utm",
@@ -3678,11 +3678,19 @@
     {
       "id": "cypwn-ipa",
       "name": "CyPwn IPA Library",
-      "appCount": 209,
+      "appCount": 210,
       "catalogLimited": true,
       "iconURL": "https://repo.cypwn.xyz/assets/images/cypwn_small.png",
       "sourceURL": "https://ipa.cypwn.xyz/cypwn.json",
       "apps": [
+        {
+          "name": "Stremio-2.0.7",
+          "bundleIdentifier": "com.stremio.pal",
+          "developerName": "Stremio-2.0.7 x CyPwn",
+          "version": "2.0.7",
+          "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+          "subtitle": ""
+        },
         {
           "name": "Stremio-2.0.6",
           "bundleIdentifier": "com.stremio.pal",
@@ -5113,14 +5121,6 @@
           "developerName": "Star_Map_2.6_Satella x CyPwn",
           "version": "2.6",
           "iconURL": "https://ipa.cypwn.xyz/serve/icons/Star_Map_2.6_Satella.png",
-          "subtitle": ""
-        },
-        {
-          "name": "RefacePro_3.12.0",
-          "bundleIdentifier": "cypwn.RefacePro_3.12.0.3.12.0",
-          "developerName": "RefacePro_3.12.0 x CyPwn",
-          "version": "3.12.0",
-          "iconURL": "https://ipa.cypwn.xyz/serve/icons/RefacePro_3.12.0.png",
           "subtitle": ""
         }
       ]
@@ -9015,7 +9015,7 @@
           "name": "Ghost Remote",
           "bundleIdentifier": "wiki.qaq.GhostRemote",
           "developerName": "OwnGoal Studio",
-          "version": "1.7.4",
+          "version": "1.7.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
           "subtitle": "Open terminals on your other iGhostVT devices"
         },
@@ -9239,7 +9239,7 @@
           "name": "Madeira",
           "bundleIdentifier": "com.willfaust.madeora",
           "developerName": "Will Faust",
-          "version": "0.3.4",
+          "version": "0.3.6",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
           "subtitle": "Windows PC games on your iPhone"
         },
@@ -9287,7 +9287,7 @@
           "name": "MiniWatts",
           "bundleIdentifier": "org.zhaohe.MiniWatts",
           "developerName": "ResistanceTo",
-          "version": "1.7.1",
+          "version": "1.8.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
           "subtitle": "Battery, charging and thermal instrument"
         },
@@ -9391,7 +9391,7 @@
           "name": "Orca",
           "bundleIdentifier": "com.thm.orcaios",
           "developerName": "huami1314",
-          "version": "0.1.10",
+          "version": "0.2.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
           "subtitle": "iPhone client for Orca, the agent development environment"
         },
@@ -9535,7 +9535,7 @@
           "name": "RyukSign",
           "bundleIdentifier": "ryuk2.anoxclan.com",
           "developerName": "faroukbmiled",
-          "version": "4.5.0",
+          "version": "4.8.0",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
           "subtitle": "On-device iOS app signer and installer"
         },
@@ -10258,7 +10258,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 16504,
+      "appCount": 16508,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -10286,6 +10286,86 @@
           "version": "9.2.10",
           "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
           "subtitle": "Best pick. Vitrine 1.0.0 Beta 26"
+        },
+        {
+          "name": "DPIP",
+          "bundleIdentifier": "com.exptech.dpip.dpip",
+          "developerName": "ExpTechTW",
+          "version": "26.5.0",
+          "iconURL": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+          "subtitle": "DPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…"
+        },
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "developerName": "Provenance Emu",
+          "version": "1.0.0",
+          "iconURL": "https://icube-emu.com/icon-1024.png",
+          "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+        },
+        {
+          "name": "Orca",
+          "bundleIdentifier": "com.thm.orcaios",
+          "developerName": "huami1314",
+          "version": "0.2.0",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+          "subtitle": "Orca is a community-maintained iPhone client for the Orca agent dev environment. Pair with Orca on your Mac to chat with agents, follow tool calls…"
+        },
+        {
+          "name": "MiniWatts",
+          "bundleIdentifier": "org.zhaohe.MiniWatts",
+          "developerName": "ResistanceTo",
+          "version": "1.8.0",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
+          "subtitle": "MiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell…"
+        },
+        {
+          "name": "Ghost Remote",
+          "bundleIdentifier": "wiki.qaq.GhostRemote",
+          "developerName": "OwnGoal Studio",
+          "version": "1.7.5",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+          "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
+        },
+        {
+          "name": "Airclone",
+          "bundleIdentifier": "com.gigaionllc.airclone",
+          "developerName": "GigaionLLC",
+          "version": "1.3.0",
+          "iconURL": "https://raw.githubusercontent.com/GigaionLLC/Airclone/8050c2b73915c48bb937b6b6e9277a3c9899b15d/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+          "subtitle": "Airclone is a graphical front end for rclone, letting you browse, copy and sync files across a wide range of cloud storage services from one…"
+        },
+        {
+          "name": "Tether",
+          "bundleIdentifier": "com.vsvirskyi.phoneshare",
+          "developerName": "viktor-svirsky",
+          "version": "1.17.0",
+          "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+          "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
+        },
+        {
+          "name": "Discord (Astral 0.63.0)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "astral-app",
+          "version": "361.0_0.63.0",
+          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Discord (Astral 0.63.0 slim)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "astral-app",
+          "version": "361.0_0.63.0",
+          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Redo TV",
+          "bundleIdentifier": "com.redotv.app",
+          "developerName": "iOSDecrypted",
+          "version": "1.2.2",
+          "iconURL": "https://fastsign.dev/tg-icon/iosdecrypted/266558.png",
+          "subtitle": "Tweaks: Unity adblock, NoAds, G adblock +3"
         },
         {
           "name": "Apollo",
@@ -10384,6 +10464,38 @@
           "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
         },
         {
+          "name": "RyukSign",
+          "bundleIdentifier": "ryuk2.anoxclan.com",
+          "developerName": "faroukbmiled",
+          "version": "4.8.0",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+          "subtitle": "RyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
+        },
+        {
+          "name": "Madeira",
+          "bundleIdentifier": "com.willfaust.madeora",
+          "developerName": "Will Faust",
+          "version": "0.3.6",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+          "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+        },
+        {
+          "name": "JESSI",
+          "bundleIdentifier": "com.baconmania.jessi",
+          "developerName": "Baconium",
+          "version": "1.2",
+          "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
+          "subtitle": "JESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…"
+        },
+        {
+          "name": "RyukGram (Duplicate, iOS 15)",
+          "bundleIdentifier": "com.ryuk.ryukgram",
+          "developerName": "Ryuk",
+          "version": "460.0.0",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+          "subtitle": "Tweaks: FLEXing"
+        },
+        {
           "name": "PixAP",
           "bundleIdentifier": "com.duke486.pixez.ipad",
           "developerName": "Duke486",
@@ -10398,14 +10510,6 @@
           "version": "0.4.15",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
           "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
-        },
-        {
-          "name": "Madeira",
-          "bundleIdentifier": "com.willfaust.madeora",
-          "developerName": "Will Faust",
-          "version": "0.3.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-          "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         },
         {
           "name": "GuoDuo",
@@ -10512,20 +10616,28 @@
           "subtitle": "Tweaks: RyukGram, FLEXing"
         },
         {
+          "name": "Discord (Astral 0.60.0)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "astral-app",
+          "version": "361.0_0.60.0",
+          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "Discord (Astral 0.60.0 slim)",
+          "bundleIdentifier": "com.hammerandchisel.discord",
+          "developerName": "astral-app",
+          "version": "361.0_0.60.0",
+          "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
+          "subtitle": "Tweaks: astral"
+        },
+        {
           "name": "Flectar Mail",
           "bundleIdentifier": "com.flectar.mail",
           "developerName": "flectar",
           "version": "0.1.0",
           "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
           "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place."
-        },
-        {
-          "name": "iCube",
-          "bundleIdentifier": "com.joemattiello.iCube",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://icube-emu.com/icon-1024.png",
-          "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
         },
         {
           "name": "VCMI",
@@ -10550,118 +10662,6 @@
           "version": "25.5.2",
           "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
           "subtitle": "Fitia is a calorie counter and diet planner that tracks meals, macros, and nutrition goals. This build unlocks the premium subscription features…"
-        },
-        {
-          "name": "Resonus",
-          "bundleIdentifier": "com.juananzzz.resonus",
-          "developerName": "juananzzz",
-          "version": "0.8.14",
-          "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
-          "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
-        },
-        {
-          "name": "Flux",
-          "bundleIdentifier": "org.omarchy.flux.ios",
-          "developerName": "bjarneo",
-          "version": "0.22.0",
-          "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
-          "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
-        },
-        {
-          "name": "Koloro",
-          "bundleIdentifier": "org.skydomain.foodcamera",
-          "developerName": "AppTesters IPA Repo",
-          "version": "4.6.1",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-          "subtitle": "Koloro is a photo and video editor offering hundreds of aesthetic presets, a digicam flash look, and HD or 4K enhancement. This build unlocks the…"
-        },
-        {
-          "name": "Trop",
-          "bundleIdentifier": "com.686udjie.Trop",
-          "developerName": "SwiftyMedia",
-          "version": "0.0.8",
-          "iconURL": "https://raw.githubusercontent.com/SwiftyMedia/Trop/aee71aae3e83ebd0216e0ccef3198453f3b928c3/Trop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-          "subtitle": "Trop is a YouTube Music player that blocks adverts and adds synced lyrics, offline downloads, and library sync."
-        },
-        {
-          "name": "GestaltEdit",
-          "bundleIdentifier": "me.ssus.gestaltedit1",
-          "developerName": "frs0n",
-          "version": "3.0.4",
-          "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
-          "subtitle": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
-        },
-        {
-          "name": "WQ Files",
-          "bundleIdentifier": "cz.kolbi.wqfiles",
-          "developerName": "kolbicz",
-          "version": "0.9.92",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
-          "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…"
-        },
-        {
-          "name": "ServerBox",
-          "bundleIdentifier": "com.lollipopkit.toolbox",
-          "developerName": "lollipopkit",
-          "version": "1.0.2209",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
-          "subtitle": "ServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and…"
-        },
-        {
-          "name": "Mornye",
-          "bundleIdentifier": "com.zarz.mornye",
-          "developerName": "zarzet",
-          "version": "5.6.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
-          "subtitle": "Mornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…"
-        },
-        {
-          "name": "Ghost Remote",
-          "bundleIdentifier": "wiki.qaq.GhostRemote",
-          "developerName": "OwnGoal Studio",
-          "version": "1.7.4",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-          "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
-        },
-        {
-          "name": "Erosion-CN",
-          "bundleIdentifier": "com.jbdotparty.Erosion",
-          "developerName": "Kianuni",
-          "version": "1.0.19",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
-          "subtitle": "Erosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build…"
-        },
-        {
-          "name": "DSMgr",
-          "bundleIdentifier": "com.iky.dsmgr",
-          "developerName": "kuroyukihime0",
-          "version": "1.8.8",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
-          "subtitle": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…"
-        },
-        {
-          "name": "CoolapkDesktop",
-          "bundleIdentifier": "com.coolapk.desktop",
-          "developerName": "coolapk-desktop",
-          "version": "1.51.3",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
-          "subtitle": "CoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you…"
-        },
-        {
-          "name": "APP",
-          "bundleIdentifier": "com.pxx917144686.App",
-          "developerName": "pxx917144686",
-          "version": "3.3.1",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-          "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
-        },
-        {
-          "name": "iFly",
-          "bundleIdentifier": "com.joemattiello.iFly",
-          "developerName": "Provenance Emu",
-          "version": "1.0.0",
-          "iconURL": "https://ifly-emu.com/icon-1024.png",
-          "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
         }
       ]
     },
@@ -11752,7 +11752,7 @@
     {
       "id": "kevin-sideload",
       "name": "Kevin's GitHub Sideload Source",
-      "appCount": 54,
+      "appCount": 55,
       "catalogLimited": false,
       "iconURL": "https://github.com/KB01111.png",
       "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -12057,7 +12057,7 @@
           "name": "Madeira",
           "bundleIdentifier": "com.willfaust.madeora",
           "developerName": "willfaust",
-          "version": "0.3.4",
+          "version": "0.3.6",
           "iconURL": "https://github.com/willfaust.png",
           "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT"
         },
@@ -12188,6 +12188,14 @@
           "version": "2.3.0",
           "iconURL": "https://github.com/ccch1mneyyy.png",
           "subtitle": "Community-maintained iOS app"
+        },
+        {
+          "name": "NeriPlayer",
+          "bundleIdentifier": "moe.ouom.neriplayer",
+          "developerName": "cwuom",
+          "version": "1.0.0",
+          "iconURL": "https://github.com/cwuom.png",
+          "subtitle": "A native Android audio player that combines multi-source streaming, local"
         }
       ]
     },
