@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:48:32Z",
+  "generatedAt": "2026-12-27T13:21:24Z",
   "sources": [
     {
       "id": "utm",
@@ -347,7 +347,7 @@
           "name": "LiveContainer (nightly)",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.16",
+          "version": "3.8.18",
           "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
           "subtitle": "Run iOS apps without actually installing them!"
         }
@@ -368,6 +368,24 @@
           "version": "2.1.0",
           "iconURL": "https://apps.manicemu.site/images/manicicon.jpg",
           "subtitle": "Love Retro Games"
+        }
+      ]
+    },
+    {
+      "id": "flycast-ios",
+      "name": "Flycast-iOS26",
+      "appCount": 1,
+      "catalogLimited": false,
+      "iconURL": "https://github.com/chachillie/Flycast-iOS/raw/main/shell/linux/flycast.png",
+      "sourceURL": "https://github.com/chachillie/Flycast-iOS/raw/refs/heads/main/flycast-ios.json",
+      "apps": [
+        {
+          "name": "Flycast",
+          "bundleIdentifier": "com.chachirie.FlycastiOS",
+          "developerName": "Chachirie",
+          "version": "1.0",
+          "iconURL": "https://github.com/chachillie/Flycast-iOS/raw/main/shell/linux/flycast.png",
+          "subtitle": "Dreamcast, Naomi and Atomiswave emulator."
         }
       ]
     },
@@ -834,6 +852,56 @@
       ]
     },
     {
+      "id": "xn1ckuz-sidebox",
+      "name": "xN1ckuz's SideBox",
+      "appCount": 5,
+      "catalogLimited": false,
+      "iconURL": "https://avatars.githubusercontent.com/u/74825012?v=4",
+      "sourceURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/main/repo.json",
+      "apps": [
+        {
+          "name": "Spotify Premium",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "Eevee",
+          "version": "9.2.10",
+          "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/EeveeSpotify/icon.png",
+          "subtitle": "Spotify Premium Tweak."
+        },
+        {
+          "name": "YouTube Plus",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "Dayanch96",
+          "version": "21.51.1",
+          "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YouTubePlus/icon.png",
+          "subtitle": "YouTube Premium Tweak."
+        },
+        {
+          "name": "YouTube Music Ultimate",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "Dayanch96",
+          "version": "9.51.1",
+          "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/YTMusicUltimate/icon.png",
+          "subtitle": "YouTube Music Premium Tweak."
+        },
+        {
+          "name": "Recon Bolt Revived",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt.widgets",
+          "developerName": "TMaume",
+          "version": "2.7",
+          "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconRevived.png",
+          "subtitle": "2 App IDs - Includes 12 Home & Lock Screen Widgets"
+        },
+        {
+          "name": "Instagram Plus",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "SoCuul",
+          "version": "418.2.0",
+          "iconURL": "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/refs/heads/main/Resources/SCInstagram/icon.png",
+          "subtitle": "Instagram Plus Tweak."
+        }
+      ]
+    },
+    {
       "id": "dvntm0-workshop",
       "name": "Dan's Workshop",
       "appCount": 7,
@@ -1202,6 +1270,72 @@
           "version": "9.51.1",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
           "subtitle": "An open-source YouTube Music enhancement for iOS, from the maker of YTKACE."
+        }
+      ]
+    },
+    {
+      "id": "baretsky-tweaked",
+      "name": "Baretsky's Tweaked App Library",
+      "appCount": 7,
+      "catalogLimited": false,
+      "iconURL": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "sourceURL": "https://raw.githubusercontent.com/baretsky/baretsky-tweaked-ipas-library/main/apps.json",
+      "apps": [
+        {
+          "name": "TikTok",
+          "bundleIdentifier": "com.zhiliaoapp.musically",
+          "developerName": "",
+          "version": "43.1.0",
+          "iconURL": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+          "subtitle": ""
+        },
+        {
+          "name": "YouTube",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "",
+          "version": "21.47.6",
+          "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Youtube_logo.png/512px-Youtube_logo.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Twitter",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "",
+          "version": "11.66",
+          "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/512px-Logo_of_Twitter.svg.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Instagram",
+          "bundleIdentifier": "com.burbn.instagram",
+          "developerName": "",
+          "version": "416.1.0",
+          "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/600px-Instagram_icon.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Twitch",
+          "bundleIdentifier": "tv.twitch",
+          "developerName": "",
+          "version": "32.2",
+          "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Twitch_Glitch_Logo_Purple.svg/640px-Twitch_Glitch_Logo_Purple.svg.png",
+          "subtitle": ""
+        },
+        {
+          "name": "YouTube Music",
+          "bundleIdentifier": "com.google.ios.youtubemusic",
+          "developerName": "",
+          "version": "9.02.5",
+          "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/512px-Youtube_Music_icon.svg.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Ksign",
+          "bundleIdentifier": "nya.asami.ksign",
+          "developerName": "",
+          "version": "1.6",
+          "iconURL": "https://github.com/Nyasami/Ksign/blob/main/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-trans%201.png?raw=true",
+          "subtitle": ""
         }
       ]
     },
@@ -5000,6 +5134,1616 @@
       ]
     },
     {
+      "id": "apptesters",
+      "name": "AppTesters IPA Repo",
+      "appCount": 11090,
+      "catalogLimited": true,
+      "iconURL": "https://apptesters.org/apptesters-512x512.png",
+      "sourceURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json",
+      "apps": [
+        {
+          "name": "Bazaart",
+          "bundleIdentifier": "co.bazaart.app",
+          "developerName": "",
+          "version": "27.1.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "JSCodePad",
+          "bundleIdentifier": "com.markodevcic.js-code-pad",
+          "developerName": "",
+          "version": "1.12.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+          "subtitle": ""
+        },
+        {
+          "name": "LookUp",
+          "bundleIdentifier": "in.muditbhargava.LookUp",
+          "developerName": "",
+          "version": "13.1.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Halide",
+          "bundleIdentifier": "com.chromanoir.Zeit",
+          "developerName": "",
+          "version": "3.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ScannerPro",
+          "bundleIdentifier": "com.readdle.Scanner",
+          "developerName": "",
+          "version": "9.1.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SnapEdit",
+          "bundleIdentifier": "com.sfun.snapedit",
+          "developerName": "",
+          "version": "6.35",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PeakVisor",
+          "bundleIdentifier": "ru.routes.peakvisor",
+          "developerName": "",
+          "version": "5.135",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+          "subtitle": ""
+        },
+        {
+          "name": "LUTStudio",
+          "bundleIdentifier": "com.solveit.lut-studio",
+          "developerName": "",
+          "version": "4.1.7",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
+          "subtitle": ""
+        },
+        {
+          "name": "iScreen",
+          "bundleIdentifier": "com.zerone.hidesktop",
+          "developerName": "",
+          "version": "5.1.51",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ProCCD",
+          "bundleIdentifier": "com.yengshine.proccd",
+          "developerName": "",
+          "version": "7.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.7",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ShutEye",
+          "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+          "developerName": "",
+          "version": "3.6.9",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Stndrd",
+          "bundleIdentifier": "uni.cbum",
+          "developerName": "",
+          "version": "4.2.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Overdrop",
+          "bundleIdentifier": "com.weather.overdrop",
+          "developerName": "",
+          "version": "2.6.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Uplens",
+          "bundleIdentifier": "app.uplens",
+          "developerName": "",
+          "version": "4.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Wallcraft",
+          "bundleIdentifier": "com.wallpaperscraft.wallpapers",
+          "developerName": "",
+          "version": "3.45",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wallpaperscraft.wallpapers.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "",
+          "version": "1.35.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": ""
+        },
+        {
+          "name": "DtdSounds",
+          "bundleIdentifier": "com.dtd.aroundu",
+          "developerName": "",
+          "version": "2.7",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Fitia",
+          "bundleIdentifier": "com.ulisesolave.Fitia",
+          "developerName": "",
+          "version": "25.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Koloro",
+          "bundleIdentifier": "org.skydomain.foodcamera",
+          "developerName": "",
+          "version": "4.6.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Slopes",
+          "bundleIdentifier": "com.consumedbycode.slopes",
+          "developerName": "",
+          "version": "2026.26",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Drafts",
+          "bundleIdentifier": "com.agiletortoise.Drafts5",
+          "developerName": "",
+          "version": "56.0.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+          "subtitle": ""
+        },
+        {
+          "name": "DiamondFinder",
+          "bundleIdentifier": "com.mcdiamondfinder.app",
+          "developerName": "",
+          "version": "10.0.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mcdiamondfinder.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "duet",
+          "bundleIdentifier": "com.kairos.duet",
+          "developerName": "",
+          "version": "3.3.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kairos.duet.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Inpreview",
+          "bundleIdentifier": "instapreview",
+          "developerName": "",
+          "version": "7.2.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/instapreview.png",
+          "subtitle": ""
+        },
+        {
+          "name": "GentlerStreak",
+          "bundleIdentifier": "app.gentler.activity",
+          "developerName": "",
+          "version": "6.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.gentler.activity.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SCRL",
+          "bundleIdentifier": "com.dopedevelopment.Panels",
+          "developerName": "",
+          "version": "9.70.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+          "subtitle": ""
+        },
+        {
+          "name": "superagent",
+          "bundleIdentifier": "com.agent.super.extension.safari",
+          "developerName": "",
+          "version": "4.7.14",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.6",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "iScreen",
+          "bundleIdentifier": "com.zerone.hidesktop",
+          "developerName": "",
+          "version": "5.1.50",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "LEMOFM",
+          "bundleIdentifier": "com.LEMO.LemoFM",
+          "developerName": "",
+          "version": "2.7.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ShutEye",
+          "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+          "developerName": "",
+          "version": "3.6.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+          "subtitle": ""
+        },
+        {
+          "name": "RiseSleep",
+          "bundleIdentifier": "com.risesci.nyx",
+          "developerName": "",
+          "version": "0.1.665",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PUSH",
+          "bundleIdentifier": "com.ADPTVLTD.push",
+          "developerName": "",
+          "version": "4.5.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+          "subtitle": ""
+        },
+        {
+          "name": "WaterAir",
+          "bundleIdentifier": "co.airapps.waterreminder",
+          "developerName": "",
+          "version": "2026.12.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
+          "subtitle": ""
+        },
+        {
+          "name": "DictionaryAir",
+          "bundleIdentifier": "co.airapps.dictionary",
+          "developerName": "",
+          "version": "2026.12.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SCRL",
+          "bundleIdentifier": "com.dopedevelopment.Panels",
+          "developerName": "",
+          "version": "9.70.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PDFExpert",
+          "bundleIdentifier": "com.readdle.PDFExpert5",
+          "developerName": "",
+          "version": "7.26.6",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Mojo",
+          "bundleIdentifier": "archery.storify",
+          "developerName": "",
+          "version": "1.287.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
+          "subtitle": ""
+        },
+        {
+          "name": "LINECamera",
+          "bundleIdentifier": "jp.naver.linecamera",
+          "developerName": "",
+          "version": "18.7.6",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
+          "subtitle": ""
+        },
+        {
+          "name": "FitnessOnline",
+          "bundleIdentifier": "com.aiti.FitnessOnline",
+          "developerName": "",
+          "version": "1.35.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
+          "subtitle": ""
+        },
+        {
+          "name": "StressWatch",
+          "bundleIdentifier": "com.ideation.Stress",
+          "developerName": "",
+          "version": "3.4.13",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+          "subtitle": ""
+        },
+        {
+          "name": "EPIK",
+          "bundleIdentifier": "com.snowcorp.epik",
+          "developerName": "",
+          "version": "7.6.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.epik.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Homeworkouts",
+          "bundleIdentifier": "com.abishkking.maleworkout",
+          "developerName": "",
+          "version": "1.57.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.abishkking.maleworkout.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Hevy",
+          "bundleIdentifier": "com.hevyapp.hevy",
+          "developerName": "",
+          "version": "3.6.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Slopes",
+          "bundleIdentifier": "com.consumedbycode.slopes",
+          "developerName": "",
+          "version": "2026.25",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Caliber",
+          "bundleIdentifier": "com.caliberfitness.app",
+          "developerName": "",
+          "version": "5.19.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Camera",
+          "bundleIdentifier": "com.andyworks.camera",
+          "developerName": "",
+          "version": "1.66",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
+          "subtitle": ""
+        },
+        {
+          "name": "fGet",
+          "bundleIdentifier": "com.penguinbit.fastdownload",
+          "developerName": "",
+          "version": "1.8.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Enki",
+          "bundleIdentifier": "PHCXZHD53T.com.enki.insights",
+          "developerName": "",
+          "version": "2.40.20",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PHCXZHD53T.com.enki.insights.png",
+          "subtitle": ""
+        },
+        {
+          "name": "VSCO",
+          "bundleIdentifier": "co.visualsupply.cam",
+          "developerName": "",
+          "version": "464.0.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
+          "subtitle": ""
+        },
+        {
+          "name": "RiseSleep",
+          "bundleIdentifier": "com.risesci.nyx",
+          "developerName": "",
+          "version": "0.1.664",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Focos",
+          "bundleIdentifier": "com.focos",
+          "developerName": "",
+          "version": "2.11.40",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Cleanup",
+          "bundleIdentifier": "com.codeway.cleanerplus",
+          "developerName": "",
+          "version": "6.31.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+          "subtitle": ""
+        },
+        {
+          "name": "FitnessAI",
+          "bundleIdentifier": "com.jakemor.firness-ai",
+          "developerName": "",
+          "version": "26.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Yazio",
+          "bundleIdentifier": "com.yazio.ios.YAZIO",
+          "developerName": "",
+          "version": "26.50.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yazio.ios.YAZIO.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PeakVisor",
+          "bundleIdentifier": "ru.routes.peakvisor",
+          "developerName": "",
+          "version": "5.134",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Mimo",
+          "bundleIdentifier": "com.getmimo.mimo",
+          "developerName": "",
+          "version": "12.41.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Detail",
+          "bundleIdentifier": "co.detail.duo",
+          "developerName": "",
+          "version": "6.1.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.detail.duo.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ProFit",
+          "bundleIdentifier": "com.maxty.gofitness",
+          "developerName": "",
+          "version": "8.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.maxty.gofitness.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "",
+          "version": "1.33.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": ""
+        },
+        {
+          "name": "superagent",
+          "bundleIdentifier": "com.agent.super.extension.safari",
+          "developerName": "",
+          "version": "4.7.13",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
+          "subtitle": ""
+        },
+        {
+          "name": "LINECamera",
+          "bundleIdentifier": "jp.naver.linecamera",
+          "developerName": "",
+          "version": "18.7.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Lyfta",
+          "bundleIdentifier": "com.lyftaios",
+          "developerName": "",
+          "version": "1.178",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Hevy",
+          "bundleIdentifier": "com.hevyapp.hevy",
+          "developerName": "",
+          "version": "3.6.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Mercury",
+          "bundleIdentifier": "com.tripleglazedstudios.Weather",
+          "developerName": "",
+          "version": "3.8.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tripleglazedstudios.Weather.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Athlytic",
+          "bundleIdentifier": "myndarc.newFitnessApp",
+          "developerName": "",
+          "version": "27.1.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
+          "subtitle": ""
+        },
+        {
+          "name": "VDIT",
+          "bundleIdentifier": "me.imgbase.videoday",
+          "developerName": "",
+          "version": "5.1.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Notability",
+          "bundleIdentifier": "com.gingerlabs.Notability",
+          "developerName": "",
+          "version": "16.16.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Elevate",
+          "bundleIdentifier": "com.elevateapp.elevate",
+          "developerName": "",
+          "version": "5.271.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Infuse",
+          "bundleIdentifier": "com.firecore.infuse",
+          "developerName": "",
+          "version": "8.5.13",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.firecore.infuse.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Minutes",
+          "bundleIdentifier": "ventures.slam.minutes",
+          "developerName": "",
+          "version": "1.12.11",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ventures.slam.minutes.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Wikiloc",
+          "bundleIdentifier": "com.wikiloc.wikiloc",
+          "developerName": "",
+          "version": "3.31.6",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Premiere",
+          "bundleIdentifier": "com.adobe.premiere.ios",
+          "developerName": "",
+          "version": "26.27.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.premiere.ios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Balance",
+          "bundleIdentifier": "com.elevateapp.kamino.kamino",
+          "developerName": "",
+          "version": "1.218.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SCRL",
+          "bundleIdentifier": "com.dopedevelopment.Panels",
+          "developerName": "",
+          "version": "9.70",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Endel",
+          "bundleIdentifier": "com.endel.endel",
+          "developerName": "",
+          "version": "4.49.380",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ScannerPro",
+          "bundleIdentifier": "com.readdle.Scanner",
+          "developerName": "",
+          "version": "9.1.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Stndrd",
+          "bundleIdentifier": "uni.cbum",
+          "developerName": "",
+          "version": "4.2.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PREQUEL",
+          "bundleIdentifier": "com.aiarlabs.prequel",
+          "developerName": "",
+          "version": "2.107.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "edjingMix",
+          "bundleIdentifier": "com.edjing.edjingdjturntable",
+          "developerName": "",
+          "version": "9.4.14",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Scanner",
+          "bundleIdentifier": "com.apalonapps.pdffree",
+          "developerName": "",
+          "version": "2.12.15",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Buddy",
+          "bundleIdentifier": "com.iPwners.Plonkan",
+          "developerName": "",
+          "version": "13.57",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+          "subtitle": ""
+        },
+        {
+          "name": "VideoEditor",
+          "bundleIdentifier": "videoeditor.app",
+          "developerName": "",
+          "version": "3.22.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "GOWOD",
+          "bundleIdentifier": "eu.gowod",
+          "developerName": "",
+          "version": "5.13.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Ketoapp",
+          "bundleIdentifier": "com.lappir.keto",
+          "developerName": "",
+          "version": "10.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
+          "subtitle": ""
+        },
+        {
+          "name": "FlightTracker",
+          "bundleIdentifier": "com.iaftt.flightplusfree",
+          "developerName": "",
+          "version": "8.9.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+          "subtitle": ""
+        },
+        {
+          "name": "iLovePDF",
+          "bundleIdentifier": "com.ilovepdf.www",
+          "developerName": "",
+          "version": "4.5.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ilovepdf.www.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplySing",
+          "bundleIdentifier": "com.joytunes.Sing",
+          "developerName": "",
+          "version": "3.3.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Phocus",
+          "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
+          "developerName": "",
+          "version": "3.6.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Flightradar24",
+          "bundleIdentifier": "se.resenatverket.FlightRadar24-Free",
+          "developerName": "",
+          "version": "11.18.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/se.resenatverket.FlightRadar24-Free.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CollaNote",
+          "bundleIdentifier": "net.quochuywdm.collanote496",
+          "developerName": "",
+          "version": "5.1.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.quochuywdm.collanote496.png",
+          "subtitle": ""
+        },
+        {
+          "name": "NightSky",
+          "bundleIdentifier": "com.icandiapps.nightsky",
+          "developerName": "",
+          "version": "27.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Unknown app",
+          "bundleIdentifier": "com.intsig.CamScannerLite",
+          "developerName": "",
+          "version": "7.32.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
+          "subtitle": ""
+        },
+        {
+          "name": "wpsoffice",
+          "bundleIdentifier": "com.kingsoft.office.g.wpsoffice",
+          "developerName": "",
+          "version": "26.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ThePiano",
+          "bundleIdentifier": "com.impalastudios.pianofree",
+          "developerName": "",
+          "version": "2.27.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+          "subtitle": ""
+        },
+        {
+          "name": "fGet",
+          "bundleIdentifier": "com.penguinbit.fastdownload",
+          "developerName": "",
+          "version": "1.8.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+          "subtitle": ""
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "",
+          "version": "2026.10.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": ""
+        },
+        {
+          "name": "NutriCoach",
+          "bundleIdentifier": "nutrition.coach",
+          "developerName": "",
+          "version": "2.10.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "",
+          "version": "1.32.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": ""
+        },
+        {
+          "name": "RiseSleep",
+          "bundleIdentifier": "com.risesci.nyx",
+          "developerName": "",
+          "version": "0.1.663",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Halide",
+          "bundleIdentifier": "com.chromanoir.Zeit",
+          "developerName": "",
+          "version": "3.5.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "iScreen",
+          "bundleIdentifier": "com.zerone.hidesktop",
+          "developerName": "",
+          "version": "5.1.49",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SimplyDraw",
+          "bundleIdentifier": "com.joytunes.Draw",
+          "developerName": "",
+          "version": "1.31.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Facetune",
+          "bundleIdentifier": "com.lightricks.Facetune2",
+          "developerName": "",
+          "version": "26.43",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Facetune2.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Mockup",
+          "bundleIdentifier": "com.hasankassem.mockup",
+          "developerName": "",
+          "version": "4.7",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hasankassem.mockup.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SleepCycle",
+          "bundleIdentifier": "com.lexwarelabs.goodmorning",
+          "developerName": "",
+          "version": "6.26.500",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lexwarelabs.goodmorning.png",
+          "subtitle": ""
+        },
+        {
+          "name": "superagent",
+          "bundleIdentifier": "com.agent.super.extension.safari",
+          "developerName": "",
+          "version": "4.7.12",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Bazaart",
+          "bundleIdentifier": "co.bazaart.app",
+          "developerName": "",
+          "version": "27.1.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AdobeExpress",
+          "bundleIdentifier": "com.adobe.post",
+          "developerName": "",
+          "version": "31.3.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Hevy",
+          "bundleIdentifier": "com.hevyapp.hevy",
+          "developerName": "",
+          "version": "3.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Slopes",
+          "bundleIdentifier": "com.consumedbycode.slopes",
+          "developerName": "",
+          "version": "2026.24",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Wallpapers",
+          "bundleIdentifier": "com.apalonapps.wallpaperspys",
+          "developerName": "",
+          "version": "2.8.9",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Drafts",
+          "bundleIdentifier": "com.agiletortoise.Drafts5",
+          "developerName": "",
+          "version": "56.0.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Widgy",
+          "bundleIdentifier": "boomer.Smart-Video",
+          "developerName": "",
+          "version": "27.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Lyfta",
+          "bundleIdentifier": "com.lyftaios",
+          "developerName": "",
+          "version": "1.177",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SoundLab",
+          "bundleIdentifier": "com.castpeer.audioroom.ios",
+          "developerName": "",
+          "version": "2.11.10",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.castpeer.audioroom.ios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Action",
+          "bundleIdentifier": "com.future.kapi",
+          "developerName": "",
+          "version": "4.52.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Paste",
+          "bundleIdentifier": "com.wiheads.paste",
+          "developerName": "",
+          "version": "7.2.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wiheads.paste.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PeakVisor",
+          "bundleIdentifier": "ru.routes.peakvisor",
+          "developerName": "",
+          "version": "5.133",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+          "subtitle": ""
+        },
+        {
+          "name": "GrowMe",
+          "bundleIdentifier": "com.book.summaries.reading",
+          "developerName": "",
+          "version": "1.5.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Timer",
+          "bundleIdentifier": "com.andyworks.timer",
+          "developerName": "",
+          "version": "3.25",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.timer.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AdobeExpress",
+          "bundleIdentifier": "com.adobe.post",
+          "developerName": "",
+          "version": "31.3.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png",
+          "subtitle": ""
+        },
+        {
+          "name": "KineMaster",
+          "bundleIdentifier": "com.kinemaster.kios",
+          "developerName": "",
+          "version": "8.3.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kinemaster.kios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SkyGuide",
+          "bundleIdentifier": "com.fifthstarlabs.skyguide",
+          "developerName": "",
+          "version": "13.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fifthstarlabs.skyguide.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Locket",
+          "bundleIdentifier": "com.locket.Locket",
+          "developerName": "",
+          "version": "2.78.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AlightMotion",
+          "bundleIdentifier": "com.alightcreative.motion",
+          "developerName": "",
+          "version": "6.2.63",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alightcreative.motion.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Shapeyard",
+          "bundleIdentifier": "app.chudo",
+          "developerName": "",
+          "version": "5.35.9",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PUSH",
+          "bundleIdentifier": "com.ADPTVLTD.push",
+          "developerName": "",
+          "version": "4.4.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Luminar",
+          "bundleIdentifier": "com.skylum.luminaripad",
+          "developerName": "",
+          "version": "5.0.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Cleanup",
+          "bundleIdentifier": "com.codeway.cleanerplus",
+          "developerName": "",
+          "version": "6.30.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+          "subtitle": ""
+        },
+        {
+          "name": "StressWatch",
+          "bundleIdentifier": "com.ideation.Stress",
+          "developerName": "",
+          "version": "3.4.12",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+          "subtitle": ""
+        },
+        {
+          "name": "UnifiedDictionary",
+          "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
+          "developerName": "",
+          "version": "36.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
+          "subtitle": ""
+        },
+        {
+          "name": "MDClock",
+          "bundleIdentifier": "tech.miidii.MDClock",
+          "developerName": "",
+          "version": "2.79.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+          "subtitle": ""
+        },
+        {
+          "name": "HappyScale",
+          "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+          "developerName": "",
+          "version": "2026.10",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Unknown app",
+          "bundleIdentifier": "com.intsig.CamScannerLite",
+          "developerName": "",
+          "version": "4.4.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Action",
+          "bundleIdentifier": "com.future.kapi",
+          "developerName": "",
+          "version": "4.51.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.future.kapi.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SnapEdit",
+          "bundleIdentifier": "com.sfun.snapedit",
+          "developerName": "",
+          "version": "6.34",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "AdobeFresco",
+          "bundleIdentifier": "com.adobe.fresco.ios",
+          "developerName": "",
+          "version": "8.3.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.fresco.ios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "VDIT",
+          "bundleIdentifier": "me.imgbase.videoday",
+          "developerName": "",
+          "version": "5.1.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Lyfta",
+          "bundleIdentifier": "com.lyftaios",
+          "developerName": "",
+          "version": "1.176",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SODA",
+          "bundleIdentifier": "com.snowcorp.soda",
+          "developerName": "",
+          "version": "10.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ProCCD",
+          "bundleIdentifier": "com.yengshine.proccd",
+          "developerName": "",
+          "version": "7.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Koloro",
+          "bundleIdentifier": "org.skydomain.foodcamera",
+          "developerName": "",
+          "version": "4.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Drafts",
+          "bundleIdentifier": "com.agiletortoise.Drafts5",
+          "developerName": "",
+          "version": "56.0.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CoinID",
+          "bundleIdentifier": "com.aiby.wtcoin",
+          "developerName": "",
+          "version": "1.31",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png",
+          "subtitle": ""
+        },
+        {
+          "name": "JSCodePad",
+          "bundleIdentifier": "com.markodevcic.js-code-pad",
+          "developerName": "",
+          "version": "1.11.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Overdrop",
+          "bundleIdentifier": "com.weather.overdrop",
+          "developerName": "",
+          "version": "2.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Locket",
+          "bundleIdentifier": "com.locket.Locket",
+          "developerName": "",
+          "version": "2.77.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Fitia",
+          "bundleIdentifier": "com.ulisesolave.Fitia",
+          "developerName": "",
+          "version": "25.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+          "subtitle": ""
+        },
+        {
+          "name": "FilmicPro",
+          "bundleIdentifier": "com.cinegenix.filmic.pro",
+          "developerName": "",
+          "version": "7.5.36",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cinegenix.filmic.pro.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Boostcamp",
+          "bundleIdentifier": "com.bpmhealth.boostfitness",
+          "developerName": "",
+          "version": "273",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Blossom",
+          "bundleIdentifier": "com.apalonapps.plants",
+          "developerName": "",
+          "version": "2.62.31",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.plants.png",
+          "subtitle": ""
+        },
+        {
+          "name": "30DayFitness",
+          "bundleIdentifier": "com.vigorapps.30DayFitness",
+          "developerName": "",
+          "version": "6.29.25",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.vigorapps.30DayFitness.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ColoringBookforMe",
+          "bundleIdentifier": "com.apalonapps.clrbook",
+          "developerName": "",
+          "version": "4.50.30",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
+          "subtitle": ""
+        },
+        {
+          "name": "NutriCoach",
+          "bundleIdentifier": "nutrition.coach",
+          "developerName": "",
+          "version": "2.10.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Caliber",
+          "bundleIdentifier": "com.caliberfitness.app",
+          "developerName": "",
+          "version": "5.19.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png",
+          "subtitle": ""
+        },
+        {
+          "name": "EPIK",
+          "bundleIdentifier": "com.snowcorp.epik",
+          "developerName": "",
+          "version": "7.6.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.epik.png",
+          "subtitle": ""
+        },
+        {
+          "name": "X",
+          "bundleIdentifier": "com.atebits.Tweetie2",
+          "developerName": "",
+          "version": "12.52",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.atebits.Tweetie2.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Moonly",
+          "bundleIdentifier": "com.moonly.Moonly",
+          "developerName": "",
+          "version": "2.9.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonly.Moonly.png",
+          "subtitle": ""
+        },
+        {
+          "name": "TORVPN",
+          "bundleIdentifier": "com.youssef.developer.Full-Browser",
+          "developerName": "",
+          "version": "13.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.youssef.developer.Full-Browser.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Photoshop",
+          "bundleIdentifier": "com.adobe.photoshop.ios",
+          "developerName": "",
+          "version": "7.8.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.photoshop.ios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Wikiloc",
+          "bundleIdentifier": "com.wikiloc.wikiloc",
+          "developerName": "",
+          "version": "3.31.5",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ProFit",
+          "bundleIdentifier": "com.maxty.gofitness",
+          "developerName": "",
+          "version": "8.12.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.maxty.gofitness.png",
+          "subtitle": ""
+        },
+        {
+          "name": "MobileScanner",
+          "bundleIdentifier": "com.glority.everlens",
+          "developerName": "",
+          "version": "2.29.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.glority.everlens.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Fing",
+          "bundleIdentifier": "overlook.fing",
+          "developerName": "",
+          "version": "12.13.7",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/overlook.fing.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Calm",
+          "bundleIdentifier": "com.calm.calmapp",
+          "developerName": "",
+          "version": "7.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.calm.calmapp.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Bearable",
+          "bundleIdentifier": "co.codeleap.bearable",
+          "developerName": "",
+          "version": "1.0.621",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Labbet",
+          "bundleIdentifier": "app.labbet.labbet",
+          "developerName": "",
+          "version": "2.71",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Duolingo",
+          "bundleIdentifier": "com.duolingo.DuolingoMobile",
+          "developerName": "",
+          "version": "7.152.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SNOW",
+          "bundleIdentifier": "com.campmobile.snow",
+          "developerName": "",
+          "version": "15.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Tripsy",
+          "bundleIdentifier": "app.tripsy.ios",
+          "developerName": "",
+          "version": "3.10.15",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.tripsy.ios.png",
+          "subtitle": ""
+        },
+        {
+          "name": "B612",
+          "bundleIdentifier": "com.linecorp.b612",
+          "developerName": "",
+          "version": "15.6.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Captions",
+          "bundleIdentifier": "boomer.Smart-Video",
+          "developerName": "",
+          "version": "13.48.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Lightroom",
+          "bundleIdentifier": "com.adobe.lrmobilephone",
+          "developerName": "",
+          "version": "12.1.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.lrmobilephone.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Luminar",
+          "bundleIdentifier": "com.skylum.luminaripad",
+          "developerName": "",
+          "version": "5.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SnoreLab",
+          "bundleIdentifier": "com.revivasoftworks.Snore-Lab",
+          "developerName": "",
+          "version": "6.6.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.revivasoftworks.Snore-Lab.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SHRED",
+          "bundleIdentifier": "com.shred.shredlabs",
+          "developerName": "",
+          "version": "6.0.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shred.shredlabs.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CMProCalc",
+          "bundleIdentifier": "com.calculated.laurene",
+          "developerName": "",
+          "version": "346",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.calculated.laurene.png",
+          "subtitle": ""
+        },
+        {
+          "name": "RiseSleep",
+          "bundleIdentifier": "com.risesci.nyx",
+          "developerName": "",
+          "version": "0.1.662",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+          "subtitle": ""
+        },
+        {
+          "name": "VSCO",
+          "bundleIdentifier": "co.visualsupply.cam",
+          "developerName": "",
+          "version": "464.0.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Duolingo",
+          "bundleIdentifier": "com.duolingo.DuolingoMobile",
+          "developerName": "",
+          "version": "7.152.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
+          "subtitle": ""
+        },
+        {
+          "name": "PeakVisor",
+          "bundleIdentifier": "ru.routes.peakvisor",
+          "developerName": "",
+          "version": "5.132",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+          "subtitle": ""
+        },
+        {
+          "name": "andyworkscalculator",
+          "bundleIdentifier": "com.andyworks.calculator",
+          "developerName": "",
+          "version": "3.26",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Crsel",
+          "bundleIdentifier": "com.frameoneapps.Crsel",
+          "developerName": "",
+          "version": "1.7.2",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Halide",
+          "bundleIdentifier": "com.chromanoir.Zeit",
+          "developerName": "",
+          "version": "3.5.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
+          "subtitle": ""
+        },
+        {
+          "name": "OraWeather",
+          "bundleIdentifier": "com.itwcalculator.worldradarfree",
+          "developerName": "",
+          "version": "6.5.0",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.itwcalculator.worldradarfree.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Focos",
+          "bundleIdentifier": "com.focos",
+          "developerName": "",
+          "version": "2.11.39",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Shapeyard",
+          "bundleIdentifier": "app.chudo",
+          "developerName": "",
+          "version": "5.35.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+          "subtitle": ""
+        },
+        {
+          "name": "Wallpapers",
+          "bundleIdentifier": "com.apalonapps.wallpaperspys",
+          "developerName": "",
+          "version": "2.8.8",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CleanMyPhone",
+          "bundleIdentifier": "com.macpaw.iosgemini",
+          "developerName": "",
+          "version": "2.13.4",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.macpaw.iosgemini.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ScannerAir",
+          "bundleIdentifier": "co.airapps.scannerapp",
+          "developerName": "",
+          "version": "2026.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png",
+          "subtitle": ""
+        },
+        {
+          "name": "CalculatorAir",
+          "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
+          "developerName": "",
+          "version": "2026.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
+          "subtitle": ""
+        },
+        {
+          "name": "FindAir",
+          "bundleIdentifier": "co.airapps.finderbot",
+          "developerName": "",
+          "version": "2026.11.12",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.finderbot.png",
+          "subtitle": ""
+        },
+        {
+          "name": "QrCode",
+          "bundleIdentifier": "com.internet-rocks.codescanner",
+          "developerName": "",
+          "version": "2026.12.1",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+          "subtitle": ""
+        },
+        {
+          "name": "SCRL",
+          "bundleIdentifier": "com.dopedevelopment.Panels",
+          "developerName": "",
+          "version": "9.69",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+          "subtitle": ""
+        },
+        {
+          "name": "ColorPop",
+          "bundleIdentifier": "com.mwm.procolor",
+          "developerName": "",
+          "version": "2.72.01",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.procolor.png",
+          "subtitle": ""
+        }
+      ]
+    },
+    {
       "id": "youtuberebornplus",
       "name": "YouTubeRebornPlus Source",
       "appCount": 1,
@@ -5018,6 +6762,24 @@
       ]
     },
     {
+      "id": "apollo-reddit",
+      "name": "Apollo for Reddit",
+      "appCount": 1,
+      "catalogLimited": false,
+      "iconURL": "https://raw.githubusercontent.com/Balackburn/Apollo/main/public/images/image_0.webp",
+      "sourceURL": "https://raw.githubusercontent.com/Balackburn/Apollo/main/apps.json",
+      "apps": [
+        {
+          "name": "Apollo for Reddit",
+          "bundleIdentifier": "com.christianselig.Apollo",
+          "developerName": "Christian Selig (& Apollo-Reborn contributors)",
+          "version": "4.3.0",
+          "iconURL": "https://raw.githubusercontent.com/Balackburn/Apollo/main/public/images/image_0.webp",
+          "subtitle": "The award-winning Reddit app"
+        }
+      ]
+    },
+    {
       "id": "discord-appstore-builds",
       "name": "Discord",
       "appCount": 1,
@@ -5032,6 +6794,24 @@
           "version": "359.1",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/c4/64/8cc464b3-39ae-5fdc-6b72-3011f0305781/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "subtitle": "The standard Discord app with no tweaks added."
+        }
+      ]
+    },
+    {
+      "id": "ytkace",
+      "name": "YTKace",
+      "appCount": 1,
+      "catalogLimited": false,
+      "iconURL": "https://img.lightshot.app/8gRG1MrsTPO7ZiwX_JfmbA.jpeg",
+      "sourceURL": "https://raw.githubusercontent.com/xKatsumi/YTKACE-SideStore-Repo/main/ytkace.json",
+      "apps": [
+        {
+          "name": "YTKace",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "itzzace",
+          "version": "1.3.1",
+          "iconURL": "https://img.lightshot.app/8gRG1MrsTPO7ZiwX_JfmbA.jpeg",
+          "subtitle": "Enhanced YouTube for iOS 17 and newer"
         }
       ]
     },
@@ -6842,7 +8622,7 @@
     {
       "id": "altgallery",
       "name": "AltGallery",
-      "appCount": 146,
+      "appCount": 147,
       "catalogLimited": false,
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/assets/icon.webp",
       "sourceURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
@@ -7176,6 +8956,14 @@
           "subtitle": "Play the Windows games you own"
         },
         {
+          "name": "ePhone",
+          "bundleIdentifier": "com.ephone.app",
+          "developerName": "ePhone",
+          "version": "2.2.6",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
+          "subtitle": "Run virtual phones on your iPhone or iPad"
+        },
+        {
           "name": "Erosion-CN",
           "bundleIdentifier": "com.jbdotparty.Erosion",
           "developerName": "Kianuni",
@@ -7259,7 +9047,7 @@
           "name": "GuoDuo",
           "bundleIdentifier": "me.rrmm.hongguo",
           "developerName": "81199000",
-          "version": "2.2",
+          "version": "2.3",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
           "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad"
         },
@@ -7299,7 +9087,7 @@
           "name": "Husk",
           "bundleIdentifier": "com.husk.app",
           "developerName": "Leviidev",
-          "version": "3.4",
+          "version": "3.5",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
           "subtitle": "Android app launcher for iOS"
         },
@@ -7443,7 +9231,7 @@
           "name": "LiveContainer+SideStore",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.16",
+          "version": "3.8.18",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
           "subtitle": "Run iOS apps without actually installing them!"
         },
@@ -7547,7 +9335,7 @@
           "name": "MoviePilot",
           "bundleIdentifier": "org.moviepilot.app",
           "developerName": "jxxghp",
-          "version": "2.2.0",
+          "version": "2.2.1",
           "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
           "subtitle": "MoviePilot 的 iOS 原生客户端"
         },
@@ -8018,6 +9806,88 @@
       ]
     },
     {
+      "id": "ripestore",
+      "name": "RipeStore",
+      "appCount": 9,
+      "catalogLimited": false,
+      "iconURL": "https://i.imgur.com/pqIZoZo.jpeg",
+      "sourceURL": "https://raw.githubusercontent.com/RipeStore/repos/main/RipeStore.json",
+      "apps": [
+        {
+          "name": "SimpleFrontend",
+          "bundleIdentifier": "com.jimdude.SimpleFrontend",
+          "developerName": "Stossy11",
+          "version": "1.2",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/SIMPLEFRONTEND/logo.png",
+          "subtitle": "Frontend for your web-apps and emulators"
+        },
+        {
+          "name": "ImageX",
+          "bundleIdentifier": "com.tinyperfectapps.imagex",
+          "developerName": "Lyu Jiahao",
+          "version": "1.1.3",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/IMAGEX/logo.png",
+          "subtitle": "Upscale, Enhance using Waifu2x"
+        },
+        {
+          "name": "Batman - The Telltale Series",
+          "bundleIdentifier": "com.telltalegames.BAT100",
+          "developerName": "LCG Entertainment, Inc",
+          "version": "1.8",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/telltale/BATMAN_TTS/icon_BATMAN.webp",
+          "subtitle": "Enter the fractured psyche of Bruce Wayne where your choices have consequences"
+        },
+        {
+          "name": "Flappy Bird",
+          "bundleIdentifier": "org.brandonplank.flappybird",
+          "developerName": "BrandonPlank",
+          "version": "4.3",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/FLAPPY/icon_FLAPPYBIRD.png",
+          "subtitle": "A simple but infuriatingly difficult game"
+        },
+        {
+          "name": "RamBench",
+          "bundleIdentifier": "com.Autumn.RamBench",
+          "developerName": "Propenchiefer",
+          "version": "1.3",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/RAMBENCH/icon_RAMBENCH.png",
+          "subtitle": "iOS RAM Benchmarking Tool"
+        },
+        {
+          "name": "Gacha Club",
+          "bundleIdentifier": "com.lunime.gachaclub",
+          "developerName": "Lunime",
+          "version": "4.0.0",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons/GACHACLUB/icon_GACHACLUB.webp",
+          "subtitle": "Roleplaying"
+        },
+        {
+          "name": "Infinity Blade III",
+          "bundleIdentifier": "com.chairentertainment.IB3",
+          "developerName": "ChAIR Entertainment",
+          "version": "1.4.4",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons@main/IB3/IB3-Icon.webp",
+          "subtitle": "The epic conclusion to the Infinity Blade saga"
+        },
+        {
+          "name": "Infinity Blade II",
+          "bundleIdentifier": "com.chairentertainment.IB2",
+          "developerName": "ChAIR Entertainment",
+          "version": "1.3.5",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons@main/IB2/IB2_ICON.png",
+          "subtitle": "The second installment in the IB series"
+        },
+        {
+          "name": "Infinity Blade I",
+          "bundleIdentifier": "com.chairentertainment.birthright",
+          "developerName": "ChAIR Entertainment",
+          "version": "1.4.3",
+          "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/icons@main/IB1/IB1_icon.png",
+          "subtitle": "A revolutionary action role-playing sword game."
+        }
+      ]
+    },
+    {
       "id": "feather",
       "name": "Feather Repository",
       "appCount": 1,
@@ -8412,7 +10282,7 @@
     {
       "id": "fastsign",
       "name": "Alan's Gigantic Repo",
-      "appCount": 16562,
+      "appCount": 16570,
       "catalogLimited": true,
       "iconURL": "https://fastsign.dev/icon.png",
       "sourceURL": "https://fastsign.dev/repo.json",
@@ -8442,6 +10312,46 @@
           "subtitle": "Best pick. Vitrine 1.0.0 Beta 29"
         },
         {
+          "name": "Recon Bolt Revived (no plugins)",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt",
+          "developerName": "@ipavault",
+          "version": "2.7.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2182.png",
+          "subtitle": "Recon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
+        },
+        {
+          "name": "Recon Bolt Revived",
+          "bundleIdentifier": "com.dtl21.Recon-Bolt",
+          "developerName": "@ipavault",
+          "version": "2.7.1",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2181.png",
+          "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0 b30 · no plugins)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2180.png",
+          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Spotify (Vitrine 1.0.0 b30)",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "version": "9.2.10",
+          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2179.png",
+          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
+        },
+        {
+          "name": "Husk",
+          "bundleIdentifier": "com.husk.app",
+          "developerName": "scholars lounge",
+          "version": "3.5",
+          "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93755.png",
+          "subtitle": "Husk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…"
+        },
+        {
           "name": "Spotify (Chroma+Eevee+Pix)",
           "bundleIdentifier": "com.spotify.client",
           "developerName": "@ipavault",
@@ -8464,6 +10374,110 @@
           "version": "359.1_0.81.0",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/2172.png",
           "subtitle": "Tweaks: astral"
+        },
+        {
+          "name": "MoviePilot",
+          "bundleIdentifier": "org.moviepilot.app",
+          "developerName": "jxxghp",
+          "version": "2.2.1",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
+          "subtitle": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…"
+        },
+        {
+          "name": "LiveContainer+SideStore",
+          "bundleIdentifier": "com.kdt.livecontainer",
+          "developerName": "LiveContainer Team",
+          "version": "3.8.18",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
+          "subtitle": "LiveContainer lets you run iOS apps without installing them, and this build bundles SideStore so you can refresh your sideloaded apps in one place."
+        },
+        {
+          "name": "GuoDuo",
+          "bundleIdentifier": "me.rrmm.hongguo",
+          "developerName": "81199000",
+          "version": "2.3",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+          "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+        },
+        {
+          "name": "AliceHub",
+          "bundleIdentifier": "io.github.alicehub",
+          "developerName": "TomorrowX6",
+          "version": "0.1.1724",
+          "iconURL": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+          "subtitle": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
+        },
+        {
+          "name": "BeeCount",
+          "bundleIdentifier": "com.tntlikely.beecount",
+          "developerName": "TNT-Likely",
+          "version": "4.3.0",
+          "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+          "subtitle": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…"
+        },
+        {
+          "name": "语阅",
+          "bundleIdentifier": "app.yuyue.Yuyue",
+          "developerName": "inokoru",
+          "version": "0.3.2",
+          "iconURL": "https://raw.githubusercontent.com/inokoru/yuyue/439c09315d08e36f679f32ac86081be3cad9952a/apple/Yuyue/Assets.xcassets/AppIconFish.appiconset/icon_ios.png",
+          "subtitle": "A Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups."
+        },
+        {
+          "name": "OneXray",
+          "bundleIdentifier": "net.yuandev.onexray",
+          "developerName": "YuanDevTeam",
+          "version": "26.12.5",
+          "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
+          "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
+        },
+        {
+          "name": "Bazaart",
+          "bundleIdentifier": "co.bazaart.app",
+          "developerName": "AppTesters IPA Repo",
+          "version": "27.1.3",
+          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+          "subtitle": "Bazaart is an AI photo and video editor for making product shots, marketing graphics, and social media posts without design skills. This build comes…"
+        },
+        {
+          "name": "TiebaLite",
+          "bundleIdentifier": "com.tiebalite.app",
+          "developerName": "toamdou",
+          "version": "3.0",
+          "iconURL": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+          "subtitle": "TiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…"
+        },
+        {
+          "name": "Kototoro",
+          "bundleIdentifier": "org.skepsun.kototoro.ios",
+          "developerName": "Kototoro-app",
+          "version": "2.8.0",
+          "iconURL": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+          "subtitle": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
+        },
+        {
+          "name": "BiliSail",
+          "bundleIdentifier": "dev.bilisail.bilisail",
+          "developerName": "CKopoer",
+          "version": "1.3.4",
+          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+          "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…"
+        },
+        {
+          "name": "ShapeCraft",
+          "bundleIdentifier": "com.jackharvest.shapecraft",
+          "developerName": "jackharvest",
+          "version": "0.14.34",
+          "iconURL": "https://raw.githubusercontent.com/jackharvest/shapecraft/88b65bdf74ff61f64c434a5a5464e8bed01adbb9/website/media/icon-256.png",
+          "subtitle": "ShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…"
+        },
+        {
+          "name": "pokerecomp",
+          "bundleIdentifier": "io.github.decryptu.pokerecomp",
+          "developerName": "Decryptu",
+          "version": "0.1.94",
+          "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
+          "subtitle": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
         },
         {
           "name": "BiliMusic",
@@ -8493,7 +10507,7 @@
           "name": "Remote Control",
           "bundleIdentifier": "com.rc.ios",
           "developerName": "Peteroooooooo",
-          "version": "1.5.5",
+          "version": "1.5.6",
           "iconURL": "https://raw.githubusercontent.com/Peteroooooooo/remote-control/926b9ca655ed774fed5b9e18e7e163ee60b28caa/apps/rc-ios/RemoteControl/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
           "subtitle": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…"
         },
@@ -8525,7 +10539,7 @@
           "name": "APL TV",
           "bundleIdentifier": "com.knikt.apltv",
           "developerName": "Knikt",
-          "version": "3.5.0",
+          "version": "3.5.1",
           "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
           "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
         },
@@ -8672,150 +10686,6 @@
           "version": "359.1_0.78.1",
           "iconURL": "https://fastsign.dev/tg-icon/ipavault/2169.png",
           "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "Facebook (Plus 1.1.5)",
-          "bundleIdentifier": "com.facebook.Facebook",
-          "developerName": "@ipavault",
-          "version": "591.0.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2168.png",
-          "subtitle": "Facebook with Facebook Plus, which hides ads and suggested content, lets you watch stories anonymously, downloads Reels and Stories, and blocks…"
-        },
-        {
-          "name": "Discord",
-          "bundleIdentifier": "com.hammerandchisel.discord",
-          "developerName": "@ipavault",
-          "version": "359.1_0.78.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2167.png",
-          "subtitle": "Tweaks: astral"
-        },
-        {
-          "name": "Nuvio",
-          "bundleIdentifier": "com.nuvio.media",
-          "developerName": "@ipavault",
-          "version": "1.1.0-beta.11",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2156.png",
-          "subtitle": "Nuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
-        },
-        {
-          "name": "Nuvio Enhanced",
-          "bundleIdentifier": "com.nuvio.media",
-          "developerName": "@ipavault",
-          "version": "1.1.0-beta.11",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2157.png",
-          "subtitle": "Nuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
-        },
-        {
-          "name": "Nagram (iQTele 1.7)",
-          "bundleIdentifier": "xyz.nextalone.nagram",
-          "developerName": "@ipavault",
-          "version": "13.5",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2164.png",
-          "subtitle": "Tweaks: iQTele, iqKeepDeleted"
-        },
-        {
-          "name": "Swiftgram (iQTele 1.7)",
-          "bundleIdentifier": "app.swiftgram.ios",
-          "developerName": "@ipavault",
-          "version": "13.5.1",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2162.png",
-          "subtitle": "Tweaks: iQTele, iqKeepDeleted"
-        },
-        {
-          "name": "Telegram (iQTele 1.7)",
-          "bundleIdentifier": "ph.telegra.Telegraph",
-          "developerName": "@ipavault",
-          "version": "13.5.1",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2163.png",
-          "subtitle": "Tweaks: iQTele, iqKeepDeleted"
-        },
-        {
-          "name": "Turrit (iQTele 1.7)",
-          "bundleIdentifier": "com.seastar.turrit",
-          "developerName": "@ipavault",
-          "version": "1.6.4",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2165.png",
-          "subtitle": "Tweaks: iQTele, iqKeepDeleted"
-        },
-        {
-          "name": "Threads (ThreadsPulse)",
-          "bundleIdentifier": "com.burbn.barcelona",
-          "developerName": "@ipavault",
-          "version": "460.0.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2160.png",
-          "subtitle": "Threads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
-        },
-        {
-          "name": "Threads (ThreadsPulse · no plugins)",
-          "bundleIdentifier": "com.burbn.barcelona",
-          "developerName": "@ipavault",
-          "version": "460.0.0",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2161.png",
-          "subtitle": "A patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
-        },
-        {
-          "name": "Crsel",
-          "bundleIdentifier": "com.frameoneapps.Crsel",
-          "developerName": "AppTesters IPA Repo",
-          "version": "1.7.7",
-          "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-          "subtitle": "Crsel is a design app for building aesthetic Instagram carousels, collages, stories, and Reels covers. This build unlocks the Pro features."
-        },
-        {
-          "name": "Samae",
-          "bundleIdentifier": "com.hitori.samae",
-          "developerName": "@ipavault",
-          "version": "2.7.1",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2153.png",
-          "subtitle": "Samae is an iOS customization toolbox that lets you change app icons, wallpapers, the passcode screen, Home Screen presets, badges and the status…"
-        },
-        {
-          "name": "Spotify (Retrine 1.0.5 b4)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.10",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2151.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Spotify (Retrine 1.0.5 b4 · no plugins)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.10",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2152.png",
-          "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Spotify (Vitrine 1.0.0 b28)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.10",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2149.png",
-          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "Spotify (Vitrine 1.0.0 b28 · no plugins)",
-          "bundleIdentifier": "com.spotify.client",
-          "developerName": "@ipavault",
-          "version": "9.2.10",
-          "iconURL": "https://fastsign.dev/tg-icon/ipavault/2150.png",
-          "subtitle": "Tweaks: Shaders, spotifyglass, SpotifyAudioProbe"
-        },
-        {
-          "name": "OpenParsec",
-          "bundleIdentifier": "com.aigch.OpenParsec",
-          "developerName": "hugeBlack",
-          "version": "2.1.0",
-          "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
-          "subtitle": "OpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
-        },
-        {
-          "name": "JESSI",
-          "bundleIdentifier": "com.baconmania.jessi",
-          "developerName": "Baconium",
-          "version": "1.2.1",
-          "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
-          "subtitle": "JESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…"
         }
       ]
     },
@@ -9720,6 +11590,24 @@
       ]
     },
     {
+      "id": "winston",
+      "name": "lo.cafe Repository",
+      "appCount": 1,
+      "catalogLimited": false,
+      "iconURL": "https://lo.cafe/favicon.png",
+      "sourceURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
+      "apps": [
+        {
+          "name": "Winston for Reddit",
+          "bundleIdentifier": "lo.cafe.winston",
+          "developerName": "Kinark",
+          "version": "1.1.5",
+          "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
+          "subtitle": "Winston, a beautiful and native Reddit client for iOS"
+        }
+      ]
+    },
+    {
       "id": "cizzuk-source",
       "name": "Cizzuk Source",
       "appCount": 6,
@@ -9774,6 +11662,24 @@
           "version": "3.8",
           "iconURL": "https://i.cizzuk.net/altstore/safariweba11y/v3.8/icon.png",
           "subtitle": "Improve Web Accessibility in Safari"
+        }
+      ]
+    },
+    {
+      "id": "aidoku",
+      "name": "Aidoku Source",
+      "appCount": 1,
+      "catalogLimited": false,
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+      "sourceURL": "https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
+      "apps": [
+        {
+          "name": "Aidoku",
+          "bundleIdentifier": "app.aidoku.Aidoku",
+          "developerName": "Skitty",
+          "version": "0.9.1",
+          "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+          "subtitle": "Free and open source manga reader for iOS and iPadOS"
         }
       ]
     },
@@ -9861,7 +11767,7 @@
           "name": "PixAP",
           "bundleIdentifier": "com.duke486.pixez.ipad",
           "developerName": "Duke486",
-          "version": "3.0.2",
+          "version": "3.0.3",
           "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
           "subtitle": "Native Swift Pixiv client for iPhone and iPad."
         }
@@ -9951,7 +11857,7 @@
           "name": "LiveContainer",
           "bundleIdentifier": "com.kdt.livecontainer",
           "developerName": "LiveContainer Team",
-          "version": "3.8.16",
+          "version": "3.8.17",
           "iconURL": "https://github.com/LiveContainer.png",
           "subtitle": "Run iOS apps without installing them"
         },
@@ -10167,7 +12073,7 @@
           "name": "Husk",
           "bundleIdentifier": "com.husk.app",
           "developerName": "Leviidev",
-          "version": "3.4",
+          "version": "3.5",
           "iconURL": "https://github.com/Leviidev.png",
           "subtitle": "Run Android on iOS"
         },
@@ -10175,7 +12081,7 @@
           "name": "Madeira",
           "bundleIdentifier": "com.willfaust.madeora",
           "developerName": "willfaust",
-          "version": "0.3.19",
+          "version": "0.3.23",
           "iconURL": "https://github.com/willfaust.png",
           "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT"
         },
@@ -10199,7 +12105,7 @@
           "name": "SideInstaller",
           "bundleIdentifier": "com.frizzlem.sideinstaller",
           "developerName": "FrizzleM",
-          "version": "2.7.1",
+          "version": "2.7.2",
           "iconURL": "https://github.com/FrizzleM.png",
           "subtitle": "Install SideStore on iOS 27, fully on-device"
         },

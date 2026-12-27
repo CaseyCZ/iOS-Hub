@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T05:48:32Z",
+  "generatedAt": "2026-12-27T13:21:24Z",
   "sources": {
     "utm": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -52,7 +52,7 @@
     },
     "provenance": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 4,
       "httpStatus": 200,
       "iconURL": "",
@@ -101,7 +101,7 @@
     },
     "ish": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -150,7 +150,7 @@
     },
     "flycast": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
@@ -166,7 +166,7 @@
     },
     "sidestore-community": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 23,
       "httpStatus": 200,
       "iconURL": "",
@@ -215,7 +215,7 @@
     },
     "sidestore-official": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -264,7 +264,7 @@
     },
     "stikdebug": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -313,7 +313,7 @@
     },
     "livecontainer": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -362,7 +362,7 @@
     },
     "livecontainer-nightly": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -411,7 +411,7 @@
     },
     "manicemu": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -459,24 +459,57 @@
       "preferredVariant": "classic"
     },
     "flycast-ios": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 1,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "geode-ios": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -525,7 +558,7 @@
     },
     "retrosekai": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -574,7 +607,7 @@
     },
     "oatmealdome": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -623,7 +656,7 @@
     },
     "crystall1ne": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -672,7 +705,7 @@
     },
     "pokemmo": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -721,7 +754,7 @@
     },
     "odyssey": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -770,7 +803,7 @@
     },
     "yattee": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -819,7 +852,7 @@
     },
     "ignited": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
@@ -835,7 +868,7 @@
     },
     "mona": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -884,7 +917,7 @@
     },
     "vortx": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -933,7 +966,7 @@
     },
     "stremio-official-pal": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -966,7 +999,7 @@
     },
     "stremio-ios": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1015,7 +1048,7 @@
     },
     "kodi-ios": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1064,7 +1097,7 @@
     },
     "nineanimator": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
@@ -1080,7 +1113,7 @@
     },
     "esound": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1113,7 +1146,7 @@
     },
     "partyknights": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1162,7 +1195,7 @@
     },
     "bringyour": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
@@ -1178,7 +1211,7 @@
     },
     "itorrent": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1227,7 +1260,7 @@
     },
     "qbitconnect": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1245,10 +1278,15 @@
           }
         },
         "pal": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
       },
       "duplicateBundleIdentifiers": {
@@ -1269,6 +1307,10 @@
           "directSource": "pass",
           "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
         },
+        "altstore-pal": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
         "flarestore": {
           "directSource": "pass",
           "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
@@ -1282,7 +1324,7 @@
     },
     "artemis": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1346,7 +1388,7 @@
     },
     "hackerwebapp": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1379,7 +1421,7 @@
     },
     "courtpredict": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1412,7 +1454,7 @@
     },
     "wayfarer": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1461,7 +1503,7 @@
     },
     "qbitcontrol": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1479,10 +1521,15 @@
           }
         },
         "pal": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
       },
       "duplicateBundleIdentifiers": {
@@ -1503,6 +1550,10 @@
           "directSource": "pass",
           "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
         },
+        "altstore-pal": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
         "flarestore": {
           "directSource": "pass",
           "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
@@ -1516,7 +1567,7 @@
     },
     "iphanpy": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1549,7 +1600,7 @@
     },
     "epic-games": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 3,
       "httpStatus": 200,
       "iconURL": "",
@@ -1581,24 +1632,57 @@
       "preferredVariant": "pal"
     },
     "xn1ckuz-sidebox": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 5,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 5,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "dvntm0-workshop": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 7,
       "httpStatus": 200,
       "iconURL": "",
@@ -1647,7 +1731,7 @@
     },
     "wuxu-library-plus": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 37,
       "httpStatus": 200,
       "iconURL": "",
@@ -1695,24 +1779,57 @@
       "preferredVariant": "classic"
     },
     "baretsky-tweaked": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 7,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 7,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "driftywinds": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 4,
       "httpStatus": 200,
       "iconURL": "",
@@ -1761,7 +1878,7 @@
     },
     "ipa-vault": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 81,
       "httpStatus": 200,
       "iconURL": "",
@@ -1812,7 +1929,7 @@
     },
     "sideloadlabs": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -1861,7 +1978,7 @@
     },
     "ytliteplus": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -1910,7 +2027,7 @@
     },
     "moe-altstore": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 34,
       "httpStatus": 200,
       "iconURL": "",
@@ -1961,7 +2078,7 @@
     },
     "youmod-repo": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2010,7 +2127,7 @@
     },
     "youproextra": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 6,
       "httpStatus": 200,
       "iconURL": "",
@@ -2061,7 +2178,7 @@
     },
     "owo-source": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 154,
       "httpStatus": 200,
       "iconURL": "",
@@ -2112,7 +2229,7 @@
     },
     "cypwn-ipa": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 210,
       "httpStatus": 200,
       "iconURL": "",
@@ -2162,24 +2279,59 @@
       "preferredVariant": "classic"
     },
     "apptesters": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 11090,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 11090,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 562,
+            "duplicateAppEntries": 10852,
+            "extraEntries": 10290
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 562,
+        "duplicateAppEntries": 10852,
+        "extraEntries": 10290
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "fail",
+          "reason": "562 bundle identifiers occur more than once; altstore requires unique apps when adding the original source."
+        },
+        "sidestore": {
+          "directSource": "fail",
+          "reason": "562 bundle identifiers occur more than once; sidestore requires unique apps when adding the original source."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "installVariants": "try",
+          "reason": "562 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
+        },
+        "flarestore": {
+          "directSource": "try",
+          "reason": "562 duplicate bundle identifiers are present; direct-source behavior is not verified for this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "installVariants": "try",
+          "reason": "562 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "youtuberebornplus": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2227,24 +2379,57 @@
       "preferredVariant": "classic"
     },
     "apollo-reddit": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 1,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "discord-appstore-builds": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2292,24 +2477,57 @@
       "preferredVariant": "classic"
     },
     "ytkace": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 1,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "heyfordy": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 8,
       "httpStatus": 200,
       "iconURL": "",
@@ -2358,7 +2576,7 @@
     },
     "ipalibrary": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 834,
       "httpStatus": 200,
       "iconURL": "",
@@ -2409,7 +2627,7 @@
     },
     "armsx2": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -2458,7 +2676,7 @@
     },
     "fouad-source": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 6,
       "httpStatus": 200,
       "iconURL": "",
@@ -2507,7 +2725,7 @@
     },
     "neofreebird": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2556,7 +2774,7 @@
     },
     "melonx": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2605,8 +2823,8 @@
     },
     "altgallery": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": 146,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 147,
       "httpStatus": 200,
       "iconURL": "",
       "error": null,
@@ -2614,7 +2832,7 @@
         "classic": {
           "online": true,
           "httpStatus": 200,
-          "appCount": 146,
+          "appCount": 147,
           "error": null,
           "duplicateBundleIdentifiers": {
             "count": 0,
@@ -2653,24 +2871,57 @@
       "preferredVariant": "classic"
     },
     "ripestore": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 9,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 9,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "feather": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -2719,7 +2970,7 @@
     },
     "quantum-source": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 38,
       "httpStatus": 200,
       "iconURL": "",
@@ -2768,7 +3019,7 @@
     },
     "spotc": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 3,
       "httpStatus": 200,
       "iconURL": "",
@@ -2817,7 +3068,7 @@
     },
     "foxster-altsource": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -2866,8 +3117,8 @@
     },
     "fastsign": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": 16562,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 16570,
       "httpStatus": 200,
       "iconURL": "",
       "error": null,
@@ -2875,49 +3126,49 @@
         "classic": {
           "online": true,
           "httpStatus": 200,
-          "appCount": 16562,
+          "appCount": 16570,
           "error": null,
           "duplicateBundleIdentifiers": {
-            "count": 863,
-            "duplicateAppEntries": 14006,
-            "extraEntries": 13143
+            "count": 864,
+            "duplicateAppEntries": 14013,
+            "extraEntries": 13149
           }
         }
       },
       "duplicateBundleIdentifiers": {
-        "count": 863,
-        "duplicateAppEntries": 14006,
-        "extraEntries": 13143
+        "count": 864,
+        "duplicateAppEntries": 14013,
+        "extraEntries": 13149
       },
       "installerCompatibility": {
         "altstore": {
           "directSource": "fail",
-          "reason": "863 bundle identifiers occur more than once; altstore requires unique apps when adding the original source."
+          "reason": "864 bundle identifiers occur more than once; altstore requires unique apps when adding the original source."
         },
         "sidestore": {
           "directSource": "fail",
-          "reason": "863 bundle identifiers occur more than once; sidestore requires unique apps when adding the original source."
+          "reason": "864 bundle identifiers occur more than once; sidestore requires unique apps when adding the original source."
         },
         "livecontainer": {
           "directSource": "pass",
           "installVariants": "try",
-          "reason": "863 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
+          "reason": "864 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
         },
         "flarestore": {
           "directSource": "try",
-          "reason": "863 duplicate bundle identifiers are present; direct-source behavior is not verified for this installer."
+          "reason": "864 duplicate bundle identifiers are present; direct-source behavior is not verified for this installer."
         },
         "feather": {
           "directSource": "pass",
           "installVariants": "try",
-          "reason": "863 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
+          "reason": "864 duplicate bundle identifiers are present. The source parser can keep separate entries, but installing multiple variants with the same bundle identifier can still conflict."
         }
       },
       "preferredVariant": "classic"
     },
     "quantum-plus": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 35,
       "httpStatus": 200,
       "iconURL": "",
@@ -2966,7 +3217,7 @@
     },
     "wuxu-standard": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 37,
       "httpStatus": 200,
       "iconURL": "",
@@ -3015,7 +3266,7 @@
     },
     "taurine": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3064,7 +3315,7 @@
     },
     "burrito-source": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 7,
       "httpStatus": 200,
       "iconURL": "",
@@ -3113,7 +3364,7 @@
     },
     "salupov-altrepo": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -3162,7 +3413,7 @@
     },
     "cercube": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
@@ -3211,7 +3462,7 @@
     },
     "rocket": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3260,7 +3511,7 @@
     },
     "reynard-browser": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3309,7 +3560,7 @@
     },
     "altstore-official": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 6,
       "httpStatus": 200,
       "iconURL": "",
@@ -3358,7 +3609,7 @@
     },
     "sidestore-connect": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 8,
       "httpStatus": 200,
       "iconURL": "",
@@ -3406,24 +3657,57 @@
       "preferredVariant": "classic"
     },
     "winston": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 1,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "cizzuk-source": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 6,
       "httpStatus": 200,
       "iconURL": "",
@@ -3455,24 +3739,57 @@
       "preferredVariant": "pal"
     },
     "aidoku": {
-      "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
-      "appCount": null,
-      "httpStatus": null,
+      "online": true,
+      "checkedAt": "2026-12-27T13:21:24Z",
+      "appCount": 1,
+      "httpStatus": 200,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": null,
       "variants": {
         "classic": {
-          "online": false,
-          "httpStatus": null,
-          "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "online": true,
+          "httpStatus": 200,
+          "appCount": 1,
+          "error": null,
+          "duplicateBundleIdentifiers": {
+            "count": 0,
+            "duplicateAppEntries": 0,
+            "extraEntries": 0
+          }
         }
-      }
+      },
+      "duplicateBundleIdentifiers": {
+        "count": 0,
+        "duplicateAppEntries": 0,
+        "extraEntries": 0
+      },
+      "installerCompatibility": {
+        "altstore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "sidestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "livecontainer": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "flarestore": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        },
+        "feather": {
+          "directSource": "pass",
+          "reason": "No duplicate bundle identifiers were detected in the source variant used by this installer."
+        }
+      },
+      "preferredVariant": "classic"
     },
     "mangayomi": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
@@ -3488,7 +3805,7 @@
     },
     "anymex": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3537,7 +3854,7 @@
     },
     "animeko-openani": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3586,23 +3903,23 @@
     },
     "wsf-source": {
       "online": false,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": null,
       "httpStatus": null,
       "iconURL": "",
-      "error": "classic: HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": "classic: HTTPError: HTTP Error 404: Not Found",
       "variants": {
         "classic": {
           "online": false,
           "httpStatus": null,
           "appCount": null,
-          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+          "error": "HTTPError: HTTP Error 404: Not Found"
         }
       }
     },
     "nuvio": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3651,7 +3968,7 @@
     },
     "ryuksign": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3700,7 +4017,7 @@
     },
     "pixap": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 1,
       "httpStatus": 200,
       "iconURL": "",
@@ -3749,7 +4066,7 @@
     },
     "kevin-sideload": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 55,
       "httpStatus": 200,
       "iconURL": "",
@@ -3798,7 +4115,7 @@
     },
     "recon-bolt-revived": {
       "online": true,
-      "checkedAt": "2026-12-27T05:48:32Z",
+      "checkedAt": "2026-12-27T13:21:24Z",
       "appCount": 2,
       "httpStatus": 200,
       "iconURL": "",
